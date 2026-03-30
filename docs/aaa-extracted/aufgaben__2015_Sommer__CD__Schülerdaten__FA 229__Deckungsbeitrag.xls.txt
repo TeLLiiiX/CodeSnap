@@ -1,0 +1,18 @@
+
+
+### Tabelle1
+
+							
+Name:							
+Klasse:							
+							
+							
+Modell	Absatz pro Monat	Stückpreis	Variable Stückkosten	DB pro Stück	Produkt DB		
+A	360	 185.00 € 	 100.00 € 				
+B	700	 165.00 € 	 95.00 € 				
+C	190	 235.00 € 	 155.00 € 				
+D	500	 205.00 € 	 105.00 € 				
+E	380	 140.00 € 	 55.00 € 				
+				Gesamt DB:			
+							
+Betriebsergebnis: 							

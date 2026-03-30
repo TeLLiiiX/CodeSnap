@@ -1,0 +1,108 @@
+BTS- Programmieren
+
+SQL Datenbank
+
+Datenbank und Tabellen anlegen
+
+Datensätze und Tabellen löschen
+
+Tabellen verändern
+
+Tabellen befüllen
+
+Abfragen
+
+Aliase verwenden
+
+Group By, Having
+
+Order By, ASC, DESC
+
+Mehrere Tabellen filtern über Join
+
+
+
+ERM Modelle	
+
+Darstellen können
+
+Attribute beschreiben
+
+Beziehungen zueinander setzen
+
+
+
+Relationales Datenbankschema
+
+Tabellen erstellen können
+
+N zu m, 1 zu 1 oder 1 zu m verstehen können
+
+	
+
+Normalisierung
+
+1-3 Normalform verstehen	und Tabellen aufteilen 
+
+Struktogramm	
+
+Zeichnen können mit richtigen Bedingungen formulieren
+
+Programmierung C#
+
+Switch
+
+While Schleife
+
+for
+
+foreach
+
+Array
+
+
+
+
+
+
+
+
+
+
+
+
+
+OOP Multiple Objekte	
+
+Beziehungen zwischen Klassen (Klassendiagramm -privat + public..)
+
+
+
+
+
+UML	
+
+Erstellen, erklären und definieren.
+
+Private, protected, public 
+
+MQTT	
+
+Übertragungsprotokoll, Einsatz beschreiben. Wichtig auch ein Shema erstellen vom Ablauf. Z.B. Eine Fitnessuhr->sammelt Daten, verarbeitet sie und sendet in die Cloud -> evtl. an ein Arzt.
+
+JSON
+
+Schlanker und einfacher Code, wissen wie man in JSON umschreibt, oder etwas erstellt. 
+
+YAML	
+
+Ebenfalls ein schlanker Code, minimalistisch 
+
+CSS	
+
+Anwenden können
+
+HTML	
+
+Auf Papier selbstständig formulieren können, z.B. Formulare mit Radiobutton…
+

@@ -1,0 +1,572 @@
+
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Teil 1: Fachinformatiker Systemintegration (FISI) - AP1
+Was ist der Hauptunterschied zwischen einem Switch und einem Hub?
+Ein Switch leitet Daten gezielt an den Zielport weiter, während ein Hub sie an alle Ports sendet.
+Welche Aufgabe hat das ARP-Protokoll (Address Resolution Protocol)?
+ARP löst IP-Adressen in die zugehörigen MAC-Adressen auf.
+Beschreiben Sie den Unterschied zwischen RAID 1 und RAID 5.
+RAID  1  spiegelt  Daten  für  maximale  Sicherheit,  während  RAID  5  Daten  und  Parität  über  mindestens  drei  Platten  für
+Effizienz verteilt.
+Was versteht man unter dem "Default Gateway"?
+Das Default Gateway ist der Knotenpunkt, über den ein Netzwerk Daten an externe Netze sendet.
+Erklären Sie das Prinzip von DHCP.
+DHCP weist Netzwerkgeräten automatisch IP-Adressen und Konfigurationsparameter zu.
+Wofür steht die Abkürzung DNS und welche Funktion hat es?
+DNS steht für Domain Name System und übersetzt Domainnamen in IP-Adressen.
+Was ist der Unterschied zwischen TCP und UDP?
+TCP ist verbindungsorientiert und garantiert die Datenzustellung, während UDP verbindungslos und schneller ist.
+Nennen Sie die sieben Schichten des OSI-Modells in der richtigen Reihenfolge.
+Physical, Data Link, Network, Transport, Session, Presentation, Application.
+Was ist eine Subnetzmaske?
+Eine Subnetzmaske trennt die IP-Adresse in einen Netzwerk- und einen Host-Anteil.
+Welchen Zweck erfüllt ein VLAN?
+Ein VLAN unterteilt ein physisches Netzwerk logisch in mehrere isolierte Broadcast-Domänen.
+Was ist der Unterschied zwischen IPv4 und IPv6 (Hauptmerkmale)?
+IPv4 nutzt 32-Bit-Adressen, während IPv6 128-Bit-Adressen für einen massiv größeren Adressraum verwendet.
+Erklären Sie den Begriff "Virtualisierung".
+Virtualisierung ermöglicht den Betrieb mehrerer isolierter Betriebssysteme auf einer einzigen physischen Hardware.
+Was ist eine DMZ (Demilitarized Zone)?
+Eine DMZ ist ein isoliertes Netzwerksegment, das öffentlich erreichbare Dienste vom internen Netz trennt.
+Was versteht man unter "Active Directory" (AD)?
+Active  Directory  ist  der  zentrale  Verzeichnisdienst  von  Microsoft  zur  Verwaltung  von  Benutzern,  Gruppen  und
+Computern.
+Wie funktioniert das Public-Key-Verfahren (Asymmetrische Verschlüsselung)?
+Es  nutzt  ein  Schlüsselpaar  aus  einem  öffentlichen  Schlüssel  zum  Verschlüsseln  und  einem  privaten  Schlüssel  zum
+Entschlüsseln.
+Was ist ein Proxy-Server?
+Ein  Proxy-Server  fungiert  als  Vermittler  zwischen  einem  Client  und  einem  Zielserver,  um  Anfragen  zu  filtern  oder  zu
+beschleunigen.
+Nennen Sie drei Vorteile von Glasfaserkabeln gegenüber Kupferkabeln.
+Höhere Bandbreite, größere Reichweite und Unempfindlichkeit gegenüber elektromagnetischen Störungen.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist "Hyper-V"?
+Hyper-V ist die Virtualisierungsplattform von Microsoft zur Erstellung und Verwaltung virtueller Maschinen.
+Beschreiben Sie den "Three-Way-Handshake" bei TCP.
+Der Verbindungsaufbau erfolgt über die drei Schritte SYN, SYN-ACK und ACK.
+Was ist ein VPN?
+Ein VPN stellt eine verschlüsselte und sichere Verbindung über ein unsicheres Netzwerk wie das Internet her.
+Erklären Sie den Begriff "Latenz".
+Latenz bezeichnet die Verzögerungszeit zwischen einer Anfrage und der entsprechenden Antwort im Netzwerk.
+Was ist der Unterschied zwischen inkrementellem und differenziellem Backup?
+Inkrementell sichert Änderungen seit der letzten Sicherung, differenziell alle Änderungen seit dem letzten Voll-Backup.
+Was ist ein USV-Gerät?
+Eine      USV      (Unterbrechungsfreie      Stromversorgung)      schützt      IT-Systeme      vor      Stromausfällen      und
+Spannungsschwankungen.
+Welche Funktion hat ICMP?
+ICMP dient dem Austausch von Diagnose- und Fehlermeldungen in IP-Netzwerken, wie etwa bei "ping".
+Was ist "Skalierbarkeit" in einem Rechenzentrum?
+Skalierbarkeit ist die Fähigkeit eines Systems, bei steigenden Anforderungen durch zusätzliche Ressourcen erweitert zu
+werden.
+Erklären Sie den Begriff "Cloud Computing" (SaaS, PaaS, IaaS).
+Cloud Computing bietet IT-Ressourcen über das Internet als Infrastruktur (IaaS), Plattform (PaaS) oder Software (SaaS)
+an.
+Was ist eine Firewall?
+Eine Firewall überwacht und filtert den Netzwerkverkehr basierend auf festgelegten Sicherheitsregeln.
+Was ist der Unterschied zwischen SSH und Telnet?
+SSH verschlüsselt die gesamte Kommunikation, während Telnet Daten im Klartext überträgt.
+Was bedeutet "Redundanz" in der IT?
+Redundanz   ist   das   Vorhalten   zusätzlicher   Ressourcen,   um   beim   Ausfall   einer   Komponente   den   Betrieb
+aufrechtzuerhalten.
+Was ist SNMP?
+SNMP ist ein Protokoll zur Überwachung und Steuerung von Netzwerkgeräten aus der Ferne.
+Beschreiben Sie das Prinzip von "Load Balancing".
+Load Balancing verteilt eingehende Netzwerkanfragen auf mehrere Server, um die Last zu optimieren.
+Was ist ein "Root-Server"?
+Ein  Root-Server  ist  ein  DNS-Server  auf  der  obersten  Hierarchieebene,  der  Anfragen  an  Top-Level-Domain-Server
+weiterleitet.
+Was ist der Unterschied zwischen einer HDD und einer SSD?
+HDDs  speichern  Daten  magnetisch  auf  rotierenden  Scheiben,  während  SSDs  Flash-Speicher  ohne  bewegliche  Teile
+nutzen.
+Was ist ein MAC-Adress-Filter?
+Ein  MAC-Filter  erlaubt  oder  verweigert  den  Netzwerkzugriff  basierend  auf  der  eindeutigen  Hardware-Adresse  der
+Geräte.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Wofür steht die Abkürzung PoE?
+PoE steht für Power over Ethernet und ermöglicht die Stromversorgung von Geräten über das Netzwerkkabel.
+Was ist ein "DDoS-Angriff"?
+Ein DDoS-Angriff überlastet einen Dienst durch massenhafte Anfragen von vielen verschiedenen Quellen gleichzeitig.
+Was ist der Unterschied zwischen einem SAN und einem NAS?
+Ein NAS ist ein Dateiserver im Netzwerk, während ein SAN ein dediziertes Hochgeschwindigkeitsnetz für Blockspeicher
+ist.
+Erklären Sie den Begriff "Latency" im Netzwerk.
+Latenz ist die Zeitspanne, die ein Datenpaket benötigt, um von der Quelle zum Ziel zu gelangen.
+Was ist ein "Patchpanel"?
+Ein Patchpanel ist ein passives Verteilerfeld, das die fest verlegten Netzwerkkabel mit aktiven Komponenten verbindet.
+Welche Aufgabe hat die Registry unter Windows?
+Die   Registry   ist   die   zentrale   Datenbank   für   Konfigurationseinstellungen   des   Betriebssystems   und   installierter
+Programme.
+Was ist "Ping-of-Death"?
+Ein Ping-of-Death ist ein veralteter Angriff, bei dem übergroße IP-Pakete ein System zum Absturz bringen.
+Was ist "Phishing"?
+Phishing ist der Versuch, über gefälschte Nachrichten oder Webseiten an sensible Benutzerdaten zu gelangen.
+Was ist ein "Container" (z.B. Docker) im Vergleich zu einer VM?
+Container teilen sich den Kernel des Host-Betriebssystems und sind dadurch leichtgewichtiger als virtuelle Maschinen.
+Erklären Sie "Multicasting".
+Multicasting sendet Datenpakete gleichzeitig an eine Gruppe von Empfängern statt an alle oder nur einen.
+Was ist die Funktion von NAT (Network Address Translation)?
+NAT übersetzt private IP-Adressen in eine öffentliche IP-Adresse, um Internetzugang für interne Geräte zu ermöglichen.
+Was ist ein "Backbone"?
+Ein  Backbone  ist  der  zentrale  Hochgeschwindigkeits-Teil  eines  Netzwerks,  der  verschiedene  Teilnetze  miteinander
+verbindet.
+Nennen Sie gängige Portnummern für HTTP, HTTPS, SSH und RDP.
+HTTP: 80, HTTPS: 443, SSH: 22, RDP: 3389.
+Was ist "Social Engineering"?
+Social  Engineering  ist  die  psychologische  Manipulation  von  Personen,  um  unbefugten  Zugriff  auf  Informationen  zu
+erlangen.
+Was ist eine "Group Policy" (GPO)?
+GPOs sind Richtlinien in Windows-Netzwerken zur zentralen Konfiguration von Benutzer- und Computereinstellungen.
+Was ist der Unterschied zwischen statischem und dynamischem Routing?
+Statisches  Routing  wird  manuell  konfiguriert,  während  dynamisches  Routing  Pfade  automatisch  über  Protokolle
+berechnet.
+Was ist "Quality of Service" (QoS)?
+QoS priorisiert bestimmten Netzwerkverkehr, um die Dienstgüte für zeitkritische Anwendungen sicherzustellen.
+Was versteht man unter "Baudrate"?
+Die Baudrate gibt die Anzahl der Symbolwechsel pro Sekunde bei der Datenübertragung an.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist ein "Type-1 Hypervisor"?
+Ein Type-1 Hypervisor läuft direkt auf der Hardware ohne ein darunterliegendes Betriebssystem.
+Was ist "Port Forwarding"?
+Port Forwarding leitet Anfragen von einem externen Port an ein spezifisches Gerät im internen Netzwerk weiter.
+Erklären Sie den Begriff "Cluster".
+Ein Cluster ist ein Verbund mehrerer Computer, die nach außen wie ein einzelnes System agieren.
+Was ist ein "Loopback-Adapter"?
+Ein  Loopback-Adapter  ist  eine  virtuelle  Netzwerkschnittstelle  zur  Kommunikation  des  Computers  mit  sich  selbst
+(127.0.0.1).
+Was ist "Man-in-the-Middle"?
+Bei  einem  Man-in-the-Middle-Angriff  schaltet  sich  ein  Angreifer  unbemerkt  in  die  Kommunikation  zwischen  zwei
+Partnern ein.
+Was ist "Zero Trust Architecture"?
+Zero  Trust  ist  ein  Sicherheitskonzept,  bei  dem  keinem  Gerät  oder  Benutzer  standardmäßig  vertraut  wird,  egal  wo  sie
+sich befinden.
+Was ist der Unterschied zwischen Bit und Byte?
+Ein Bit ist die kleinste Informationseinheit (0 oder 1), während ein Byte aus acht Bits besteht.
+Was ist eine "Hot-Swap"-fähige Komponente?
+Hot-Swap-Komponenten können im laufenden Betrieb ohne Systemneustart ausgetauscht werden.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Teil 2: Fachinformatiker Anwendungsentwicklung (FIAE) - AP1
+Was ist der Unterschied zwischen einem Compiler und einem Interpreter?
+Ein  Compiler  übersetzt  den  gesamten  Quellcode  vorab  in  Maschinencode,  während  ein  Interpreter  ihn  Zeile  für  Zeile
+ausführt.
+Was versteht man unter Objektorientierter Programmierung (OOP)?
+OOP ist ein Programmierparadigma, das Softwarestrukturen durch Objekte und deren Interaktionen abbildet.
+Nennen Sie die vier Grundpfeiler der OOP.
+Abstraktion, Kapselung, Vererbung und Polymorphismus.
+Was ist eine Klasse, was ein Objekt?
+Eine Klasse ist der Bauplan für Objekte, während ein Objekt eine konkrete Instanz dieser Klasse ist.
+Was ist ein Konstruktor?
+Ein Konstruktor ist eine spezielle Methode, die beim Erzeugen eines Objekts zur Initialisierung aufgerufen wird.
+Erklären Sie den Begriff "Vererbung".
+Vererbung  erlaubt  es  einer  Klasse,  Eigenschaften  und  Methoden  einer  anderen  Klasse  zu  übernehmen  und  zu
+erweitern.
+Was bedeutet "Polymorphismus"?
+Polymorphismus ermöglicht es, dass verschiedene Klassen auf denselben Methodenaufruf unterschiedlich reagieren.
+Was ist der Unterschied zwischen einem Array und einer Liste?
+Ein Array hat meist eine feste Größe, während eine Liste dynamisch wachsen und schrumpfen kann.
+Was ist eine "Endlosschleife" und wie entsteht sie?
+Eine Endlosschleife läuft unendlich, weil ihre Abbruchbedingung niemals erfüllt wird.
+Erklären Sie das MVC-Entwurfsmuster (Model-View-Controller).
+MVC trennt die Daten (Model), die Darstellung (View) und die Programmlogik (Controller) voneinander.
+Was ist SQL?
+SQL ist eine standardisierte Sprache zur Abfrage und Verwaltung von relationalen Datenbanken.
+Was ist der Unterschied zwischen INNER JOIN und LEFT JOIN?
+INNER  JOIN  gibt  nur  übereinstimmende  Datensätze  zurück,  während  LEFT  JOIN  alle  Datensätze  der  linken  Tabelle
+einschließt.
+Was versteht man unter "Normalisierung" bei Datenbanken?
+Normalisierung ist die Strukturierung von Daten, um Redundanzen zu minimieren und Konsistenz zu wahren.
+Was ist ein "Primärschlüssel"?
+Ein Primärschlüssel identifiziert jeden Datensatz in einer Datenbanktabelle eindeutig.
+Was ist ein "Fremdschlüssel"?
+Ein Fremdschlüssel verweist auf den Primärschlüssel einer anderen Tabelle, um Beziehungen herzustellen.
+Erklären Sie den Begriff "API".
+Eine    API    ist    eine    Schnittstelle,    die    den    Datenaustausch    und    die    Interaktion    zwischen    verschiedenen
+Softwareanwendungen ermöglicht.
+Was ist der Unterschied zwischen einer GET- und einer POST-Anfrage bei HTTP?
+GET überträgt Daten sichtbar in der URL, während POST Daten im Nachrichtenkörper mitsendet.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist ein "Algorithmus"?
+Ein Algorithmus ist eine präzise Handlungsanweisung zur Lösung eines Problems in endlichen Schritten.
+Was ist der Unterschied zwischen "Call by Value" und "Call by Reference"?
+Call by Value übergibt eine Kopie des Wertes, Call by Reference übergibt die Speicheradresse des Originals.
+Was ist "Clean Code"?
+Clean Code bezeichnet gut strukturierten und leicht lesbaren Quellcode, der einfach zu warten ist.
+Erklären Sie das Wasserfallmodell.
+Das Wasserfallmodell ist ein lineares Vorgehensmodell, bei dem Phasen nacheinander ohne Rücksprünge durchlaufen
+werden.
+Was ist "Agile Softwareentwicklung" (z.B. Scrum)?
+Agile Entwicklung setzt auf iterative Prozesse, Flexibilität und enge Zusammenarbeit im Team.
+Was ist ein "Sprint" in Scrum?
+Ein Sprint ist ein festgelegter Zeitraum, in dem ein Team ein fertiges Teilprodukt erstellt.
+Was ist Git und wofür nutzt man "Branches"?
+Git ist ein Versionsverwaltungssystem; Branches ermöglichen das parallele Arbeiten an verschiedenen Features.
+Was ist ein "Unit Test"?
+Ein Unit Test prüft die korrekte Funktion kleinster, isolierter Teile des Quellcodes.
+Erklären Sie den Begriff "Refactoring".
+Refactoring verbessert die interne Struktur des Codes, ohne sein äußeres Verhalten zu ändern.
+Was ist eine IDE?
+Eine IDE ist eine integrierte Entwicklungsumgebung, die Werkzeuge wie Editor, Compiler und Debugger bündelt.
+Was ist der Unterschied zwischen einer funktionalen und einer prozeduralen Programmiersprache?
+Prozedurale   Sprachen   basieren   auf   Befehlsfolgen,   funktionale   Sprachen   auf   der   Auswertung   mathematischer
+Funktionen.
+Was ist JSON?
+JSON  ist  ein  leichtgewichtiges  Datenaustauschformat,  das  für  Menschen  einfach  lesbar  und  für  Maschinen  leicht  zu
+verarbeiten ist.
+Was ist XML?
+XML ist eine erweiterbare Auszeichnungssprache zur hierarchischen Darstellung strukturierter Daten.
+Was ist eine "Exception" und wie behandelt man sie?
+Eine Exception ist ein Laufzeitfehler, der meist mit try-catch-Blöcken abgefangen und verarbeitet wird.
+Was ist der Unterschied zwischen einer abstrakten Klasse und einem Interface?
+Abstrakte   Klassen   können   Code   enthalten,   während   Interfaces   nur   Methodensignaturen   ohne   Implementierung
+definieren.
+Was ist eine "Rekursion"?
+Rekursion ist eine Programmiertechnik, bei der sich eine Funktion selbst aufruft, um ein Problem zu lösen.
+Was versteht man unter "Responsive Design"?
+Responsive Design passt das Layout einer Webseite automatisch an die Bildschirmgröße des Endgeräts an.
+Was ist "Backend" und "Frontend"?
+Frontend  ist  der  sichtbare  Teil  der  Anwendung  für  den  Nutzer,  Backend  die  Logik  und  Datenverarbeitung  im
+Hintergrund.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist ein "Full-Stack-Entwickler"?
+Ein Full-Stack-Entwickler beherrscht sowohl die Frontend- als auch die Backend-Entwicklung.
+Was ist die "Big O Notation"?
+Die Big O Notation beschreibt die Komplexität und Skalierbarkeit eines Algorithmus in Bezug auf Zeit oder Speicher.
+Erklären Sie den Begriff "Deadlock".
+Ein Deadlock ist ein Zustand, in dem sich zwei Prozesse gegenseitig blockieren, da jeder auf Ressourcen des anderen
+wartet.
+Was ist eine "Dokumentenorientierte Datenbank" (NoSQL)?
+Diese Datenbanken speichern Daten flexibel in Dokumenten (z.B. JSON) statt in festen Tabellenstrukturen.
+Was ist "Continuous Integration" (CI)?
+CI  ist  der  Prozess  des  automatisierten  Zusammenführens  und  Testens  von  Codeänderungen  in  ein  gemeinsames
+Repository.
+Was ist ein "Design Pattern"?
+Ein Design Pattern ist eine bewährte Lösungsschablone für wiederkehrende Probleme in der Softwarearchitektur.
+Was ist "Dependency Injection"?
+Dependency Injection ist ein Entwurfsmuster, bei dem Abhängigkeiten von außen in ein Objekt hineingereicht werden.
+Was ist der Unterschied zwischen == und === in Sprachen wie JavaScript?
+== vergleicht Werte mit Typumwandlung, während === sowohl Wert als auch Datentyp strikt vergleicht.
+Was ist eine "statische" Variable?
+Eine statische Variable gehört zur Klasse selbst und nicht zu einer einzelnen Instanz dieser Klasse.
+Was ist ein "NullPointer"?
+Ein NullPointer tritt auf, wenn ein Programm versucht, auf ein Objekt zuzugreifen, das nicht existiert (null ist).
+Erklären Sie "Pair Programming".
+Beim Pair Programming arbeiten zwei Entwickler gemeinsam an einem Rechner an demselben Code.
+Was ist ein "Use-Case-Diagramm"?
+Ein Use-Case-Diagramm stellt die Interaktionen zwischen Akteuren und einem System grafisch dar.
+Was ist der Unterschied zwischen deklarativer und imperativer Programmierung?
+Imperative Programmierung beschreibt das "Wie" (Schritte), deklarative Programmierung das "Was" (Ergebnis).
+Was ist "Legacy Code"?
+Legacy Code bezeichnet veralteten Quellcode, der oft schwer zu verstehen oder zu warten ist.
+Was ist ein "Stubs" oder "Mock Object" beim Testen?
+Stubs und Mocks sind Platzhalterobjekte, die das Verhalten echter Komponenten für Testzwecke simulieren.
+Was ist ein Framework?
+Ein Framework bietet ein vorgefertigtes Grundgerüst und Bibliotheken zur effizienten Entwicklung von Anwendungen.
+Was ist "SQL Injection" und wie verhindert man sie?
+SQL Injection ist ein Angriff über Datenbankabfragen, den man durch Prepared Statements verhindert.
+Was ist der Zweck eines "Lastenhefts"?
+Das Lastenheft beschreibt alle Anforderungen des Auftraggebers an das zu entwickelnde Produkt.
+Was ist der Zweck eines "Pflichtenhefts"?
+Das Pflichtenheft beschreibt detailliert, wie der Auftragnehmer die Anforderungen des Lastenhefts umsetzen will.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist "UML"?
+UML ist eine standardisierte grafische Sprache zur Modellierung und Dokumentation von Softwaresystemen.
+Was ist eine "Binäre Suche"?
+Die binäre Suche halbiert wiederholt den Suchbereich in einer sortierten Liste, um ein Element effizient zu finden.
+Was ist ein "Boolean"?
+Ein Boolean ist ein logischer Datentyp, der nur die Werte wahr (true) oder falsch (false) annehmen kann.
+Was ist "Garbage Collection"?
+Die  Garbage  Collection  ist  eine  automatische  Speicherverwaltung,  die  nicht  mehr  benötigte  Objekte  aus  dem  RAM
+entfernt.
+Erklären Sie den Begriff "Kapselung" (Encapsulation).
+Kapselung verbirgt die internen Details eines Objekts und erlaubt den Zugriff nur über definierte Schnittstellen.
+Was ist eine "Umgebungsvariable"?
+Umgebungsvariablen  sind  dynamische  Werte  des  Betriebssystems,  die  das  Verhalten  von  Prozessen  beeinflussen
+können.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Teil 3: Fachinformatiker Systemintegration (FISI) - AP2
+Was ist der Unterschied zwischen einem Werkvertrag und einem Dienstvertrag?
+Beim Werkvertrag wird ein konkreter Erfolg geschuldet, beim Dienstvertrag lediglich die Bemühung.
+Erklären Sie das ökonomische Prinzip (Minimal- und Maximalprinzip).
+Minimalprinzip: Ziel mit wenig Mitteln erreichen; Maximalprinzip: Mit festen Mitteln maximales Ziel erreichen.
+Was ist eine GmbH und wer haftet in welchem Umfang?
+Eine GmbH ist eine Kapitalgesellschaft, bei der die Haftung auf das Gesellschaftsvermögen beschränkt ist.
+Nennen Sie drei Pflichten des Auszubildenden laut Berufsbildungsgesetz.
+Lernpflicht, Sorgfaltspflicht und die Pflicht zur Einhaltung der Betriebsordnung.
+Was versteht man unter "Business Continuity Management" (BCM)?
+BCM umfasst Strategien zur Sicherstellung des Fortbestands eines Unternehmens bei kritischen Vorfällen.
+Erklären Sie das Ziel einer Nutzwertanalyse.
+Die Nutzwertanalyse dient der systematischen Entscheidungsfindung durch den Vergleich verschiedener Alternativen.
+Was ist der Unterschied zwischen einer Vollmacht und einer Prokura?
+Eine   Vollmacht   ist   eine   einfache   Vertretungsmacht,   während   die   Prokura   eine   weitreichende   gesetzliche
+Handelsvollmacht ist.
+Nennen Sie die Phasen des PDCA-Zyklus (Deming-Kreis).
+Plan (Planen), Do (Ausführen), Check (Prüfen) und Act (Handeln).
+Was ist ein "Service Level Agreement" (SLA)?
+Ein SLA ist ein Vertrag, der die Qualität und den Umfang einer Dienstleistung verbindlich festlegt.
+Beschreiben Sie den Aufbau einer Balanced Scorecard.
+Sie betrachtet ein Unternehmen aus vier Perspektiven: Finanzen, Kunden, Prozesse und Entwicklung.
+Was ist der Unterschied zwischen CAPEX und OPEX?
+CAPEX sind Investitionsausgaben für langfristige Güter, OPEX sind laufende Betriebskosten.
+Erklären Sie den Begriff "Total Cost of Ownership" (TCO).
+TCO berechnet alle anfallenden Kosten eines Produkts über dessen gesamten Lebenszyklus hinweg.
+Was ist eine Amortisationsrechnung?
+Sie ermittelt den Zeitraum, in dem eine Investition durch die daraus resultierenden Erträge zurückgezahlt wird.
+Definieren Sie den Begriff "Asset Management" in der IT.
+Asset Management ist die systematische Verwaltung und Überwachung aller IT-Ressourcen eines Unternehmens.
+Was ist der Unterschied zwischen einer GmbH und einer AG?
+Die GmbH ist personenbezogener und hat ein geringeres Stammkapital als die börsenfähige AG.
+Erklären Sie die DSGVO-Grundsätze "Zweckbindung" und "Datensparsamkeit".
+Zweckbindung   erlaubt   Datenverarbeitung   nur   für   definierte   Ziele,   Datensparsamkeit   fordert   die   Erhebung   nur
+notwendiger Daten.
+Was ist ein Auftragsverarbeitungsvertrag (AVV)?
+Ein AVV regelt die datenschutzkonforme Verarbeitung personenbezogener Daten durch einen externen Dienstleister.
+Welche Aufgabe hat der Datenschutzbeauftragte in einem Unternehmen?
+Er überwacht die Einhaltung von Datenschutzvorschriften und berät die Geschäftsleitung sowie Mitarbeiter.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Erklären Sie das Konzept von "Infrastructure as Code" (IaC).
+IaC   ermöglicht   die   automatisierte   Verwaltung   und   Bereitstellung   von   IT-Infrastruktur   über   maschinenlesbare
+Definitionsdateien.
+Was ist der Unterschied zwischen horizontaler und vertikaler Skalierung?
+Vertikale Skalierung erhöht die Leistung eines einzelnen Knotens, horizontale Skalierung fügt weitere Knoten hinzu.
+Was versteht man unter "Orchestrierung" (z. B. Kubernetes)?
+Orchestrierung automatisiert die Bereitstellung, Verwaltung und Skalierung von Container-Anwendungen.
+Beschreiben Sie die Funktion eines Content Delivery Networks (CDN).
+Ein CDN verteilt Inhalte über regional verteilte Server, um Ladezeiten für Nutzer weltweit zu verkürzen.
+Was ist "Edge Computing"?
+Edge Computing verarbeitet Daten dezentral direkt am Entstehungsort statt in einem zentralen Rechenzentrum.
+Erklären Sie das "Shared Responsibility Model" in der Cloud.
+Es definiert die Aufteilung der Sicherheitsverantwortung zwischen dem Cloud-Anbieter und dem Kunden.
+Was ist der Unterschied zwischen einer Public, Private und Hybrid Cloud?
+Public Cloud ist öffentlich, Private Cloud exklusiv für eine Organisation, Hybrid Cloud kombiniert beide Modelle.
+Was ist eine "Serverless Architecture" (FaaS)?
+Hierbei  führt  der  Cloud-Anbieter  Code  ohne  dauerhafte  Serverinstanzen  aus  und  rechnet  nur  die  tatsächliche
+Nutzungszeit ab.
+Erklären Sie das Prinzip von "SIEM" (Security Information and Event Management).
+SIEM sammelt und analysiert Sicherheitsdaten aus verschiedenen Quellen in Echtzeit zur Erkennung von Bedrohungen.
+Was ist eine "Next-Generation Firewall" (NGFW)?
+Eine  NGFW  kombiniert  klassische  Paketfilterung  mit  modernen  Funktionen  wie  Deep  Packet  Inspection  und  Intrusion
+Prevention.
+Was ist der Unterschied zwischen IDS und IPS?
+Ein IDS erkennt und meldet Angriffe, während ein IPS diese zusätzlich aktiv blockiert.
+Erklären Sie "Sandboxing".
+Sandboxing  führt  Programme  in  einer  isolierten  Umgebung  aus,  um  das  Hauptsystem  vor  potenziellen  Schäden  zu
+schützen.
+Was ist "Multifaktor-Authentifizierung" (MFA)?
+MFA erfordert mindestens zwei unabhängige Nachweise zur Identitätsprüfung eines Benutzers.
+Was versteht man unter "Privileged Access Management" (PAM)?
+PAM ist eine Strategie zur Überwachung und Absicherung von Konten mit erweiterten Zugriffsrechten.
+Was ist ein "Penetration Test"?
+Ein Pentest ist ein autorisierter, simulierter Angriff auf ein System, um Sicherheitslücken zu identifizieren.
+Erklären Sie den Begriff "ITIL" (IT Infrastructure Library).
+ITIL ist ein Framework mit Best Practices für das IT-Service-Management.
+Was ist der Unterschied zwischen einem Incident und einem Problem laut ITIL?
+Ein Incident ist eine ungeplante Störung, ein Problem ist die unbekannte Ursache einer oder mehrerer Störungen.
+Was ist ein "Change Management"-Prozess?
+Change    Management    steuert    die    kontrollierte    Durchführung    von    Änderungen    an    der    IT-Infrastruktur    zur
+Risikominimierung.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Beschreiben Sie die "Configuration Management Database" (CMDB).
+Die CMDB ist eine Datenbank, die alle IT-Komponenten und deren Beziehungen untereinander speichert.
+Was ist "Monitoring" vs. "Logging"?
+Monitoring überwacht den aktuellen Systemzustand, während Logging Ereignisse zur späteren Analyse protokolliert.
+Erklären Sie das SNMPv3-Protokoll (Vorteile gegenüber v1/v2).
+SNMPv3 bietet im Gegensatz zu älteren Versionen Verschlüsselung und starke Authentifizierung.
+Was ist "High Availability" (Verfügbarkeit in %)?
+Hochverfügbarkeit garantiert den Systembetrieb über einen definierten Zeitraum, oft angestrebt als 99,9% oder höher.
+Erklären Sie das "Spanning Tree Protocol" (STP).
+STP verhindert redundante Schleifen in Ethernet-Netzwerken durch das gezielte Deaktivieren von Pfaden.
+Was ist BGP (Border Gateway Protocol)?
+BGP ist das Standard-Routingprotokoll im Internet, das den Datenaustausch zwischen autonomen Systemen regelt.
+Was ist der Unterschied zwischen IPv6 Link-Local und Global Unicast Adressen?
+Link-Local-Adressen gelten nur im lokalen Segment, Global Unicast Adressen sind weltweit im Internet routingfähig.
+Erklären Sie "Dual Stack" bei der IPv6-Umstellung.
+Dual Stack ermöglicht den gleichzeitigen Betrieb von IPv4 und IPv6 auf denselben Netzwerkgeräten.
+Was ist SD-WAN?
+SD-WAN   nutzt   Software   zur   intelligenten   Steuerung   und   Optimierung   des   Datenverkehrs   über   verschiedene
+Weitverkehrsverbindungen.
+Was ist "Microsegmentation" im Netzwerk?
+Mikrosegmentierung unterteilt Netzwerke in kleinste Einheiten, um die Ausbreitung von Angriffen zu verhindern.
+Erklären Sie den Begriff "Dark Fiber".
+Dark Fiber bezeichnet ungenutzte Glasfaserleitungen, die ohne aktive Übertragungstechnik vermietet werden.
+Was ist eine "Site-to-Site VPN" im Vergleich zu "Client-to-Site"?
+Site-to-Site verbindet ganze Netzwerke, Client-to-Site verbindet einzelne Endgeräte mit einem Netzwerk.
+Beschreiben Sie das Ziel einer IST-Analyse.
+Die IST-Analyse erfasst den aktuellen Zustand eines Systems oder Prozesses als Basis für Verbesserungen.
+Was ist ein SOLL-Konzept?
+Ein SOLL-Konzept definiert den Zielzustand und die Anforderungen für ein geplantes Projekt.
+Erklären Sie die "kritische Pfad-Methode" im Projektmanagement.
+Sie identifiziert die Abfolge von Aufgaben, die die Gesamtdauer eines Projekts bestimmen.
+Was ist ein Gantt-Diagramm?
+Ein Gantt-Diagramm visualisiert den zeitlichen Ablauf von Projektaufgaben auf einer Zeitachse.
+Was versteht man unter "Stakeholder-Management"?
+Es umfasst die Identifikation und Einbeziehung aller Personen, die ein Interesse am Projekterfolg haben.
+Was ist ein "Meilenstein"?
+Ein Meilenstein markiert ein wichtiges Ereignis oder den Abschluss einer wesentlichen Phase im Projekt.
+Erklären Sie den Unterschied zwischen Verifikation und Validierung.
+Verifikation prüft die korrekte Umsetzung der Spezifikation, Validierung prüft die Eignung für den Einsatzzweck.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist eine Risikoanalyse?
+Sie identifiziert und bewertet potenzielle Gefahren für ein Projekt, um Gegenmaßnahmen zu planen.
+Was ist der Unterschied zwischen einem funktionalen und nicht-funktionalen Test?
+Funktionale Tests prüfen "was" das System tut, nicht-funktionale Tests prüfen "wie" (z.B. Performance) es das tut.
+Erklären Sie den Begriff "Compliance".
+Compliance bezeichnet die Einhaltung von gesetzlichen Regeln, Richtlinien und internen Vorgaben im Unternehmen.
+Was ist ein "Business Impact Profile"?
+Es analysiert die Auswirkungen von Geschäftsprozessunterbrechungen auf das Unternehmen.
+Was ist die Aufgabe der IHK bei der Abschlussprüfung?
+Die IHK organisiert die Prüfungen, stellt die Zeugnisse aus und überwacht die Einhaltung der Prüfungsordnung.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Teil 4: Fachinformatiker Anwendungsentwicklung (FIAE) - AP2
+Was ist der Unterschied zwischen funktionalen und nicht-funktionalen Anforderungen?
+Funktionale   Anforderungen   beschreiben   das   Verhalten   des   Systems,   nicht-funktionale   Anforderungen   dessen
+Qualitätsmerkmale.
+Erklären Sie das "Kano-Modell".
+Das Kano-Modell teilt Kundenanforderungen in Basis-, Leistungs- und Begeisterungsmerkmale ein.
+Was ist ein "Product Backlog" in Scrum?
+Das Product Backlog ist eine priorisierte Liste aller Anforderungen und Features für ein Produkt.
+Welche Rolle hat der "Scrum Master"?
+Der Scrum Master unterstützt das Team bei der Einhaltung des Scrum-Prozesses und beseitigt Hindernisse.
+Was ist das Ziel eines "Daily Standups"?
+Das Daily dient dem kurzen täglichen Austausch über Fortschritte, Pläne und Probleme im Team.
+Erklären Sie "Kanban" und das Prinzip der "WIP-Limits".
+Kanban   visualisiert   den   Arbeitsfluss;   WIP-Limits   begrenzen   die   Anzahl   gleichzeitig   bearbeiteter   Aufgaben   zur
+Effizienzsteigerung.
+Was ist eine "User Story"?
+Eine User Story beschreibt eine Anforderung aus der Sicht des Anwenders in Alltagssprache.
+Erklären Sie "Planning Poker".
+Planning Poker ist eine spielerische Methode zur konsensbasierten Schätzung des Aufwands von Aufgaben.
+Was ist der Unterschied zwischen Scrum und Wasserfall (hinsichtlich Budget/Zeit)?
+Scrum fixiert Zeit und Ressourcen bei variablem Umfang, Wasserfall fixiert den Umfang bei variabler Zeit/Kosten.
+Was ist "Test Driven Development" (TDD)?
+TDD ist eine Methode, bei der automatisierte Tests vor dem eigentlichen Programmcode geschrieben werden.
+Erklären Sie das "V-Modell XT".
+Das V-Modell XT ist ein Vorgehensmodell, das Entwicklungsphasen direkt entsprechenden Testphasen gegenüberstellt.
+Was ist eine "Burn-Down-Chart"?
+Ein Burn-Down-Chart visualisiert die verbleibende Arbeit im Verhältnis zur verbleibende Zeit eines Sprints.
+Erklären Sie das "Singleton" Design Pattern.
+Das Singleton stellt sicher, dass von einer Klasse nur eine einzige Instanz existiert.
+Was ist das "Observer" Pattern?
+Das   Observer   Pattern   informiert   mehrere   abhängige   Objekte   automatisch   über   Zustandsänderungen   eines
+beobachteten Objekts.
+Erklären Sie die "Factory" Methode.
+Die Factory Methode delegiert die Objekterzeugung an spezialisierte Unterklassen oder Methoden.
+Was versteht man unter "Inversion of Control" (IoC)?
+IoC ist ein Prinzip, bei dem die Kontrolle über den Programmfluss an ein Framework oder einen Container abgegeben
+wird.
+Erklären Sie "Microservices" im Gegensatz zu einer "Monolith"-Architektur.
+Microservices  teilen  eine  Anwendung  in  kleine,  unabhängige  Dienste  auf,  während  ein  Monolith  ein  einzelner,  großer
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Block ist.
+Was ist eine "RESTful API" (Prinzipien)?
+Eine RESTful API nutzt HTTP-Methoden und ist zustandslos, um Ressourcen über eindeutige URIs anzusprechen.
+Was ist der Unterschied zwischen SOAP und REST?
+SOAP ist ein strenges, XML-basiertes Protokoll, während REST ein flexibler Architekturstil meist auf JSON-Basis ist.
+Erklären Sie den Begriff "HATEOAS".
+HATEOAS ermöglicht es Clients, eine REST-API dynamisch über Links in den Serverantworten zu navigieren.
+Was ist "GraphQL"?
+GraphQL ist eine Abfragesprache für APIs, die es Clients erlaubt, exakt die benötigten Daten anzufordern.
+Was ist eine "Atomare Operation" (ACID) in Datenbanken?
+Eine atomare Operation wird entweder ganz oder gar nicht ausgeführt, um Datenkonsistenz zu garantieren.
+Erklären Sie "BASE" im Kontext von NoSQL.
+BASE steht für Verfügbarkeit und eventuelle Konsistenz als Alternative zum strengen ACID-Modell.
+Was ist der Unterschied zwischen einer relationalen und einer Graph-Datenbank?
+Relationale  Datenbanken  nutzen  Tabellen,  Graph-Datenbanken  speichern  Daten  und  deren  Beziehungen  als  Knoten
+und Kanten.
+Was ist ein "Index" in einer Datenbank und wie verbessert er die Performance?
+Ein Index ist eine Datenstruktur, die den schnellen Zugriff auf Datensätze ohne vollständigen Tabellenscan ermöglicht.
+Erklären Sie "Database Sharding".
+Sharding verteilt eine große Datenbank horizontal auf mehrere Server, um Last und Datenmenge zu bewältigen.
+Was ist ein "Stored Procedure"?
+Eine Stored Procedure ist ein im Datenbanksystem gespeichertes und vorkompiliertes Programmsegment.
+Was ist ein "Datenbank-Trigger"?
+Ein  Trigger  ist  eine  Aktion,  die  automatisch  bei  bestimmten  Ereignissen  (z.B.  INSERT)  in  der  Datenbank  ausgeführt
+wird.
+Erklären Sie "Object-Relational Mapping" (ORM).
+ORM bildet Objekte einer Programmiersprache automatisch auf Tabellen einer relationalen Datenbank ab.
+Was ist der Unterschied zwischen Black-Box- und White-Box-Testing?
+Black-Box prüft Funktionen ohne Kenntnis des Quellcodes, White-Box prüft die interne Logik des Codes.
+Was ist ein "Integrationstest"?
+Ein Integrationstest prüft das korrekte Zusammenspiel mehrerer isolierter Softwarekomponenten.
+Erklären Sie "Regressionstests".
+Regressionstests  stellen  sicher,  dass  neue  Änderungen  keine  Fehler  in  bereits  funktionierenden  Programmteilen
+verursachen.
+Was ist "Code Coverage" (Testabdeckung)?
+Code Coverage gibt an, welcher Prozentsatz des Quellcodes durch automatisierte Tests ausgeführt wurde.
+Was ist ein "Syntaxfehler" vs. "Logikfehler"?
+Syntaxfehler verletzen die Sprachregeln und verhindern das Kompilieren, Logikfehler führen zu falschen Ergebnissen.
+Erklären Sie den Begriff "Technical Debt" (Technische Schulden).
+Technische Schulden entstehen durch schnelle, unsaubere Lösungen, die später aufwendig korrigiert werden müssen.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist "Big O" für eine einfache For-Schleife vs. verschachtelte Schleife?
+Eine einfache Schleife hat meist O(n), eine zweifach verschachtelte Schleife O(n2).
+Erklären Sie den Datentyp "Pointer" (Zeiger).
+Ein Pointer ist eine Variable, die die Speicheradresse einer anderen Variable speichert.
+Was ist ein "Stack" vs. ein "Heap" im Arbeitsspeicher?
+Der Stack verwaltet lokale Variablen automatisch, der Heap dient der dynamischen Speicherzuweisung zur Laufzeit.
+Erklären Sie "Concurrency" (Nebenläufigkeit) vs. "Parallelism".
+Nebenläufigkeit lässt Aufgaben abwechselnd fortschreiten, Parallelismus führt sie gleichzeitig auf mehreren Kernen aus.
+Was ist ein "Race Condition"?
+Eine Race Condition tritt auf, wenn das Ergebnis einer Operation von der unvorhersehbaren zeitlichen Abfolge mehrerer
+Prozesse abhängt.
+Erklären Sie "Idempotenz" bei HTTP-Methoden.
+Eine Methode ist idempotent, wenn mehrfache identische Anfragen dasselbe Ergebnis liefern wie eine einzelne.
+Was ist der Unterschied zwischen "Authentifizierung" und "Autorisierung"?
+Authentifizierung prüft die Identität, Autorisierung prüft die Berechtigungen eines Benutzers.
+Was ist "JWT" (JSON Web Token)?
+JWT ist ein kompaktes Format zur sicheren Übertragung von Informationen zwischen Parteien als JSON-Objekt.
+Erklären Sie "OAuth 2.0".
+OAuth  2.0  ist  ein  Protokoll,  das  Anwendungen  den  begrenzten  Zugriff  auf  Benutzerkonten  ohne  Passwortweitergabe
+ermöglicht.
+Was ist "Cross-Site Scripting" (XSS)?
+XSS ist ein Angriff, bei dem bösartige Skripte in vertrauenswürdige Webseiten eingeschleust werden.
+Was ist "Cross-Site Request Forgery" (CSRF)?
+CSRF bringt einen Nutzer dazu, ungewollte Aktionen auf einer Webseite auszuführen, bei der er angemeldet ist.
+Erklären Sie das Prinzip von "Symmetrischer Verschlüsselung" (AES).
+Symmetrische Verschlüsselung nutzt denselben geheimen Schlüssel sowohl zum Ver- als auch zum Entschlüsseln.
+Was ist ein "Hashing-Algorithmus" (z. B. SHA-256)?
+Ein Hashing-Algorithmus erzeugt aus beliebigen Daten einen eindeutigen digitalen Fingerabdruck fester Länge.
+Erklären Sie das "Single Responsibility Principle" (SOLID).
+Es besagt, dass jede Klasse nur eine einzige, klar definierte Verantwortung haben sollte.
+Was bedeutet das "Open/Closed Principle"?
+Softwareeinheiten sollten offen für Erweiterungen, aber geschlossen für Modifikationen sein.
+Erklären Sie "Liskov Substitution Principle".
+Unterklassen müssen so einsetzbar sein, dass sie ihre Basisklassen ohne Fehler ersetzen können.
+Was ist "Interface Segregation"?
+Clients sollten nicht gezwungen werden, von Interfaces abzuhängen, deren Methoden sie nicht nutzen.
+Erklären Sie "Dependency Inversion".
+Module hoher Ebene sollten nicht von Modulen niedriger Ebene abhängen, sondern beide von Abstraktionen.
+Was ist eine "Dokumentation für Endanwender" vs. "Systemdokumentation"?
+Endanwenderdoku erklärt die Bedienung, Systemdoku beschreibt die technische Architektur für Entwickler.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)
+Was ist der Unterschied zwischen "Open Source" und "Proprietärer Software"?
+Open Source erlaubt den freien Zugriff auf den Quellcode, proprietäre Software ist urheberrechtlich geschützt und meist
+kostenpflichtig.
+Was ist eine "EULA"?
+Eine EULA ist ein Endbenutzer-Lizenzvertrag, der die Nutzungsbedingungen für Software festlegt.
+Erklären Sie das Urheberrecht bei Softwareentwicklung im Angestelltenverhältnis.
+Das Urheberrecht verbleibt beim Entwickler, aber die ausschließlichen Nutzungsrechte gehen meist auf den Arbeitgeber
+über.
+Was ist "Pair Programming" (Vorteile)?
+Pair Programming verbessert die Codequalität und fördert den Wissensaustausch durch direkte Zusammenarbeit.
+Erklären Sie den Begriff "DevOps".
+DevOps ist eine Kultur, die Softwareentwicklung (Dev) und IT-Betrieb (Ops) für schnellere Auslieferungen eng verzahnt.
+Was ist ein "Product Owner"?
+Der  Product  Owner  trägt  die  Verantwortung  für  den  wirtschaftlichen  Erfolg  des  Produkts  und  die  Priorisierung  der
+Anforderungen.
+
+Antworten zum Fragenkatalog AP1 & AP2 (FISI/FIAE)

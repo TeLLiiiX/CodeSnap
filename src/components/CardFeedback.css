@@ -1,0 +1,84 @@
+.card-feedback {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+}
+
+.card-feedback--shake {
+  animation: card-shake 0.4s ease-out;
+}
+
+.card-feedback--shake-wrong {
+  animation: card-shake-wrong 0.38s ease-out;
+  background: radial-gradient(circle at 50% 50%, rgba(248, 113, 113, 0.14), transparent 55%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-feedback--shake {
+    animation: none;
+  }
+
+  .card-feedback--shake-wrong {
+    animation: none;
+    background: rgba(248, 113, 113, 0.08);
+  }
+}
+
+@keyframes card-shake-wrong {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes card-shake {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-4px); }
+  30% { transform: translateX(4px); }
+  45% { transform: translateX(-2px); }
+  60% { transform: translateX(2px); }
+  75% { transform: translateX(-1px); }
+}
+
+.card-feedback__particle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin: -3.5px 0 0 -3.5px;
+  background: radial-gradient(
+    circle at 30% 30%,
+    #fff6e8,
+    var(--color-accent) 45%,
+    color-mix(in srgb, var(--color-accent) 40%, #22c55e) 100%
+  );
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--color-accent-glow);
+  opacity: 0;
+  animation: particle-fly 0.65s var(--ease-out-expo, ease-out) var(--delay) forwards;
+}
+
+@keyframes particle-fly {
+  0% {
+    opacity: 1;
+    transform: rotate(var(--angle)) translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(-80px) scale(0);
+  }
+}

@@ -1,0 +1,20 @@
+
+
+### Kalkulation
+
+Vorgabe	
+Einzelkosten  	500.00 €
+Gemeinkostenzuschlag	35.0%
+Gewinnzuschlag	15.0%
+Kundenrabatt 	10.0%
+	
+	
+Ergebnis 	
+Kostenart	Betrag
+Einzelkosten 	500.00 €
+Gemeinkosten	
+= Selbstkosten	
+Gewinnzuschlag	
+= Barverkaufspreis	
+Kundenrabatt	
+Angebotspreis (netto)	

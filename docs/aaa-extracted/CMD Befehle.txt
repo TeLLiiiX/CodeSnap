@@ -1,0 +1,302 @@
+CMD-Befehle
+
+Inhalt
+
+Hardware & Systeminformationen	1
+
+Netzwerkbefehle (DNS, Routing, Connectivity)	2
+
+Erweiterte Diagnosebefehle	3
+
+Kompakte Übersicht (für Dokumentation)	4
+
+Tastenkombination	4
+
+Grafiktreiber-Reset	4
+
+System & Fenstersteuerung	4
+
+Navigation & Multitasking	5
+
+Datei-, Text- & Entwicklungsarbeit	5
+
+Admin- & Power-User-Shortcuts	5
+
+Bonus: Nützliche Shortcuts für Entwickler & IT‑Support	5
+
+
+
+Hardware & Systeminformationen 
+
+Systemübersicht
+
+systeminfo — Vollständige Systeminformationen inkl. BIOS, RAM, Hotfixes, OS-Version.
+
+wmic computersystem get model,name,manufacturer — Hersteller & Modell des Systems.
+
+wmic bios get serialnumber — Seriennummer des Geräts.
+
+CPU
+
+wmic cpu get name,NumberOfCores,NumberOfLogicalProcessors — CPU‑Modell, Kerne, Threads.
+
+RAM
+
+wmic memorychip get capacity,manufacturer,partnumber,speed — Physische RAM‑Module.
+
+systeminfo | find "Total Physical Memory" — Gesamter RAM.
+
+
+
+Mainboard
+
+wmic baseboard get product,manufacturer,serialnumber — Board‑Infos.
+
+
+
+Grafikkarte
+
+wmic path win32_VideoController get name,driverversion — GPU‑Modell & Treiberversion.
+
+nvidia-smi: Zeigt Echtzeit-Daten (Auslastung, Temperatur, Speicher) für NVIDIA-Grafikkarten an.
+
+
+
+Festplatten & Partitionen
+
+wmic diskdrive get model,size,serialnumber — Physische Laufwerke.
+
+wmic logicaldisk get name,description,freespace,size — Partitionen & Speicherplatz.
+
+chkdsk — Dateisystemprüfung.
+
+
+
+Netzwerkadapter (Hardware)
+
+wmic nic get name,macaddress — Netzwerkkarten & MAC‑Adressen.
+
+wmic nicconfig get description,ipaddress,macaddress — Adapter inkl. IP‑Infos.
+
+
+
+Netzwerkbefehle (DNS, Routing, Connectivity)
+
+IP‑Konfiguration
+
+ipconfig — Grundlegende IP‑Infos.
+
+ipconfig /all — Vollständige Netzwerkkonfiguration inkl. DNS, DHCP, MAC. itfux24.com
+
+ipconfig /release — IP-Adresse freigeben.
+
+ipconfig /renew — Neue IP vom DHCP anfordern.
+
+ipconfig /flushdns — DNS‑Cache löschen.
+
+ipconfig /displaydns — DNS‑Cache anzeigen.
+
+
+
+DNS‑Analyse
+
+nslookup <domain> — DNS‑Abfrage (A, AAAA, MX, etc.).
+
+nslookup + set type=mx — Mailserver abfragen.
+
+nslookup + server <DNS-IP> — DNS‑Server wechseln.
+
+Konnektivität testen
+
+ping <ziel> — Erreichbarkeit prüfen, Latenz messen.
+
+ping -t <ziel> — Dauerping.
+
+pathping <ziel> — Ping + Traceroute + Paketverlustanalyse.
+
+tracert <ziel> — Route zum Ziel anzeigen. 
+
+
+
+Routing & Netzwerkpfade
+
+route print — Routingtabelle anzeigen.
+
+route add <netz> mask <maske> <gateway> — Route hinzufügen.
+
+arp -a — ARP‑Tabelle anzeigen.
+
+
+
+Netzwerkverbindungen & Ports
+
+netstat -ano — Offene Ports + zugehörige Prozesse.
+
+netstat -r — Routingtabelle (Alternative zu route print).
+
+netstat -e — Ethernet‑Statistiken.
+
+
+
+Freigaben & Verbindungen
+
+net use — Netzlaufwerke anzeigen.
+
+net use Z: \\server\share — Netzlaufwerk verbinden.
+
+net share — Lokale Freigaben anzeigen.
+
+
+
+Erweiterte Diagnosebefehle
+
+DHCP
+
+netsh dhcp show server — DHCP‑Server anzeigen (wenn Rolle installiert).
+
+netsh interface ip show config — IP‑Konfiguration aller Adapter.
+
+WLAN
+
+netsh wlan show profiles — Gespeicherte WLAN‑Profile.
+
+netsh wlan show interfaces — Aktive WLAN‑Verbindung.
+
+netsh wlan show drivers — WLAN‑Treiberinfos.
+
+
+
+
+
+Firewall
+
+netsh advfirewall show allprofiles — Firewallstatus.
+
+netsh advfirewall firewall show rule name=all — Alle Regeln.
+
+
+
+Kompakte Übersicht (für Dokumentation)
+
+Kategorie
+
+Wichtigste Befehle
+
+Hardware
+
+systeminfo, wmic cpu, wmic memorychip, wmic diskdrive, wmic baseboard, wmic nic
+
+GPU
+
+wmic path win32_VideoController
+
+RAM
+
+systeminfo, wmic memorychip
+
+Netzwerk
+
+ipconfig, ping, tracert, pathping, netstat, arp, route
+
+DNS
+
+nslookup, ipconfig /displaydns, ipconfig /flushdns
+
+WLAN
+
+netsh wlan show ...
+
+Firewall
+
+netsh advfirewall show ...
+
+
+
+Tastenkombination
+
+
+
+Grafiktreiber-Reset 
+
+Win + Strg + Shift + B: Setzt den Grafikkartentreiber zurück, falls der Bildschirm schwarz ist oder Fehler auftreten.
+
+
+
+System & Fenstersteuerung
+
+Win + E — Datei-Explorer öffnen
+
+Win + L — PC sperren
+
+Win + D — Desktop anzeigen
+
+Win + I — Einstellungen öffnen
+
+Alt + F4 — Fenster/Programm schließen
+
+Win + Tab — Task View / virtuelle Desktops
+
+Win + Shift + S — Screenshot-Tool
+
+
+
+
+
+Navigation & Multitasking
+
+Alt + Tab — Zwischen Programmen wechseln
+
+Ctrl + Shift + Esc — Task-Manager direkt öffnen
+
+Win + Pfeiltasten — Fenster andocken (Snap)
+
+Win + Ctrl + D — Neuen virtuellen Desktop erstellen
+
+Win + Ctrl + ←/→ — Zwischen Desktops wechseln
+
+
+
+Datei-, Text- & Entwicklungsarbeit
+
+Ctrl + C / V / X — Kopieren / Einfügen / Ausschneiden
+
+Ctrl + Z / Y — Rückgängig / Wiederholen
+
+Ctrl + A — Alles markieren
+
+Ctrl + S — Speichern
+
+Ctrl + F — Suchen
+
+Ctrl + Shift + T — Geschlossenen Tab wieder öffnen (Browser/Editor)
+
+
+
+Admin- & Power-User-Shortcuts
+
+Win + X — Power-User-Menü (Geräte-Manager, Terminal, Systemsteuerung)
+
+Win + R — Ausführen-Dialog (cmd, powershell, regedit, services.msc …)
+
+Ctrl + Shift + Enter — Programme im Admin-Modus starten
+
+Win + Pause — Systeminformationen
+
+Win + K — Drahtlose Geräte verbinden (z. B. Präsentationen)
+
+
+
+Bonus: Nützliche Shortcuts für Entwickler & IT‑Support
+
+F2 — Datei/Ordner umbenennen
+
+F5 — Aktualisieren (Explorer, Browser)
+
+Ctrl + Shift + N — Neuen Ordner erstellen
+
+Ctrl + Shift + Esc — Task-Manager sofort
+
+Alt + Enter — Eigenschaften eines Objekts
+
+
+

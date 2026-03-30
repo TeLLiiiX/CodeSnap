@@ -1,0 +1,199 @@
+.codesnap-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  display: grid;
+  place-items: center;
+  padding: var(--space-lg, 1.25rem);
+  background: radial-gradient(ellipse 120% 80% at 50% 100%, #0a1a24 0%, #020508 55%);
+  font-family: var(--font-display, 'Outfit', system-ui, sans-serif);
+}
+
+.codesnap-intro__vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 70% 60% at 50% 45%, transparent 0%, rgba(0, 0, 0, 0.75) 100%);
+}
+
+.codesnap-intro__rain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(56, 189, 199, 0.03) 2px,
+    rgba(56, 189, 199, 0.03) 4px
+  );
+  mask-image: linear-gradient(90deg, transparent 0%, black 18%, black 82%, transparent 100%);
+  animation: codesnap-rain 14s linear infinite;
+}
+
+@keyframes codesnap-rain {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 240px;
+  }
+}
+
+.codesnap-intro__panel {
+  position: relative;
+  z-index: 1;
+  max-width: min(36rem, 100%);
+  width: 100%;
+  pointer-events: none;
+}
+
+.codesnap-intro__panel .codesnap-intro__video,
+.codesnap-intro__panel .codesnap-intro__stage,
+.codesnap-intro__panel .codesnap-intro__hint {
+  pointer-events: auto;
+}
+
+.codesnap-intro__video {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-xl, 1rem);
+  box-shadow:
+    0 0 0 1px rgba(255, 184, 0, 0.25),
+    0 24px 80px rgba(0, 0, 0, 0.65);
+  background: #000;
+}
+
+.codesnap-intro__stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-lg, 1.25rem);
+  padding: var(--space-xl, 2rem) var(--space-md, 1rem);
+  animation: codesnap-stage-in 0.9s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)) both;
+}
+
+@keyframes codesnap-stage-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.codesnap-intro__glow {
+  position: absolute;
+  width: min(22rem, 80vw);
+  height: min(22rem, 80vw);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 184, 0, 0.22) 0%, transparent 68%);
+  filter: blur(12px);
+  pointer-events: none;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -58%);
+  animation: codesnap-glow-pulse 2.8s ease-in-out infinite;
+}
+
+@keyframes codesnap-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: translate(-50%, -58%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -58%) scale(1.06);
+  }
+}
+
+.codesnap-intro__logo {
+  position: relative;
+  z-index: 1;
+  max-width: min(200px, 55vw);
+  height: auto;
+  border-radius: var(--radius-lg, 0.75rem);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 20px 50px rgba(0, 0, 0, 0.5);
+  filter: drop-shadow(0 0 28px rgba(56, 189, 199, 0.35));
+}
+
+.codesnap-intro__title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.codesnap-intro__title-main {
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #ffe08a 0%, #ffb800 45%, #e8a000 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 40px rgba(255, 184, 0, 0.35);
+}
+
+.codesnap-intro__title-sub {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(180, 220, 228, 0.85);
+}
+
+.codesnap-intro__hint {
+  display: block;
+  margin: var(--space-md, 1rem) auto 0;
+  text-align: center;
+  font-size: 0.8rem;
+  font-family: inherit;
+  color: rgba(196, 205, 216, 0.65);
+  cursor: pointer;
+  pointer-events: auto;
+  background: none;
+  border: 0;
+  padding: 0.35rem 0.5rem;
+  border-radius: var(--radius-sm, 6px);
+}
+
+.codesnap-intro__hint:hover,
+.codesnap-intro__hint:focus-visible {
+  color: rgba(220, 230, 240, 0.95);
+  outline: 2px solid rgba(255, 184, 0, 0.45);
+  outline-offset: 2px;
+}
+
+.codesnap-intro--reduced .codesnap-intro__rain,
+.codesnap-intro--reduced .codesnap-intro__glow {
+  animation: none;
+}
+
+.codesnap-intro--reduced .codesnap-intro__stage {
+  animation: none;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .codesnap-intro__rain {
+    animation: none;
+  }
+
+  .codesnap-intro__glow {
+    animation: none;
+  }
+
+  .codesnap-intro__stage {
+    animation: none;
+  }
+}

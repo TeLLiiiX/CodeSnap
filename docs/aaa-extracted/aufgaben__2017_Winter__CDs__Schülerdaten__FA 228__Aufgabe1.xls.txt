@@ -1,0 +1,18 @@
+
+
+### Anlage zu BWL
+
+Kosten- und Preisübersicht der Schreinerei Holzwurm							
+							
+	Tisch	Stuhl					
+Fertigungslöhne in EUR/h	26	26					
+Fertigungszeit in Stunden h	1	2.5					
+Fertigungsmaterialkosten Holz in EUR/m³	250	250					
+Materialverbrauch in dm³	120	20					
+Polster, Bespannung und Kleinmaterial pro Stuhl in EUR		20					
+Fixkosten für die Herstellung in EUR/Jahr	47,000	25,000					
+							
+Preis pro Stk	150	89					
+							
+							
+							

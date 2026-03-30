@@ -1,0 +1,184 @@
+.tutorial-coach {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(var(--space-md), env(safe-area-inset-top, 0px)) max(var(--space-md), env(safe-area-inset-right, 0px))
+    max(var(--space-md), env(safe-area-inset-bottom, 0px)) max(var(--space-md), env(safe-area-inset-left, 0px));
+}
+
+.tutorial-coach__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 6, 10, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.tutorial-coach__panel {
+  position: relative;
+  max-width: 28rem;
+  width: 100%;
+  padding: var(--space-xl);
+  background: linear-gradient(
+    165deg,
+    color-mix(in srgb, var(--color-bg-elevated) 94%, transparent) 0%,
+    color-mix(in srgb, var(--color-surface) 55%, #0f172a) 100%
+  );
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-xl);
+  box-shadow:
+    var(--shadow-elevated),
+    0 0 56px rgba(228, 184, 122, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  animation: tutorial-coach-in 0.42s var(--ease-out-expo, ease-out) both;
+  outline: none;
+}
+
+.tutorial-coach__panel:focus-visible {
+  box-shadow:
+    var(--shadow-elevated),
+    0 0 0 2px var(--color-bg-deep),
+    0 0 0 4px var(--color-accent);
+}
+
+.tutorial-coach__panel--static {
+  animation: none;
+}
+
+@keyframes tutorial-coach-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.tutorial-coach__badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-bg-deep);
+  background: linear-gradient(135deg, #f0d4a8, var(--color-accent));
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-sm);
+  box-shadow: 0 2px 12px rgba(228, 184, 122, 0.25);
+}
+
+.tutorial-coach__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 4vw, 1.45rem);
+  font-weight: 600;
+  color: var(--color-heading);
+  margin: 0 0 var(--space-md);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.tutorial-coach__progress {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.tutorial-coach__dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition:
+    transform var(--transition-fast, 0.2s ease),
+    background var(--transition-fast, 0.2s ease),
+    box-shadow var(--transition-fast, 0.2s ease);
+}
+
+.tutorial-coach__dot--active {
+  background: var(--color-accent);
+  transform: scale(1.35);
+  box-shadow: 0 0 10px var(--color-accent-glow);
+}
+
+.tutorial-coach__dot--done {
+  background: color-mix(in srgb, var(--color-success) 55%, var(--color-surface));
+}
+
+.tutorial-coach__step-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-md);
+}
+
+.tutorial-coach__body {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--color-text);
+  margin: 0 0 var(--space-lg);
+  min-height: 4rem;
+}
+
+.tutorial-coach__body strong {
+  color: var(--color-heading);
+}
+
+.tutorial-coach__footnote {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: calc(var(--space-md) * -1) 0 var(--space-md);
+  line-height: 1.5;
+  padding-left: var(--space-md);
+  border-left: 3px solid var(--color-border-strong);
+}
+
+.tutorial-coach__kbd-hint {
+  margin: 0 0 var(--space-md);
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.tutorial-coach__kbd-hint kbd {
+  display: inline-block;
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--color-heading);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+}
+
+.tutorial-coach__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: flex-end;
+}
+
+.tutorial-coach__skip {
+  margin-right: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tutorial-coach__panel {
+    animation: none;
+  }
+  .tutorial-coach__dot--active {
+    transition: none;
+  }
+}

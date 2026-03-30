@@ -1,0 +1,636 @@
+HTML Grundlagen
+
+Inhalt
+
+Überschriften	2
+
+Bilder einfügen	2
+
+Webseiten	3
+
+Links in neuem Tab öffnen	3
+
+Sicherheit	3
+
+Sicherer Link	3
+
+Komplettes Beispiel:	4
+
+Listen in HTML	4
+
+Ungeordnete Liste	4
+
+Geordnete Liste	5
+
+Tabellen in HTML	5
+
+Buttons in HTML	6
+
+Einfacher Button	6
+
+Button als Link	6
+
+Formulare	6
+
+Einfaches Formular	6
+
+Komplettes Beispiel mit allen neuen Elementen	7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Überschriften 
+
+(<h1> bis <h6>)
+
+HTML bietet sechs Überschriften‑Level.<h1> ist die wichtigste, <h6> die unwichtigste.
+
+Beispielcode
+
+<h1>Meine Hauptüberschrift</h1>
+
+<h2>Unterüberschrift</h2>
+
+<h3>Kleinere Überschrift</h3>
+
+
+
+Erklärung
+
+<h1> wird nur einmal pro Seite empfohlen (SEO, Struktur).
+
+<h2>–<h6> strukturieren Inhalte logisch.
+
+Browser zeigen größere Schrift für höhere Level, aber du kannst das später mit CSS anpassen.
+
+
+
+SEO (Search Engine Optimization) im HTML-Kontext bezeichnet die strukturierte Optimierung des Quellcodes einer Webseite, um Suchmaschinen wie Google zu helfen, den Inhalt besser zu verstehen, zu crawlen (lesen) und letztlich höher in den Suchergebnissen zu platzieren.
+
+
+
+Bilder einfügen
+
+(<img src="">)
+
+Ein Bild wird mit dem img‑Tag eingebunden.Wichtig: img ist self‑closing (kein End‑Tag).
+
+Beispielcode
+
+<img src="bilder/meinbild.jpg" alt="Beschreibung des Bildes">
+
+
+
+Erklärung
+
+src: Pfad zur Bilddatei (lokal oder URL).
+
+alt: Text, der angezeigt wird, wenn das Bild nicht geladen werden kann; wichtig für Barrierefreiheit und SEO.
+
+Keine Endtags: <img> wird nicht mit </img> geschlossen.
+
+
+
+
+
+
+
+Webseiten verlinken 
+
+(<a href="">)
+
+Links werden mit dem a‑Tag erstellt.
+
+Standardlink
+
+<a href="https://example.com">Zur Webseite</a>
+
+
+
+Erklärung
+
+href: Zieladresse.
+
+Der Text zwischen <a> und </a> ist anklickbar.
+
+
+
+Links in neuem Tab öffnen 
+
+(target="_blank")
+
+Damit ein Link in einem neuen Browser‑Tab öffnet:
+
+<a href="https://example.com" target="_blank">In neuem Tab öffnen</a>
+
+
+
+Erklärung
+
+target="_blank": Öffnet den Link in einem neuen Tab/Fenster.
+
+
+
+Sicherheit 
+
+rel="noopener noreferrer"
+
+Wenn du target="_blank" nutzt, solltest du immer rel="noopener noreferrer" hinzufügen.
+
+Sicherer Link
+
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">
+
+    Externe Seite
+
+</a>
+
+Erklärung
+
+noopener verhindert, dass die fremde Seite Zugriff auf deine Seite bekommt (Schutz vor „Tabnapping“).
+
+noreferrer verhindert, dass die Zielseite erfährt, von welcher Seite du kommst.
+
+
+
+
+
+
+
+Komplettes Beispiel: 
+
+Mini‑HTML‑Seite
+
+<!DOCTYPE html>
+
+<html lang="de">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Meine Lernseite</title>
+
+</head>
+
+<body>
+
+
+
+    <h1>Willkommen auf meiner HTML-Lernseite</h1>
+
+
+
+    <h2>Ein Bild einfügen</h2>
+
+    <img src="bilder/katze.jpg" alt="Eine süße Katze">
+
+
+
+    <h2>Links verwenden</h2>
+
+    <p>
+
+        Hier geht es zu einer externen Seite:
+
+        <a href="https://example.com" target="_blank" rel="noopener noreferrer">
+
+            Externe Webseite öffnen
+
+        </a>
+
+    </p>
+
+
+
+</body>
+
+</html>
+
+
+
+Listen in HTML
+
+Listen strukturieren Inhalte klar und sind extrem häufig in Webseiten, Navigationen und Dokumentationen.
+
+Ungeordnete Liste 
+
+(<ul>)		
+
+<ul>
+
+    <li>Erster Punkt</li>
+
+    <li>Zweiter Punkt</li>
+
+    <li>Dritter Punkt</li>
+
+</ul>
+
+
+
+Erklärung:
+
+<ul> erzeugt eine Liste mit Bullet‑Points.
+
+<li> ist ein Listenelement.
+
+Geordnete Liste 
+
+(<ol>)		
+
+<ol>
+
+    <li>Schritt 1</li>
+
+    <li>Schritt 2</li>
+
+    <li>Schritt 3</li>
+
+</ol>
+
+Erklärung:
+
+<ol> erzeugt eine nummerierte Liste.
+
+Wird oft für Schritt‑für‑Schritt‑Anleitungen genutzt.
+
+
+
+Tabellen in HTML
+
+Tabellen dienen zur Darstellung strukturierter Daten.
+
+Grundstruktur			
+
+<table>
+
+    <tr>
+
+        <th>Name</th>
+
+        <th>Alter</th>
+
+        <th>Ort</th>
+
+    </tr>
+
+    <tr>
+
+        <td>Alex</td>
+
+        <td>25</td>
+
+        <td>Heilbronn</td>
+
+    </tr>
+
+    <tr>
+
+        <td>Maria</td>
+
+        <td>30</td>
+
+        <td>Stuttgart</td>
+
+    </tr>
+
+</table>
+
+Erklärung:
+
+<table> 	Start der Tabelle
+
+<tr> 		Tabellenzeile
+
+<th> 		Tabellenkopf (fett + zentriert)
+
+<td> 		normale Tabellenzelle
+
+Typischer Fehler: Viele vergessen, dass <th> nur für Kopfzeilen gedacht ist.
+
+
+
+
+
+Buttons in HTML
+
+Buttons werden für Aktionen genutzt (Formulare, JavaScript, Navigation).
+
+Einfacher Button
+
+<button>Klick mich</button>
+
+Button als Link
+
+<a>i
+
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">
+
+    <button>Zur Webseite</button>
+
+</a>
+
+
+
+Erklärung:
+
+Buttons lösen Aktionen aus.
+
+Wenn du zu einer Seite willst, ist ein <a>‑Tag eigentlich korrekter.
+
+Buttons werden oft mit JavaScript verbunden.
+
+
+
+Formulare 
+
+(Grundlagen)
+
+Formulare sind essenziell für Eingaben wie Login, Suche, Registrierung.
+
+Einfaches Formular
+
+<form action="/submit" method="POST">
+
+    <label for="name">Name:</label>
+
+    <input type="text" id="name" name="name">
+
+
+
+    <label for="email">E-Mail:</label>
+
+    <input type="email" id="email" name="email">
+
+
+
+    <button type="submit">Absenden</button>
+
+</form>
+
+Erklärung:
+
+<form>: Container für Eingaben
+
+action: Ziel‑URL, an die die Daten gesendet werden
+
+method="POST": Daten werden sicherer übertragen
+
+<label>: Beschriftung für Eingabefelder
+
+<input>: Eingabefeld
+
+type="submit": sendet das Formular ab
+
+
+
+Komplettes Beispiel mit allen neuen Elementen
+
+<!DOCTYPE html>
+
+<html lang="de">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>HTML Lernseite – Teil 2</title>
+
+</head>
+
+<body>
+
+
+
+    <h1>HTML Grundlagen – Erweiterung</h1>
+
+
+
+    <h2>Listen</h2>
+
+    <ul>
+
+        <li>HTML</li>
+
+        <li>CSS</li>
+
+        <li>JavaScript</li>
+
+    </ul>
+
+
+
+    <h2>Tabellen</h2>
+
+    <table>
+
+        <tr>
+
+            <th>Produkt</th>
+
+            <th>Preis</th>
+
+        </tr>
+
+        <tr>
+
+            <td>Maus</td>
+
+            <td>20€</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Tastatur</td>
+
+            <td>35€</td>
+
+        </tr>
+
+    </table>
+
+
+
+    <h2>Formular</h2>
+
+    <form action="/send" method="POST">
+
+        <label for="user">Benutzername:</label>
+
+        <input type="text" id="user" name="user">
+
+
+
+        <label for="mail">E-Mail:</label>
+
+        <input type="email" id="mail" name="mail">
+
+
+
+        <button type="submit">Absenden</button>
+
+    </form>
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+Wichtige semantische Elemente
+
+<header> — Kopfbereich einer Seite oder eines Abschnitts
+
+
+
+<nav> — Navigation
+
+
+
+<main> — Hauptinhalt der Seite
+
+
+
+<section> — thematischer Abschnitt
+
+
+
+<article> — eigenständiger Inhalt (Blogpost, News, Produkt)
+
+
+
+<aside> — Randinformationen (Sidebar, Werbung, Zusatzinfos)
+
+
+
+<footer> — Fußbereich einer Seite oder eines Abschnitts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<header>
+
+    <h1>Mein Blog</h1>
+
+    <nav>
+
+        <a href="/">Home</a>
+
+        <a href="/blog">Blog</a>
+
+        <a href="/kontakt">Kontakt</a>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+    <article>
+
+        <h2>Erster Artikel</h2>
+
+        <p>Das ist mein erster Blogpost.</p>
+
+    </article>
+
+
+
+    <section>
+
+        <h2>Weitere Themen</h2>
+
+        <p>Hier findest du mehr Inhalte.</p>
+
+    </section>
+
+
+
+    <aside>
+
+        <h3>Über mich</h3>
+
+        <p>Ich bin Alexander und lerne Webentwicklung.</p>
+
+    </aside>
+
+</main>
+
+
+
+<footer>
+
+    <p>&copy; 2026 Alexander</p>
+
+</footer>
+

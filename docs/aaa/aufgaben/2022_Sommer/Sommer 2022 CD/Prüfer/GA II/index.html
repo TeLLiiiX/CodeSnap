@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html lang="de">
+<head>
+	<meta charset="UTF-8">
+	<title>Weihnachtsmarkt: Ticket kaufen</title>
+	<link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header> <a href="index.html"><img src="logo.gif" width="242" height="80" alt="Logo"></a>
+  <h1>Kunsthandwerklicher Weihnachts-Markt</h1>
+  </header>
+  <main>
+  <form id="kaufen" action="kasse.php" method="post">
+   <fieldset>
+     <legend>Tickets kaufen</legend>
+     <input type="number" id="sa" name="samstag" placeholder="0" min="0" >
+     <label for="sa">Samstag 5€/Ticket</label><br>
+     <input type="number" id="so" name="sonntag" placeholder="0" min="0" >
+     <label for="so">Sonntag 5€/Ticket</label><br>
+     <input type="number" id="kombi" name="kombiticket" placeholder="0" min="0" >
+     <label for="so">Kombiniert 7€/Ticket</label><br>
+     <input type="checkbox" id="agb" name="agb" required>
+     <label for="agb">Ich bin mit den <a href="agb.html" target="_blank">AGB</a> einverstanden</label>
+     <button>Zur&nbsp;Kasse</button> <button type="reset">Zurücksetzen</button>
+     </fieldset>
+     </form>
+     <form id="newsletter" action="news.php" method="post">
+     <fieldset>
+     <legend>Newsletter abonnieren</legend>
+     <label for="email">Email: </label><input type="email" id="email" name="email" required>
+     <button>Newsletter abonnieren</button>
+     </fieldset>
+  </form>
+  </main>
+  <footer>
+  <p><a href="kontakt.html">Kontakt/Impressum</a></p>
+  </footer>
+</body>
+</html>

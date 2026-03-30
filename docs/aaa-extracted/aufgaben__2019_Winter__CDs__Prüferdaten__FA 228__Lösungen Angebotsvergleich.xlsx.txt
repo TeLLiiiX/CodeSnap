@@ -1,0 +1,39 @@
+
+
+### Tabelle1
+
+Lösungen 							
+	Menge	12 PCs					
+Aufgabe 1							
+							
+	PC Profis KG		DelLux-IT GmbH 		KrassIT e. K.		
+		EUR		EUR		EUR	
+Listeneinkaufspreis	 1,250.00 € 	15,000.00	 1,310.00 € 	15,720.00	 1,340.00 € 	16,080.00	
+- Liefererrabatt	9%	1,350.00	11%	1,729.20	12%	1,929.60	
+Zieleinkaufspreis		13,650.00		13,990.80		14,150.40	
+- Liefererskonto	2%	273.00	2.5%	349.77	3%	424.51	
+Bareinkaufspreis		13,377.00		13,641.03		13,725.89	
++ Bezugskosten		0.00		35.00		90.00	
+Einstandspreis		13,377.00		13,676.03		13,815.89	
+							
+Das Angebot der PC Profis KG ist am günstigsten.							
+							
+Aufgabe 2							
+							
+Kriterium	Gewichtung 	PC Profis KG		DelLux-IT GmbH 		KrassIT e. K.	
+		Punkte	Bewertung 	Punkte 	Bewertung 	Punkte 	Bewertung 
+Preis	40	5	200	3	120	1	40
+Lieferzeit	20	3	60	1	20	5	100
+Qualität	20	3	60	5	100	3	60
+Sevice	10	3	30	1	10	5	50
+Garantie	10	3	30	5	50	3	30
+Summe	100		380	15	300	17	280
+							
+Das Angebot der PC Profis KG ist nach dem qualitativen Angebotsvergleich das beste Angebot.							
+
+### Tabelle2
+
+
+
+### Tabelle3
+

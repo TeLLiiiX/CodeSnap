@@ -1,0 +1,13 @@
+.ihk-mindmap-page__lead strong {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.ihk-mindmap-page__host {
+  margin-top: var(--space-lg);
+  min-height: 12rem;
+}
+
+.ihk-mindmap-page__footer {
+  margin-top: var(--space-xl);
+}

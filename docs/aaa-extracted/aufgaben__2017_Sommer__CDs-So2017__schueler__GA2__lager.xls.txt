@@ -1,0 +1,26 @@
+
+
+### Tabelle1
+
+Optimale Bestellmenge					
+					
+Einstandspreis:	 30.00 € 	(je Stück Filament-Spule)			
+Fixkosten je Bestellung	 800.00 € 				
+Jahresbedarf	12,000	Stück			
+Eiserner Bestand:	1,000	Stück (sind am Lager vorhanden, müssen nicht bestellt werden)			
+Lagerkostensatz:	10%				
+					
+					
+Bestellmenge                    (in Stück)	Anzahl Bestellungen (pro Jahr)	durchschnittlicher Lagerbestand         (in Stück)	jährliche Bestellkosten       (in EUR)	jährliche Lagerkosten (in EUR)	Gesamtkosten 
+1,000	12				
+2,000	6				
+3,000	4				
+4,000	3				
+6,000	2				
+
+### Tabelle2
+
+
+
+### Tabelle3
+

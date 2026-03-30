@@ -1,0 +1,5 @@
+Maßnahmenbewertung nach 6 MonatenBereich_ FISIKursstart_ 03_25MN_ 62792025(1-5) (1).xlsx
+
+TypeError: XLSX.readFile is not a function
+    at xlsxToText (file:///C:/Users/merkeln/OneDrive%20-%20L%C3%A4pple%20Ausbildungs%20GmbH/Desktop/Karteilern/scripts/extract-docs-aaa.mjs:27:19)
+    at main (file:///C:/Users/merkeln/OneDrive%20-%20L%C3%A4pple%20Ausbildungs%20GmbH/Desktop/Karteilern/scripts/extract-docs-aaa.mjs:108:22)

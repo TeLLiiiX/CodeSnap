@@ -1,0 +1,143 @@
+================================================================================
+VORBEREITUNG AP1 + AP2 + WiSo – IHK REGION FRANKEN (FIAE)
+App: diese LernApp | Stand: März 2026
+================================================================================
+
+WICHTIG ZU „IHK FRANKEN / HILBRONN“
+----------------------------------
+• Die schriftliche AP (AP1 + WiSo) und das AP2-Projekt richten sich nach dem
+  **Rahmenlehrplan** – regional (z. B. IHK Mittelfranken, Prüfungsorte wie
+  Hilpoltstein/Heilbronn-Umfeld) ändern das **Fachliche kaum**, eher Ablauf,
+  Termine und Formales.
+• Deine App ersetzt **keine** offiziellen Unterlagen – sie ergänzt **Üben &
+  Wiederholung**. Für „bestmöglich vorbereitet“ brauchst du zusätzlich:
+  Prüfungsordnung, ggf. **alte Prüfungen** der IHK, Unterrichts-/Skript-Material.
+
+================================================================================
+WAS DIE APP JETZT SCHON ABDECKT (BESTAND)
+================================================================================
+Aktuell **641 Karten** in der Master-Fragenbank, grob nach Themen-Dateien:
+
+  AP1 · Grundlagen              55
+  AP1 · Hardware                55
+  AP1 · Netzwerk                70
+  AP1 · Sicherheit & Datenschutz  55
+  AP2 · UML & OOP               55
+  AP2 · SQL & Datenbanken       55
+  AP2 · API & HTTP              55
+  AP2 · Entwurfsmuster          55
+  WiSo                          55
+  IHK · Prüfung & Ausbildung    55
+  Prüfungsbank (BW & IHK)       38
+  AP Schwerpunkte (BW)          38
+
+Dateien: src/data/cards/theme-*.js  
+Jede neue Karte braucht sinnvolle **pathLabel** + eindeutige **id**; bei euch
+zusätzlich **masterclass** (siehe scripts/validate-masterclass.mjs).
+
+Hinweis: **Teil 2** (falls ihr das in der App habt: z. B. /teil2-aufgaben) ist
+ein **eigenes** Übungsformat – nicht identisch mit der Karteikartenbank.
+
+================================================================================
+WARUM SICH „NUR 30 %“ ANFÜHLT – TROTZ VIELER KARTEN
+================================================================================
+Häufige Gründe (passt zu vielen Lernenden):
+
+1) **Breite vs. Tiefe**  
+   Viele MCs abdecken Stoff **breit**, die echten Prüfungsaufgaben sind oft
+   **kombiniert** (Text + Tabelle + „begründen“).
+
+2) **AP2**  
+   AP2 ist **Projekt + Dokumentation + Fachgespräch** – dafür reicht Karten-
+   pauken allein nicht; du brauchst **Projekt-Übung**, Struktur, Erklär-Training.
+
+3) **WiSo**  
+   Eigener Prüfungsteil – in der App 55 Karten; real oft mehr **Fall- und
+   Rechennähe** (Kalkulation, Rechtsgrundlagen).
+
+4) **Schwächen nicht gezielt**  
+   Ohne feste Routine (z. B. „Schwächen bohren“, Statistik, wiederkehrende
+   Fälligkeit) bleibt das Gefühl: „ich kenne die App, aber nicht die Prüfung“.
+
+Ziel: Nicht nur **mehr** Karten, sondern **prüfungsnähere** Formate + feste
+Lernroutine + AP2 separat planen.
+
+================================================================================
+ZIELBILD: WAS „GUT VORBEREITET“ HEIßT (PRAKTISCH)
+================================================================================
+Schriftlich (AP1 + WiSo):
+  • Alle großen AP1-Themenfelder **aktiv** abgefragt (nicht nur gelesen).
+  • **Schwache** pathLabels / Themen laut App-Statistik **mehrfach** wiederholt.
+  • Zeitdruck-Training: **Prüfungsmodus** / Timer, wenn in der App vorhanden.
+  • Eigenes **Spickzettel-Limit**: was du nicht ohne Nachschlagen erklären
+    kannst, ist noch nicht „sicher“.
+
+AP2:
+  • **Dokumentationsstruktur** (Lastenheft, Entwurf, Implementierung, Tests …)
+    auswendig **navigieren** können, nicht nur „irgendwas schreiben“.
+  • **Fachgespräch**: zu jedem Hauptpunkt deines Projekts 2–3 Sätze **laut**
+    üben (Kamera/Voice Memo).
+
+App-seitig (was du aus der LernApp rausholen solltest):
+  • **Lernen**: Zonen/Themen gezielt, Modus „fällig“ / „Schwächen“ nutzen.
+  • **Statistik**: echte Lücken sichtbar machen, nicht nur XP sammeln.
+  • **Einstellungen**: regelmäßig **Savegame exportieren** (IndexedDB kann
+    weg sein).
+
+================================================================================
+ROADMAP INHALT – WENN NOCH „VIEL FEHLT“ (PRIORITÄTEN)
+================================================================================
+Priorität A – Prüfungsnähe erhöhen (größter Hebel neben reiner Kartenanzahl):
+  1) **Prüfungsbank** (theme-pruefungsbank.js) + **AP Schwerpunkte BW**
+     (theme-bw-ap-pillars.js) ausbauen: mehr **Fallfragen**, Tabellen/Rechen-
+     nähe als **gap** / **free** wo sinnvoll.
+  2) **AP1 Netzwerk**: neben MC auch **subnet**, **radix**, **gap** (Subnetze,
+     Adressierung, typische Fehler).
+  3) **AP2 SQL**: **gap**/Freitext mit echten SQL-Schnipseln; **JOIN**/WHERE/
+     GROUP BY gezielt.
+  4) **WiSo**: Kalkulation, Vertragsarten, Arbeitsschutz/DSGVO-Grundlagen –
+     nicht nur Definitionen, sondern „was ist hier der Fehler?“.
+
+Priorität B – Menge pro Block (wenn du Richtung „volle Deckung“ willst):
+  • Orientierung: viele Kurse zielen auf **deutlich mehr** prüfungsnahe
+    Übungen in **Prüfungsbank + WiSo + schwächstem AP1-Thema** als in einem
+    schon starken Block (z. B. wenn Grundlagen schon sitzen).
+  • Konkret: pro Schwächenthema **+15–25** neue Karten** in kleinen Serien
+    (sonst Masterclass-Pflege unübersichtlich).
+
+Priorität C – AP2 parallel (nicht erst eine Woche vorher):
+  • Festes **Wochenziel** Dokumentationskapitel + **Testfälle** + **Demo-Skript**.
+  • Optional: in der App **keine** AP2-Ersatzlösung – dafür Checkliste (Papier
+    oder Notion) „Fachgespräch-Themen“ aus dem Projekt.
+
+================================================================================
+IHK FRANKEN: FORMALES MITPLANEN
+================================================================================
+• Offizielle Seite der zuständigen IHK für **Termine**, **Anmeldung**,
+  **Prüfungsordnung**, ggf. **Muster** oder Hinweise.
+• Bei eurer Berufsschule: **Abschlussprüfung-Übersicht** (welcher Teil wann).
+
+================================================================================
+NÄCHSTER SCHRITT (SEHR KONKRET)
+================================================================================
+1) In der App **Statistik / Schwächen** ansehen: welche **pathLabels** oder
+   Themen sind am schwächsten?
+2) Diese **drei** Themen notieren → dort zuerst **+10 Karten** pro Thema
+   (oder Prüfungsbank erweitern).
+3) Parallel: **AP2**-Checkliste anlegen (Dokufortschritt + Fachgespräch-Punkte).
+
+Wenn du mir die **drei schwächsten Themen** (oder Screenshots der Statistik)
+schickst, kann die nächste Session **gezielt** neue Karten-IDs und Stoff-
+Schwerpunkte für genau diese Bereiche vorschlagen bzw. anlegen.
+
+================================================================================
+WERKZEUG IM PROJEKT
+================================================================================
+  npm run report:cards     → Karten pro Thema (Lücken finden)
+  npm run validate:masterclass → Pflicht für jede neue Karte (Tiefenblick)
+
+Auf dem Hub: Abschnitt „Dein Plan“ mit Direktlinks (Prüfungsbank, Schwächen, …).
+
+================================================================================
+ENDE
+================================================================================

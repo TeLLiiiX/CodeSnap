@@ -1,0 +1,79 @@
+
+
+### BAB-Schüler
+
+Name: 		Klasse: 		Datum: 						
+										
+	Lösen Sie die Aufgabe mit kopierbaren Formeln!									
+	Runden Sie auf volle Euro!									
+	Grau unterlegte Felder sind zu vervollständigen!									
+										
+	Fertigungsmaterial:	1,250,000								
+	Fertigungslöhne:	510,000								
+										
+Verteilungsschlüssel										
+Gemeinkosten	Verteilungsbasis	 I Material	 II Fertigung 	 III Verwaltung	 IV Vertrieb					
+Gehälter	Gehaltslisten	40,000	58,000	160,000	60,000					
+Hilfslöhne	Lohnlisten	73,000	210,000	4,000	10,000					
+Sozialkosten	Lohn- und Gehaltslisten	14,000	33,000	20,000	8,400					
+Miete	Verteilungsschlüssel	1	5	2	1					
+kalk. Kosten	Verteilungsschlüssel	2	8	3	1					
+										
+BAB										
+Gemeinkosten	Zahlen der BER	 I Material	 II Fertigung 	 III Verwaltung	 IV Vertrieb					
+Gehälter	318,000 €	40,000	58,000	160,000	60,000					
+Hilfslöhne	297,000 €	73,000	210,000	4,000	10,000					
+Sozialkosten	75,400 €	14,000	33,000	20,000	8,400					
+Miete	36,000 €									
+kalk. Kosten	49,000 €									
+Summe Gemeinkosten Euro										
+Einzelkosten (€)										
+Zuschlagssatz %										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+
+### Kalkulation_Schüler
+
+Zuschlagskalkulation				
+	Fertigungsmaterial:	36,000		
+	Fertigungslöhne:	15,000		
+				
+Kalkulationsschema	Istzuschlagssätze %	Kalkulation		
+Fertigungsmaterial				
+ + Materialgemeinkosten				
+ = Materialkosten				
+Fertigungslöhne				
+ + Fertigungsgemeinkosten				
+ = Fertigungskosten				
+ = Herstellkosten der Erzeugung				
+= HK des Umsatzes				
+ + Verwaltungsgemeinkosten				
+ + Vertriebsgemeinkosten				
+= Selbstkosten				
+ + Gewinnzuschlag				
+= Barverkaufspreis				
++ Kundenskonto				
++ Vertriebsprovision				
+= Zielverkaufspreis				
++ Kundenrabatt				
+= Angebotspreis (netto)/Rechnungspreis				

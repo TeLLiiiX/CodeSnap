@@ -1,0 +1,24 @@
+
+
+### Tabelle1
+
+Handel mit Filament-Spulen												
+												
+	Filialgeschäft	Katalog-Versand	Online-Handel									
+Verkaufte Filament-Spulen (geschätzt in Stück)	6,000	4,000 	2,000									
+Verkaufspreis netto je Stück	 60.00 € 	 55.00 € 	55.00 €									
+Bezugspreis netto je Stück	 30.00 € 	 30.00 € 	30.00 €									
+ Rohgewinn je Stück	 30.00 € 	 25.00 € 	 25.00 € 									
+Handlungskostenzuschlag in %	50	30	20									
+Selbstkosten je Stück	 45.00 € 	 39.00 € 	 36.00 € 									
+Reingewinn je Stück in €	 15.00 € 	 16.00 € 	 19.00 € 									
+Reingewinn je Stück in %	33.3	41.0	52.8									
+Gesamtgewinn	 90,000.00 € 	 64,000.00 € 	 38,000.00 € 									
+Gesamtumsatz	 360,000.00 € 	 220,000.00 € 	 110,000.00 € 									
+
+### Tabelle2
+
+
+
+### Tabelle3
+

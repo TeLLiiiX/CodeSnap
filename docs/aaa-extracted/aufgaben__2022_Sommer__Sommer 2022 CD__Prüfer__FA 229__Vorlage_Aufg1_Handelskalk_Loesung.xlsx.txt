@@ -1,0 +1,22 @@
+
+
+### Tabelle1
+
+Vorlage Handelskalkulation - Lösungsvorschlag					
+	Aufgabe 1.2.1			Aufgabe 1.2.2	
+				Preisvorteil ggü. Konkurrenz	3.00%
+					
+	Verkaufspreis Gesamt brutto:	19,500.00 €		Verkaufspreis Gesamt brutto NEU:	18,915.00 €
+	Benötigte Stückzahl:	15		Benötigte Stückzahl:	15
+	Verkaufspreis je Stück brutto:	1,300.00 €		Verkaufspreis je Stück brutto:	1,261.00 €
+	Handlungskostenzuschlag in %	75%		Handlungskostenzuschlag in %	75%
+	Gewinnzuschlag in %	15%		Gewinnzuschlag in %	15%
+	Umsatzsteuer in %	19%		Umsatzsteuer in %	19%
+					
+=	Einstandspreis netto ?	542.83 €		Einstandspreis netto ?	526.54 €
+-	Handlungskostenzuschlag 75%	407.12 €		Handlungskostenzuschlag 75%	394.91 €
+=	Selbstkosten	949.95 €		Selbstkosten	921.45 €
+-	Gewinnzuschlag 15%	142.49 €		Gewinnzuschlag 15%	138.22 €
+=	Listenverkaufspreis netto	1,092.44 €		Listenverkaufspreis netto	1,059.66 €
+-	Umsatzsteuer 19%	207.56 €		Umsatzsteuer 19%	201.34 €
+	Verkaufspreis brutto je Stück	1,300.00 €		Verkaufspreis je Stück brutto	1,261.00 €

@@ -1,0 +1,126 @@
+Backup und Datensicherung
+
+1. Was ist ein Backup?
+
+Ein Backup ist eine Kopie von Daten, die an einem separaten Ort gespeichert wird. Ziel: Wiederherstellung der Originaldaten bei Datenverlust, Beschädigung oder Systemausfall.
+
+Warum ist ein Backup wichtig?
+
+Schutz vor:
+
+Hardwareausfällen
+
+Benutzerfehlern
+
+Naturkatastrophen (Blitzschlag, Feuer, Überschwemmung)
+
+Diebstahl
+
+Malware/Ransomware
+
+Oft gesetzlich vorgeschrieben (z. B. für Rechnungen, Personaldaten).
+
+
+
+2. Die 3-2-1-Backup-Strategie
+
+3 Kopien der Daten:
+
+1 Primärkopie
+
+2 Backup-Kopien
+
+2 verschiedene Medien (z. B. Festplatte + Cloud)
+
+1 Kopie offsite (z. B. Cloud oder anderer Standort)
+
+Speichermedien:
+
+Externe Festplatten
+
+Cloud-Speicher
+
+NAS (Network Attached Storage)
+
+Bandlaufwerke
+
+
+
+3. GFS-Strategie (Grandfather-Father-Son)
+
+Grandfather (Monat/Jahr): Langfristige Aufbewahrung
+
+Father (Woche): Mittelfristige Sicherung
+
+Son (Tag): Tägliche Sicherung
+
+4. Backup-Arten
+
+a) Vollständiges Backup (Full Backup)
+
+Alle Daten werden gesichert.
+
+Vorteile:
+
+Einfaches Wiederherstellen
+
+Technisch simpel
+
+Nachteile:
+
+Hoher Speicherbedarf
+
+Lange Sicherungszeit
+
+Hohe SSD-Abnutzung
+
+
+
+b) Inkrementelles Backup
+
+Sichert nur Änderungen seit dem letzten Backup (egal welcher Art).
+
+Vorteile:
+
+Weniger Speicherbedarf
+
+Kürzere Backupzeit
+
+Nachteile:
+
+Komplexe Wiederherstellung (mehrere Schritte)
+
+
+
+c) Differenzielles Backup
+
+Sichert alle Änderungen seit dem letzten vollständigen Backup.
+
+Vorteile:
+
+Einfachere Wiederherstellung als inkrementell
+
+Weniger Speicherbedarf als Full Backup
+
+Nachteile:
+
+Mehr Speicherbedarf als inkrementell
+
+5. Zusammenfassung
+
+Backup = Lebensversicherung für Daten
+
+3-2-1-Regel beachten
+
+GFS-Strategie für langfristige Sicherheit
+
+Backup-Art je nach Bedarf wählen:
+
+Full = Einfach, aber groß
+
+Inkrementell = Effizient, aber komplex
+
+Differenziell = Mittelweg
+
+
+

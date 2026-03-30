@@ -1,0 +1,392 @@
+KI Künstliche Intelligenz
+
+
+
+Überblick
+
+Aufgaben abarbeitenKünstliche Intelligenz (KI) kann helfen bei Eintönigen / einfachen Aufgaben, beim Finden von Ideen, beim Strukturieren von Daten – und noch viel mehr.
+
+Entscheidungen treffenKI kann mehrere Datenquellen nutzen und übersichtlich darstellen. Entscheidungen können so leichter datenbasiert getroffen werden.
+
+Berufe verändernViele Berufsbilder und Arbeitsprozesse werden durch KI grundlegend verändert, weshalb es auch wichtig ist, dass du ein Verständnis für den Einsatz von KI entwickelst.
+
+
+
+DefinitionKünstliche Intelligenz (KI) ist ein Teilgebiet der Informatik. Sie imitiert menschliche *kognitive Fähigkeiten, indem sie Informationen aus Eingabedaten erkennt und sortiert. Diese Intelligenz kann auf programmierten Abläufen basieren oder durch maschinelles Lernen erzeugt werden.
+
+– Fraunhofer-Institut für Kognitive Systeme IKS, iks.fraunhofer.de
+
+*Kognitiv“ bezieht sich auf alles, was mit Wahrnehmung, Denken, Lernen und Wissenserwerb zu tun hat.
+
+
+
+Einsatzgebiete können vielfältig sein. Hierzu einige Beispiele:
+
+Qualitätssicherung & WartungDurch KI-gestützte Bilderkennung oder mithilfe von Sensordaten können folgende Aufgaben umgesetzt werden:
+
+Echtzeitprüfung von Produkten auf Fehler
+
+Monitoring von Produktionsanlagen hinsichtlich Verschleiß und Wartungsbedarf
+
+
+
+Kommunikation & DokumentationNutze KI-Assistenten, um folgende Aufgaben zu erledigen:
+
+Protokolle automatisch erstellen
+
+Anleitungen generieren
+
+Termine und E-Mails effizient verwalten
+
+Industrie & HandwerkDatenanalyse ermöglicht:
+
+Optimierung von Zuschnitt Plänen
+
+Reduzierung des Materialverbrauchs
+
+Effiziente Farbmischung
+
+
+
+Mobilität & AlltagDatenanalysen unterstützen:
+
+Bewertung von Immobilien
+
+Hilfe bei medizinischen Diagnosen
+
+Regulierung des Verkehrsflusses
+
+
+
+Wie arbeitest du mit der KI?
+
+Mithilfe von Prompts
+
+Ein Prompt ist die Anweisung oder Frage, die du der KI gibst. Je klarer und präziser dein Prompt, desto besser das Ergebnis.
+
+Wie nutzt du Prompts zur Arbeitsoptimierung?
+
+Sei konkret und klarStatt: „Schreibe etwas über KI“Besser: „Erstelle eine kurze Zusammenfassung über die Vorteile von KI in der Produktion in maximal 5 Sätzen.“
+
+Gib KontextBeispiel: „Ich arbeite im Bereich Qualitätsmanagement. Erkläre, wie KI die Fehlererkennung in Produktionsprozessen verbessern kann.“
+
+Definiere Format und StilBeispiel: „Erstelle eine Liste mit 5 Vorteilen von KI für die Wartung, in Stichpunkten und leicht verständlich.“
+
+Nutze Rollen-PromptsBeispiel: „Du bist ein Experte für Prozessoptimierung. Erkläre mir, wie ich KI für die Automatisierung von Berichten einsetzen kann.“
+
+verfeinereWenn das Ergebnis nicht passt, ergänze Details:„Füge Beispiele aus der Automobilindustrie hinzu.“
+
+
+
+
+
+Beispiele für Arbeitsoptimierung mit KI-Prompts
+
+Berichte erstellen:„Erstelle eine Zusammenfassung der letzten Produktionsdaten in einem professionellen Berichtsstil.“
+
+Ideen finden:„Gib mir 10 Ideen, wie KI die Kommunikation im Unternehmen verbessern kann.“
+
+Prozesse automatisieren:„Erstelle eine Schritt-für-Schritt-Anleitung für die Automatisierung von E-Mail-Management mit KI.“
+
+
+
+Regulierung der KI
+
+Was ist der AI Act?
+
+Der AI Act ist das erste umfassende Gesetz der EU zur Regulierung von Künstlicher Intelligenz (KI). Er wurde 2024 verabschiedet und tritt schrittweise in Kraft. Ziel:
+
+Innovation fördern,
+
+Risiken für Sicherheit, Gesundheit und Grundrechte minimieren,
+
+Vertrauen in KI stärken.Er ist vergleichbar mit der DSGVO – nur für KI. 
+
+https://www.bundesregierung.de/breg-de/aktuelles/ai-act-2285944
+
+
+
+Warum braucht es den AI Act?
+
+KI ist längst Teil unseres Alltags (z. B. Bewerberauswahl, Diagnosen, Chatbots). Ohne klare Regeln drohen Risiken wie Diskriminierung, Überwachung oder fehlerhafte Entscheidungen. Der AI Act schafft Rechtssicherheit und schützt Bürgerrechte. „ACT für das englische Wort für "Gesetz" oder "Rechtsakt".
+
+Wen betrifft der AI Act?
+
+Anbieter: Unternehmen, Start-ups, Forschungsinstitute, die KI entwickeln oder vertreiben.
+
+Nutzer: Organisationen, die KI einsetzen.
+
+Gilt auch für Anbieter außerhalb der EU, wenn ihre KI in der EU genutzt wird.  
+
+
+
+
+
+Wie funktioniert die Regulierung?
+
+Der AI Act nutzt einen risikobasierten Ansatz:
+
+Verbotene KI
+
+KI-Systeme, die gegen grundlegende Menschenrechte verstoßen.
+
+Social Scoring: Menschen werden bewertet, wie in einem Punktesystem (z. B. für Verhalten oder Kredite), was zu Diskriminierung führen kann. 
+
+Manipulative Systeme: KI, die Menschen absichtlich beeinflusst oder täuscht, um Entscheidungen zu erzwingen (z. B. Kinder zu riskantem Verhalten verleiten).
+
+Hohes Risiko 
+
+Strenge Regeln (z. B. Medizin, kritische Infrastruktur, Bewerber-Screening, Kreditvergabe) Unternehmen müssen hier strenge Transparenz- und Sicherheitsanforderungen erfüllen.
+
+Minimales Risiko 
+
+Keine besonderen Auflagen: Chatbots, Empfehlungssysteme, unterliegen geringeren regulatorischen Anforderungen, diese sollen dennoch transparent sein. 
+
+
+
+Was bedeutet das für Unternehmen?
+
+Dokumentation & Transparenz: Unternehmen müssen offenlegen, wie und warum die KI bestimmte Entscheidungen trifft.
+
+Risikobewertung & Konformitätsprüfung für Hochrisiko-Systeme, diese müssen regelmäßig überprüft und auf Fairness sowie Verlässlichkeit getestet werden.
+
+Menschliche Aufsicht bleibt Pflicht.
+
+KI-Kompetenz bei Mitarbeitenden sicherstellen. 
+
+Datenschutzvorgaben: KI darf nur mit rechtlich zulässigen und ethisch vertretbaren Daten trainiert werden.
+
+
+
+Unternehmen müssen sicherstellen, dass ihre KI-Anwendungen den gesetzlichen Vorgaben entsprechen, um Strafen und Imageschäden zu vermeiden.
+
+
+
+
+
+Wie funktioniert KI?
+
+Grundlagen und Unterschiede zur klassischen AutomatisierungUm zu verstehen, was Künstliche Intelligenz (KI) ausmacht, lohnt sich ein Vergleich mit klassischer Automatisierung. Viele Unternehmensprozesse wurden in den letzten Jahrzehnten automatisiert – KI geht jedoch deutlich weiter.
+
+Klassische Automatisierung – Regelbasiert und vorhersehbar
+
+Bei klassischer Automatisierung geht es darum, feste Abläufe durch Programme oder Maschinen auszuführen. Diese Systeme folgen klaren Regeln: Wenn eine bestimmte Bedingung erfüllt ist, wird eine festgelegte Aktion ausgeführt.
+
+Beispiele:
+
+Ein Roboter montiert immer dieselben Bauteile in einer Fabrik.
+
+Ein Buchungssystem erkennt eingehende Rechnungen und ordnet sie automatisch der richtigen Kostenstelle zu.
+
+Ein Fahrkartenautomat gibt nach Zahlung ein Ticket aus – immer nach dem gleichen Muster.
+
+Diese Automatisierung eignet sich für vorhersehbare Aufgaben. Sie ist effizient, aber wenig flexibel: Ändert sich eine Aufgabe, muss das System neu programmiert werden.
+
+Künstliche Intelligenz – Lernen statt Regeln befolgen
+
+KI funktioniert anders: Sie erkennt Muster in großen Datenmengen, lernt aus Erfahrungen und berechnet Wahrscheinlichkeiten.
+
+Das bedeutet:
+
+Keine festen Abläufe: KI passt sich neuen Situationen an und entwickelt eigenständig Lösungen.
+
+Selbstständiges Lernen: KI-Modelle werden mit Daten trainiert und verbessern sich kontinuierlich.
+
+Beispiele:
+
+Ein Sprachassistent versteht gesprochene Sprache und lernt aus Interaktionen.
+
+Eine Gesichtserkennung erkennt Personen auch bei unterschiedlicher Beleuchtung oder Kleidung.
+
+Ein Chatbot analysiert Kundenanfragen und optimiert seine Antworten im Laufe der Zeit.
+
+Im Gegensatz zur klassischen Automatisierung kann KI auch mit unstrukturierten Daten umgehen, Muster erkennen und eigenständig Lösungen vorschlagen.
+
+
+
+
+
+Unterschiede: Generative KI vs. Interpretierende KI
+
+Es gibt zwei wichtige Arten von KI-Systemen, die sich grundlegend unterscheiden:
+
+Interpretierende KI wertet bestehende Informationen aus
+
+generative KI erschafft neue Inhalte (interessant in kreativen Bereichen)
+
+Interpretierende KI
+
+Diese Art von KI analysiert vorhandene Daten und unterstützt dabei, Entscheidungen zu treffen. Sie „versteht“ Informationen, verändert sie jedoch nicht.
+
+Beispiele:
+
+Eine KI für medizinische Diagnosen untersucht Röntgenbilder und erkennt mögliche Krankheitsanzeichen.
+
+Ein Betrugserkennungssystem bei Banken überprüft Transaktionen und meldet verdächtige Muster.
+
+Generative KI
+
+Diese Form der KI kann neue Inhalte erzeugen, die vorher nicht existierten.
+
+Beispiele:
+
+ChatGPT erstellt Texte wie E-Mails, Berichte oder Aufsätze.
+
+DALL·E generiert Bilder basierend auf Textbeschreibungen.
+
+Musik-KI komponiert neue Songs, die einem bestimmten Stil ähneln.
+
+GPT steht für Generative Pre-trained Transformer.
+
+Generative: Das Modell erzeugt Inhalte (Text, Code, Antworten), anstatt nur Informationen abzurufen.
+
+Pre-trained: Es wurde vorab auf großen Mengen von Textdaten trainiert, bevor es für spezifische Aufgaben angepasst wird.
+
+Transformer: Das ist die zugrunde liegende Architektur, die auf einem neuronalen Netzwerk basiert und besonders gut für die Verarbeitung von Sprache geeignet ist.
+
+
+
+
+
+Rot: Eingabeschicht (Input Layer)
+
+Blau: Verborgene Schicht (Hidden Layer) „Denkprozess“
+
+Grün: Ausgabeschicht (Output Layer)
+
+
+
+
+
+Wie lernt KI? Ein Beispiel zur Mustererkennung
+
+Menschen erkennen Muster sehr schnell. Wenn wir vier verschiedene Bilder sehen und gefragt werden: „Was haben sie gemeinsam?“, können wir oft in Sekunden eine Verbindung herstellen – dank unseres umfangreichen Vorwissens.
+
+Eine KI hingegen muss dies erst durch tausende Beispiele lernen. Nehmen wir das Beispiel einer KI, die Katzen auf Fotos erkennen soll:
+
+Sie benötigt eine große Menge an Bildern, um die typischen Merkmale einer Katze zu verstehen und zuverlässig zu identifizieren.
+
+
+
+Training mit positiven und negativen Beispielen
+
+Damit eine KI Katzen erkennen kann, erhält sie eine große Menge an Bildern:
+
+Positive Beispiele: 1.000.000 Fotos von Katzen
+
+Negative Beispiele: 1.000.000 Fotos von anderen Tieren (z. B. Hunde, Pferde, Vögel)
+
+Durch viele Wiederholungen lernt die KI, welche Merkmale typisch für Katzen sind – etwa die Form der Ohren, Augen oder Schnurrhaare.
+
+
+
+Erkennen von Regeln
+
+Die KI lernt, dass Katzen typischerweise bestimmte Merkmale haben – zum Beispiel spitze Ohren, einen charakteristischen Körperbau und oft ein spezielles Fellmuster.
+
+Sie erkennt auch, dass Objekte ohne diese Merkmale (wie Hunde mit hängenden Ohren) keine Katzen sind.
+
+
+
+Anwenden auf neue Bilder
+
+Sobald die KI ausreichend trainiert wurde, kann sie auch bei neuen Bildern mit hoher Wahrscheinlichkeit erkennen, ob es sich um eine Katze handelt oder nicht.
+
+
+
+Risiken und No-Gos im Umgang mit KI
+
+Keine vertraulichen Unternehmensdaten in offene KI-Systeme eingeben!!!!!
+
+Viele KI-Tools wie ChatGPT, Google Gemini oder andere generative Systeme sind offene Plattformen. Das bedeutet: Alle eingegebenen Daten können potenziell gespeichert und später für Trainingszwecke genutzt werden.
+
+
+
+No-Go:
+
+Kopiere keine internen Dokumente oder vertraulichen Informationen (z. B. Kundenlisten, Kalkulationen, Entwicklungsdaten) in offene KI-Systeme wie ChatGPT.
+
+Nutze KI nicht für die automatische Erstellung von E-Mails, ohne vorher zu prüfen, ob sensible Daten enthalten sind.
+
+
+
+
+
+Besser so:
+
+Gib niemals vertrauliche Daten (z. B. Namen, interne Unternehmensinformationen) in externe KI-Systeme ein. Falls dein Unternehmen eine eigene, datenschutzkonforme KI-Lösung anbietet, nutze diese. (Bei uns wäre es Microsoft Copilot und nicht Chat GPT)
+
+Wenn du ein offenes KI-System verwendest, beschreibe dein Problem allgemein oder gib nur die minimal notwendigen Informationen an.
+
+Bei Unsicherheiten wende dich an die zuständigen Ansprechpartner oder die IT-Abteilung.
+
+
+
+Beispiel:
+
+KI darf Projektarbeiten nicht vollständig übernehmen
+
+KI kann eine große Hilfe bei Recherche, Strukturierung und Ideenfindung sein. Aber eine komplette Projektarbeit oder einen Bericht einfach von KI schreiben zu lassen, ist riskant. KI kann falsche Informationen liefern oder Zusammenhänge missverstehen – das nennt man *„Halluzinieren“.
+
+* Die KI berechnet, welche Wörter oder Inhalte statistisch am besten passen. Wenn keine passenden Daten vorhanden sind, „füllt“ die KI die Lücke mit plausibel klingenden, aber erfundenen Informationen.
+
+
+
+No-Go:
+
+Eine komplette Projektarbeit, einen Bericht oder eine Hausarbeit von ChatGPT schreiben lassen und ungeprüft abgeben.
+
+Sich blind auf KI-Antworten verlassen, ohne die Fakten zu überprüfen.
+
+Quellenangaben vergessen: KI kann Informationen erfinden oder nicht korrekt belegen.
+
+
+
+Besser so:
+
+Nutze KI als Unterstützung, aber behalte den eigenen Verstand.
+
+Prüfe und ergänze die Inhalte, formuliere sie in eigenen Worten.
+
+Recherchiere die Quellen und stelle sicher, dass die Informationen stimmen.
+
+KI-generierte Inhalte können urheberrechtlich problematisch sein
+
+Viele KI-Modelle wurden mit Daten aus dem Internet trainiert – darunter Texte und Bilder von Künstlern oder Autoren. Deshalb können KI-generierte Inhalte möglicherweise gegen Urheberrechte verstoßen.
+
+No-Go:
+
+KI-generierte Bilder oder Texte als eigene Werke ausgeben, ohne zu prüfen, ob sie frei nutzbar sind.
+
+Inhalte ohne Genehmigung in Kundenpräsentationen oder auf Social Media verwenden.
+
+Besser so:
+
+Nutze KI-Vorschläge nur als Inspiration und gestalte eigene Inhalte.
+
+Verwende KI-Tools, die lizenzfreie Inhalte erzeugen (z. B. kommerziell nutzbare Bilddatenbanken).
+
+Prüfe, ob eine Kennzeichnungspflicht für KI-generierte Inhalte gilt.
+
+
+
+Übermäßiges Vertrauen in KI kann zu falschen Ergebnissen führen
+
+KI ist nicht unfehlbar – sie kann Fehler machen, veraltete oder falsche Informationen liefern und sogar Vorurteile enthalten. Wer KI blind vertraut, riskiert falsche Entscheidungen.
+
+No-Go:
+
+Kritische Entscheidungen komplett der KI überlassen.
+
+Datenbasierte Entscheidungen treffen, ohne die KI-generierten Informationen zu prüfen.
+
+KI als einzige Quelle für Fachwissen nutzen.
+
+Besser so:
+
+Vergleiche KI-Ergebnisse immer mit anderen seriösen Quellen.
+
+Nutze den eigenen Verstand und hinterfrage kritisch.
+
+Bei Unsicherheit andere Personen um Rat fragen (z. B. Kolleginnen, Kollegen oder Vorgesetzte).
+

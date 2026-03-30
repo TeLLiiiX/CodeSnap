@@ -1,0 +1,20 @@
+
+
+### 1.5
+
+Aktiva	Bilanz						Passiva
+							
+A. Anlagevermögen				A. Eigenkapital			415,400.00
+	1. Grundstück		200,000.00				
+	2. Gebäude		300,000.00	B. Schulden			
+	3. Betriebs- und 				1. Hypotheken		200,000.00
+	     Geschäftsausstattung		200,000.00		2. Darlehen		100,000.00
+					3. Verbindl. A. LL.		40,000.00
+B. Umlaufvermögen							
+	1. Rohstoffe		5,000.00				
+	2. Bank		50,000.00				
+	3. Kasse		400.00				
+			755,400.00				755,400.00
+							
+							
+Stuttgart, 01.04.2016			Max P.				

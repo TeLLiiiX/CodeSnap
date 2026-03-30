@@ -1,0 +1,189 @@
+.route-fallback {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.route-fallback__frame {
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--space-xl);
+  background: linear-gradient(
+    155deg,
+    color-mix(in srgb, var(--color-bg-elevated) 92%, transparent) 0%,
+    color-mix(in srgb, var(--color-surface) 50%, transparent) 100%
+  );
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-elevated), 0 0 48px rgba(228, 184, 122, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  position: relative;
+  overflow: hidden;
+}
+
+.route-fallback__frame::before {
+  content: '';
+  position: absolute;
+  inset: -30% 40% auto -20%;
+  height: 60%;
+  background: radial-gradient(ellipse, rgba(99, 102, 241, 0.12), transparent 70%);
+  pointer-events: none;
+}
+
+.route-fallback__brand {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.route-fallback__logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  animation: route-fallback-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes route-fallback-pulse {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+.route-fallback__brand-text {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-heading);
+  letter-spacing: 0.02em;
+}
+
+.route-fallback__loader {
+  position: relative;
+  z-index: 1;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto var(--space-md);
+}
+
+.route-fallback__orbit {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--color-border) 80%, transparent);
+  border-top-color: var(--color-accent);
+  border-right-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
+  animation: route-fallback-spin 0.85s linear infinite;
+}
+
+@keyframes route-fallback-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.route-fallback__status {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 var(--space-xl);
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.route-fallback__skeleton {
+  position: relative;
+  z-index: 1;
+  padding: 0;
+}
+
+.route-fallback__line {
+  height: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    105deg,
+    var(--color-surface) 0%,
+    color-mix(in srgb, var(--color-accent) 8%, var(--color-surface)) 45%,
+    var(--color-surface) 90%
+  );
+  background-size: 220% 100%;
+  animation: route-fallback-shimmer 1.35s ease-in-out infinite;
+  margin-bottom: var(--space-md);
+}
+
+.route-fallback__line--short {
+  width: 32%;
+  height: 0.5rem;
+}
+
+.route-fallback__line--title {
+  width: 68%;
+  height: 1.85rem;
+  margin-bottom: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+.route-fallback__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+
+.route-fallback__card {
+  aspect-ratio: 1.15;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(
+    105deg,
+    var(--color-bg-elevated) 0%,
+    color-mix(in srgb, var(--color-accent) 6%, var(--color-bg-elevated)) 50%,
+    var(--color-bg-elevated) 100%
+  );
+  background-size: 220% 100%;
+  border: 1px solid var(--color-border);
+  animation: route-fallback-shimmer 1.35s ease-in-out infinite;
+  animation-delay: calc(0.12s * (var(--stagger, 0) + 1));
+}
+
+@keyframes route-fallback-shimmer {
+  0% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-fallback__mark {
+    animation: none;
+  }
+  .route-fallback__orbit {
+    animation: none;
+    border-color: var(--color-border-strong);
+    border-top-color: var(--color-accent);
+  }
+  .route-fallback__line,
+  .route-fallback__card {
+    animation: none;
+    background: var(--color-surface);
+  }
+}

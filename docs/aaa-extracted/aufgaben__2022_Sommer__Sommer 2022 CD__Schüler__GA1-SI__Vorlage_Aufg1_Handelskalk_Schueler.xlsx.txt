@@ -1,0 +1,21 @@
+
+
+### Tabelle1
+
+Vorlage Handelskalkulation					
+	Aufgabe 1.2.1			Aufgabe 1.2.2	
+				Preisvorteil ggü. Konkurrenz	3.00%
+	Verkaufspreis Gesamt brutto:	19,500.00 €		Verkaufspreis Gesamt brutto NEU:	
+	Benötigte Stückzahl:			Benötigte Stückzahl:	15
+	Verkaufspreis je Stück brutto:			Verkaufspreis je Stück brutto:	
+	Handlungskostenzuschlag in %	75%		Handlungskostenzuschlag in %	75%
+	Gewinnzuschlag in %	15%		Gewinnzuschlag in %	15%
+	Umsatzsteuer in %	19%		Umsatzsteuer in %	19%
+					
+=	Einstandspreis netto ?			Einstandspreis netto ?	
+-	Handlungskostenzuschlag 75%			Handlungskostenzuschlag 75%	
+=	Selbstkosten			Selbstkosten	
+-	Gewinnzuschlag 15%			Gewinnzuschlag 15%	
+=	Listenverkaufspreis netto			Listenverkaufspreis netto	
+-	Umsatzsteuer 19%			Umsatzsteuer 19%	
+	Verkaufspreis brutto je Stück			Verkaufspreis brutto je Stück	

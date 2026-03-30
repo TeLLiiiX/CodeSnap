@@ -1,0 +1,208 @@
+/**
+ * AAA polish layer – globale Tokens, Atmosphäre, Mikro-Feedback
+ * Wird vor App.css eingebunden (main: App.jsx → App.css @import)
+ */
+
+:root {
+  --color-bg-deep: #080a0e;
+  --color-bg: #0c0e12;
+  --color-bg-elevated: #12161c;
+  --color-surface: #181e2a;
+  --color-surface-glow: rgba(212, 165, 116, 0.06);
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-border-strong: rgba(212, 165, 116, 0.22);
+  --color-heading: #f0f4f8;
+  --color-text: #a8b4c4;
+  --color-text-muted: #5c6a7d;
+  --color-accent: #e4b87a;
+  --color-accent-dim: #9a7348;
+  --color-accent-glow: rgba(228, 184, 122, 0.45);
+  --color-success: #34d399;
+  --color-danger: #f87171;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.45);
+  --shadow-glow-accent: 0 0 40px rgba(228, 184, 122, 0.12);
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.18s var(--ease-out-expo);
+  --transition-med: 0.35s var(--ease-out-expo);
+  --focus-ring: 0 0 0 2px var(--color-bg-deep), 0 0 0 4px var(--color-accent);
+  --focus-ring-subtle: 0 0 0 2px color-mix(in srgb, var(--color-accent) 45%, transparent);
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Erster Paint: kein weißer Flash; sanfter App-Einstieg (siehe main.jsx app-ready) */
+#root {
+  min-height: 100vh;
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+html.app-ready #root {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.5s var(--ease-out-expo),
+    transform 0.55s var(--ease-out-expo);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  color: var(--color-heading);
+}
+
+/* Barrierefreier Fokus für alle interaktiven Elemente */
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: none;
+}
+
+/* Standard-Fokusring (Links, Buttons, div[role=button], …) */
+a:focus-visible,
+button:focus-visible,
+[role='button']:focus-visible,
+.btn:focus-visible,
+summary:focus-visible {
+  box-shadow: var(--focus-ring);
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  box-shadow: var(--focus-ring-subtle);
+}
+
+/* Inline-Links in Fließtext (z. B. Lernen-Leerzustand) */
+.text-link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+  text-underline-offset: 0.2em;
+  transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+}
+
+.text-link:hover {
+  color: color-mix(in srgb, var(--color-accent) 85%, white);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-accent) 60%, transparent);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-bg-deep);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Atmosphäre: Mesh + Rauschen */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse 120% 80% at 0% -20%, rgba(99, 102, 241, 0.12), transparent 50%),
+    radial-gradient(ellipse 90% 60% at 100% 0%, rgba(228, 184, 122, 0.08), transparent 45%),
+    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(52, 211, 153, 0.05), transparent 40%),
+    var(--color-bg-deep);
+  pointer-events: none;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+.app__main {
+  position: relative;
+}
+
+/* Primär-Buttons: metallischer Glanz */
+.btn--primary {
+  background: linear-gradient(165deg, #f0d4a8 0%, var(--color-accent) 45%, #c49a5c 100%);
+  color: #0a0d12;
+  box-shadow: 0 2px 0 rgba(255, 255, 255, 0.2) inset, 0 4px 20px rgba(228, 184, 122, 0.25);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+}
+
+.btn--primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 0 rgba(255, 255, 255, 0.25) inset, 0 8px 28px rgba(228, 184, 122, 0.35);
+}
+
+.btn--primary:active {
+  transform: translateY(0);
+}
+
+.btn--ghost {
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-accent);
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(8px);
+  transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.btn--ghost:hover {
+  background: rgba(228, 184, 122, 0.1);
+  border-color: var(--color-accent);
+}
+
+.page__eyebrow,
+.page__h1 {
+  letter-spacing: 0.02em;
+}
+
+.page__h1 {
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  html.app-ready #root {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.15s ease;
+  }
+  .btn--primary:hover,
+  .btn--primary:active {
+    transform: none;
+  }
+}

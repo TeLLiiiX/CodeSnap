@@ -1,0 +1,176 @@
+Lernfeld 1:
+
+ 
+
+Das Unternehmen
+
+ 
+
+Rechtsform
+
+Orga (Aufbau)
+
+SMART
+
+Wirtschaftliche Kennzahlen
+
+Vollmachten (Procura)
+
+ 
+
+Lernfeld 2: 
+
+ 
+
+Beschaffung
+
+ 
+
+Angebot (Inhalt)
+
+Angebotsvergleich (qualitativ und quantitativ)
+
+Handelskalkulation
+
+Zuschlagskalkulation (BAB)
+
+Deckungsbeitrag
+
+Break-Even Point
+
+Kaufvertrag
+
+Kaufvertragsstörungen (Mangelhafte Lieferung, Lieferverzug)
+
+ABC-Analyse, optimale Bestellung, Bestellverfahren
+
+Just-In-Time
+
+ 
+
+Lernfeld 6:
+
+ 
+
+Service Management
+
+ 
+
+Incident, Event, Service Request
+
+Verfügbarkeit (99,7%.... Rechnung)
+
+Qualitätsmanagement
+
+ 
+
+Lernfeld 12:
+
+ 
+
+Projektmanagement
+
+ 
+
+Wirtschaftskunde:
+
+Gewichtung hoch ++ Gewichtung niedrig 0
+
+ 
+
+++ Ausbildungsvertrag + Kündigung
+
+++ Arbeitsvertrag
+
++ Betriebsrat
+
++ Tarifvertrag
+
++ Steuern
+
+++ Gehaltsabrechnung
+
+O Nichtigkeit/Anfechtbarkeit -> Rechtlich
+
+++ Kaufvertrag
+
+++ Störung der Vertragserfüllung
+
+O Geldanlage, Zahlungsverkehr
+
+++ Finanzierung
+
+O Soziale Marktwirtschaft
+
++ Wirtschaftspolitische Ziele (Konjunktur, Inflation, BiP, Deflation)
+
++ Markt und Preis (Oligopol, Polypol, Diagramm)
+
+ 
+
+AP I Moodle
+
+ 
+
+Produktivität Menge mit Menge
+
+Wirtschaftlichkeit über 1 liegen Euro mit Euro
+
+Umsatz
+
+ROI erklären
+
+TCO erklären
+
+Vollmacht, SMART
+
+Angebotvergleich Was fehlt Wie sieht es aus
+
+Scoring Modell 3 2 1 Tabelle
+
+Kostenarten
+
+Handelskalkulation vorwärts rückwärts 
+
+BAB anschauen
+
+Deckungsbeitrag 
+
+Gewinnschwelle Break Even Point
+
+Lernfeld 2 wichtigste
+
+Servicevertrag/level
+
+Verfügbarkeit
+
+Events unterscheiden
+
+ 
+
+ 
+
+ 
+
+LF 12 AP2
+
+ 
+
+Lastenheft Pflichtenheft
+
+SMART
+
+Projektablauf
+
+Magische Dreieck
+
+Projektstrukturplan (Kanban)
+
+EPK, Netzplan
+
+Scrum, Wasserfall
+
+Klassische und agile Methoden
+
+
+

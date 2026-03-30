@@ -1,0 +1,36 @@
+
+
+### Tabelle1
+
+Kosten-Leistungstabelle zur Neuvernetzung							
+Eingabebereich							
+Verkaufspreis Saisonkarte:		900.00 €					
+							
+Tabellenbeginn bei Menge:		0 Stück					
+Tabellenende bei Menge:		2000 Stück					
+Intervall: 		200 Stück					
+							
+Fixe Jahreskosten:				Variable Stückkosten:			
+IT-Planung:		85,000.00 €		Material:	6.00 €		
+IT-Ausstattung:		200,000.00 €		Energie:	3.00 €		
+IT-Support:		60,000.00 €					
+Raummiete:		400,000.00 €					
+Gehälter:		450,000.00 €					
+Nebenkosten:		120,000.00 €					
+Abschreibungen:		170,000.00 €					
+							
+Rechenbereich							
+							
+Summe Fixkosten:							
+Summe  variable Stückkosten:							
+							
+Tabellenbereich							
+							
+Menge	Gesamtkosten	Gesamterlöse	Gesamtergebnis	Stückkosten	Stückerlös	Stückergebnis	
+
+### Tabelle2
+
+
+
+### Tabelle3
+

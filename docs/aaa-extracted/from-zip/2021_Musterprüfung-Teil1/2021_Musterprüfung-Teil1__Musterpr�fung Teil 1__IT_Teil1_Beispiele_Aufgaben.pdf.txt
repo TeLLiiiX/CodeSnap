@@ -1,0 +1,837 @@
+
+
+ 
+ 
+Institut für Bildungsanalysen 
+Baden-Württemberg 
+ 
+ 
+Alle neugeordneten IT-Berufe 
+Neuordnung vom 01.08.2020 
+ 
+ 
+ 
+ 
+Beispielaufgaben zu Teil I 
+der gestreckten Abschlussprüfung 
+ 
+Einrichtung eines IT-gestützten  
+Arbeitsplatzes 
+Bearbeitungszeit: 90 
+Minuten 
+ 
+Verlangt: 
+ 
+Alle Aufgaben 
+ 
+Hilfsmittel: 
+Nicht programmierter Taschenrechner 
+ 
+Bewertung:  
+Die Bewertung der einzelnen Aufgaben ist durch Punkte näher vorgegeben. 
+ 
+Zu beachten: 
+Die Prüfungsunterlagen sind vor Arbeitsbeginn auf Vollständigkeit zu überprüfen. 
+ 
+Der Aufgabensatz zur Ganzheitlichen Aufgabe II besteht aus: 
+ 
+•  den Aufgaben 1 bis 3 
+ 
+• der Anlage 1: Kundeninformation zu IT 1.1 
+• der Anlage 2: Sortiment zu IT 1.1 
+• der Anlage 3: Netzwerkplan zu IT 2.1 
+• der Anlage 4: Datenblatt Netzwerkleitung zu IT 2.4 
+• der Anlage 5: Information Schutzziele zu 3.1 
+• der Anlage 6: XML-Datei Struktur zu IT 3.1 
+ 
+• dem Vorgabeblatt Anlage 7: Sortiment Auswahl zu IT 1.1 
+• dem Vorgabeblatt Anlage 8: Angebot zu IT 1.2 
+• dem Vorgabeblatt Anlage 9: Adresstabelle zu IT 2.1 
+• dem Vorgabeblatt Anlage 10: E-Mail zu IT 2.4 
+• dem Vorgabeblatt Anlage 11: Auswahl Begründung zu IT 3.1 
+• dem Vorgabeblatt Anlage 12: Arbeitszeiterfassung zu IT 3.2 und 3.3 
+ 
+Bei Unstimmigkeiten ist sofort die Aufsicht zu informieren. 
+ 
+Klare und übersichtliche Darstellung der Rechengänge mit Formeln und Einheiten 
+wird entscheidend mitbewertet. 
+ 
+  
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 2 - Aufgaben 
+  
+Punkte 
+ 
+Ausgangssituation 
+ 
+Das Systemhaus KG berät Geschäftskunden bei Fragen rund um die Themen Digitalisierung, IT-Infrastruktur und 
+IT-Sicherheit. Sie bietet ihren Kunden eine IT-Komplettlösung beginnend von der Bedarfsplanung bis zur Konfi-
+guration und Wartung der IT-Komponenten sowie Software an.  
+ 
+Ihnen liegt eine Anfrage Ihrer langjährigen Kundin Frau Schreiber der Firma DarSys GmbH vor. Das Webdesign-
+Unternehmen baut seinen Standort aus und beauftragt Sie, die neuen Arbeitsplätze mit PCs auszustatten, sowie 
+die sich daraus ergebende Netzwerkinfrastruktur anzupassen.  
+ 
+Die Systemhaus KG hat bereits die vorherige Infrastruktur aufgebaut und ist für den Support der Beschäftigten 
+zuständig. Sie sind bei der Systemhaus KG beschäftigt und bereiten die Abwicklung des Auftrages vor. 
+ 
+ 
+ 
+Aufgaben 
+ 
+IT 1 Arbeitsmittelbeschaffung 
+ 
+30 
+1.1 
+- Entwickeln Sie aus den gegebenen Kundeninformationen (Anlage 1) geeignete Anforde-
+rungskriterien für die Ausstattung eines Arbeitsplatzrechners.  
+ 
+- Vergleichen Sie Ihre Anforderungskriterien mit den Produkten aus unserem Sortiment (An-
+lage 2).  
+ 
+- Begründen Sie auf Grundlage einer Nutzwertanalyse welcher PC Sie der Kunden Schrei-
+ber empfehlen. 
+ 
+Hinweis: Verwenden Sie für Ihre Lösung das Vorgabeblatt Anlage 7. 
+  
+17 
+1.2 Vervollständigen Sie das Angebot für die Kundin Schreiber.  
+Verwenden Sie für Ihre Lösung das Vorgabeblatt Anlage 8. 
+ 
+7 
+1.3 Ein Mitarbeiter unserer Einkaufsabteilung möchte gerne den angebotenen PC bei unserem 
+Lieferanten bestellen, da aus seiner Sicht ein rechtsverbindlicher Kaufvertrag bereits zustan-
+den gekommen ist.  
+ 
+Erläutern Sie ihrem Kollegen, ob mit dem abgegebenen Angebot ein Kaufvertrag wirksam zu-
+stande gekommen ist.  
+ 
+6 
+ 
+ 
+IT 2 Netzkonfiguration 
+ 
+30 
+ Die Firma DarSys GmbH ist dabei, die bisherige IPv4-Netzkonfiguration in eine IPv6-Netzkonfi-
+guration umzustellen. Zum aktuellen Zeitpunkt wird im Dual-Stack gearbeitet, um den laufen-
+den Betrieb nicht zu gefährden. Den logischen Netzwerkplan der Firma DarSys können Sie der 
+Anlage 3 entnehmen. 
+ 
+ 
+2.1 Alle Netzwerk- und Hostanteile der IPv4-Adressen und IPv6-Adressen sind fortlaufend zu num-
+merieren. Der binäre Wert des dezimalen Host-Teils der IPv4-Adresse soll mit dem binären 
+Wert des hexadezimalen Host-Teils der IPv6-Adresse im letzten Byte identisch sein.  
+ 
+- Stellen Sie die IPv6-Adresse in gekürzter und ungekürzter Version dar.  
+- Vervollständigen Sie die grau hinterlegten Felder der Adresstabelle auf dem Vorgabeblatt  
+Anlage 9. 
+ 
+13,5 
+2.2 Erläutern Sie, warum einem Switch eine IP-Adresse gegeben wurde.  
+ 
+3 
+  
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 3 - Aufgaben 
+  
+Punkte 
+2.3 Ein Mitarbeiter der DarSys GmbH berichtet, dass er an seinem neuen Arbeitsplatz immer die 
+gleiche Fehlermeldung bekommt (siehe Abbildung), wenn er eine Webseite in seinem Internet-
+browser aufrufen möchte. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- Nennen Sie drei Ursachen am Computer oder im Netzwerk für die abgebildete Fehlermel-
+dung, die sich auf unterschiedliche Layer eines Schichtenmodells beziehen.  
+ 
+9 
+ 
+- Beschreiben Sie mögliche Verfahren, mit denen die drei genannten Fehler erkannt werden 
+können. 
+ 
+ 
+2.4 Einige Beschäftigte beklagen sich, dass immer beim Betrieb der Klimaanlage das Netzwerk in 
+einigen Büros „langsam“ wird. Es wird festgestellt, dass in diesen Büros vor wenigen Jahren 
+Netzwerkleitungen (Anlage 4) verlegt wurden.  
+Informieren Sie Ihre Kundin, Frau Schreiber von der DarSys GmbH, durch eine E-Mail warum 
+dieses Problem auftritt und wie dieses behoben werden kann.  
+ 
+Verwenden Sie für Ihre Lösung das Vorgabeblatt Anlage 10. 
+4,5 
+ 
+IT 3 Zeiterfassungssystem 
+ 
+30 
+ Das Systemhaus bietet ein System zur Arbeitszeiterfassung an, welches lokal auf den Arbeits-
+platzrechnern installiert wird. Dieses steht mit einem Server im LAN in Verbindung und sam-
+melt dort die Daten. Fällt die Netzwerkverbindung aus, so werden die Daten lokal in einer 
+XML-Datei vorgehalten und bei nächster Gelegenheit zum Server übertragen. 
+Die XML-Datei liegt im lokalen Profil des jeweiligen Benutzers, ist jedoch nicht verschlüsselt 
+und kann mit einem Editor im Klartext gelesen werden. Die Informationen und deren Struktur 
+können Sie der Anlage 6 entnehmen. 
+ 
+ 
+3.1 Um die Sicherheit der Informationen zu gewährleisten sollen Sie eine Schutzbedarfsanalyse 
+durchführen.  
+ 
+- Kennzeichnen Sie den Schutzbedarf der Informationen unter Betrachtung der Schutzziele 
+Vertraulichkeit, Verfügbarkeit und Integrität. Informationen zu den Schutzzielen finden Sie 
+in der Anlage 5.  
+ 
+7 
+ 
+- Begründen Sie Ihre Klassifizierung. Verwenden Sie für Ihre Lösung das Vorgabeblatt An-
+lage 11. 
+ 
+7 
+3.2 Die Informationen der XML-Datei zur Arbeitszeiterfassung sollen nicht mehr in einer XML-
+Datei, sondern in einer kleinen Datenbank lokal und verschlüsselt zwischengespeichert wer-
+den.  
+ 
+Ermitteln Sie auf Basis der dargestellten Informationen aus der XML-Datei (Anlage 6) die 
+Struktur der dafür nötigen Tabellen. Verwenden Sie für Ihre Lösung das Vorgabeblatt An-
+lage 12.1 
+ 
+10 
+3.3 Geben Sie an, welches Beziehungsmuster zwischen den Informationen UserAccount und 
+LogEntry besteht. Begründen Sie Ihre Antwort. Verwenden Sie für Ihre Lösung das Vorgabe-
+blatt Anlage 12.2 
+6 
+  
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 4 - Aufgaben 
+  
+Punkte 
+Anlage 1 - Kundeninformation zu IT 1.1 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+Senden 
+Von   
+An...  
+Cc...  
+ Betreff:      
+ 
+Guten Tag Systemhaus KG, 
+ 
+wir beabsichtigen unseren Standort in Durlach um 15 Arbeitsplätze zu erweitern.  
+ 
+Die benötigten Arbeitsplatzrechner werden primär für Grafikdesign-Anwendungen verwenden. Daher ist uns 
+besonders wichtig, dass der Computer über die notwendige Leistung verfügt. Für unsere Grafikdesign-
+Anwendungen wird eine leistungsstarke Grafikkarte und mindestens 32 GB Arbeitsspeicher benötigt. Die 
+Rohdaten der Anwendungen sind recht groß, daher ist ein möglichst schneller Speicher von 500 GB 
+notwendig. Auch der Prozessor sollte über genügend Prozessorleistung Verfügung. Als Budget stehen 
+15.000,00€ netto zur Verfügung, welches aber nicht vollständig ausgeschöpft werden muss. 
+ 
+Aufgrund des Großraumbüros ist zusätzlich auf Lärmentwicklung der Geräte zu achten. Ebenso ist unser 
+Unternehmen einer GreenIT-Initiative beigetreten, deren Ziel ist es, möglichst umweltbewusste und 
+energieeffiziente Komponenten zu verwenden. 
+ 
+Die Arbeitsplatzrechner sollen vor Ort betriebsbereit übergeben werden.  
+ 
+Können Sie mir bitte ein Angebot zukommen lassen?  
+ 
+ 
+Mit freundlichen Grüßen 
+Evelin Schreiber 
+Geschäftsführerin 
+DarSys GmbH 
+Steinhäuserstr. 24 
+76135 Karlsruhe 
+Telefon: 0721 123-001 
+Telefax: 0721 123-002 
+ 
+E-Mail:  info@darSys.de 
+ 
+ 
+Homepage: www.darSys.de 
+ 
+Handelsregister HRB 348243 beim Amtsgericht Karlsruhe 
+Gesellschafter: Frau Evelin Schreiber 
+ 
+
+Alle IT-Berufe 
+Beispielaufgabe 
+ 
+- 5 - 
+Aufgaben 
+ 
+ 
+ 
+ 
+ Anlage 2 - Sortiment zu IT 1.1 
+  
+                           
+Weitere Produkte 
+Windows 10 Betriebssystem
+ 
+Preise netto
+ 
+-
+ 
+Installation und Aufbau 
+40 €  
+-
+ 
+Lizenz für Windows 10 Pro 64 
+110 € 
+  
+Komponente 
+PC1 
+PC2 
+PC3 
+Prozessor 
+6 MB L3 Cache 4 Kern 3,6 GHz Basisfrequenz   
+6 MB L3 Cache 4 Kern  4,2 GHz Basisfrequenz   
+12 MB L3 Cache 8 Kern  3,0 GHz Basisfrequenz   
+Grafikkarte 
+OnBoard-Grafik 
+PCIe 3.0 x16 
+6GB, GDDR6 1xHDMI 2.0, 3xDisplayPort 1.3 
+1670 MHz, 5120 x 2880 Pixel Auflösung 8x GDDR6 3x DisplayPort 1.4; PCI Express x16 4.0 
+Netzteil 
+Internes Netzteil mit 180 W, Wirkungsgrad bis zu 92 %, Active PFC 
+450 W Netzteil mit „80 Plus Gold Zertifizierung“ 
+Internes Netzteil mit 600W, Wirkungsgrad bis zu 75 %,  
+Lüfter 
+Lüfterlautstärke im Regelbetrieb: 38dB(A) 
+Lüfterlau
+tstärke im Regelbetrieb: 25dB(A) 
+Lüfterlautstärke i
+m Regelbetrieb: 45dB(A) 
+Arbeitsspeicher 
+16 GB DDR4-2666 SDRAM (2 x 8 GB) Übertragungsraten von bis zu 2666 MT/s.  4 DIMM Speichersteckplätze  
+32 GB DDR4-2666 SDRAM (2 x 16 GB) Übertragungsraten von bis zu 2666 MT/s.  4 DIMM Speichersteckplätze  
+64 GB (2 x 32 GB) 2666 MHz DDR4 SDRAM, ungepuffert, Zwei-Kanal-Speicherarchitektur 
+Festplatte
+ 
+1 TB HHD-Speicher  
+M.2-SSD, TLC mit 512 GB PCIe® 
+NVMe™. 
+512 GB PCIe® NVMe™ TLC SSD 
+Sonstiges 
+Treiber- und Dokumentationsmedien CE-Prüfbericht und ein CE-Konformitätsnachweis liegen vor  FTZ/ZZF- und VDE-Zulassungen sowie das GS-Prüfzeichen oder CB-Zertifikat sind vorhanden Energy Star 6.1 konform entspricht den RoHS-Richtlinien 
+Treiber- und Dokumentationsmedien VDE-Zulassung und CE- Zertifizierung entspricht den RoHS-Richtlinien 
+Treiber- und Dokumentationsmedien  
+Preis netto 
+550,00 Euro 
+850,00 Euro 
+1.000,00 Euro 
+
+Alle IT-Berufe  
+Beispielaufgabe  
+ 
+- 6 - 
+Aufgaben 
+ 
+ 
+ 
+  
+Anlage 3 - Netzwerkplan zu IT 2.1    
+ 
+
+Alle IT-Berufe  Beispielaufgabe  
+ - 7 - Aufgaben 
+  
+Anlage 4 - Datenblatt Netzwerkleitung zu IT 2.4 
+ 
+ 
+ 
+ 
+ 
+  
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 8 - Aufgaben 
+   
+ 
+ 
+Anlage 5 - Information Schutzziele zu 3.1 
+ 
+ 
+  
+Informationen zu den Schutzzielen - Klassifikation der Schutzziele 
+ 
+Hinsichtlich der Vertraulichkeit 
+„Streng vertraulich“ 
+Streng vertrauliche Personendaten sind wegen der besonderen Gefahr der Verletzung von Grundrechten (z.B. 
+Schutz vor Diskriminierung, Stigmatisierung, Gefährdung) besonders stark zu schützen. Bei dieser Art von 
+Informationen sind im Falle eines nicht angemessenen Schutzes die möglichen Folgen eines Missbrauchs für die 
+einzelnen betroffenen Personen gravierend. 
+ 
+„Vertraulich“ 
+Bei der unrechtmäßigen Bearbeitung von vertraulichen Personendaten besteht die Gefahr von negativen Folgen 
+für die betroffene Person. Das Risiko einer Persönlichkeitsverletzung ist anhand der Art und dem Kontext der 
+Informationen zu analysieren. Es gelten hier strenge Vorschriften zum technischen und organisatorischen Schutz 
+der Informationen und somit auch zur Vergabe von Zugriffsrechten. 
+ 
+Hinsichtlich der Verfügbarkeit 
+Der Begriff der „Verfügbarkeit“ steht für die Zeit, in der ein System zur Verfügung steht und genutzt werden kann. 
+Ggf. kann ein nicht zur Verfügung stehendes System negative Auswirkungen auf Personen oder andere Systeme 
+haben. Beispiele: 
+ 
+Extrem hoch (Wiederanlaufzeit 0.5h)  
+- Das Einsatzleitsystem der Polizei benötigt eine hohe Verfügbarkeit, weil die Polizei jederzeit insatzbereit sein 
+muss.  
+ 
+Sehr hoch (Wiederanlaufzeit 4h) 
+- Der Internetzugang für ein Internet-Börsensystem, das am internationalen Markt arbeitet, muss ständig zur 
+Verfügung stehen. Ausfälle können den Verlust der Geschäftsfähigkeit bedeuten. 
+ 
+Hoch (Wiederanlaufzeit 24h) 
+- Ein Routenplanungsportal wird von vielen Personen privat und geschäftlich genutzt. Einschränkungen können 
+hingenommen werden.  
+- E-Mail hat sich als wichtiges Kommunikationsmittel etabliert. Der Ablauf von Arbeitsprozessen kann sich 
+verschieben. Ausfallzeiten sind nur schwer tolerierbar. 
+ 
+Normal (Wiederanlaufzeit 72h) 
+- Der Ausfall eines Systems kann kompensiert werden. Informationen, die während des Ausfalls nicht verarbeitet 
+werden können, gefährden ein Unternehmen/Person nicht unmittelbar.  
+ 
+Hinsichtlich der Integrität 
+ 
+Erhöhte Anforderungen 
+Fehler in der Richtigkeit der Daten führen zu schwerwiegenden Fehlern. Menschen können durch falsche Daten 
+gefährdet werden: 
+- Medizinische Geräte, die während einer OP oder zum Verabreichen von Medikamenten verwendet werden, 
+müssen sich auf die zur Verfügung gestellten Daten verlassen können.  
+- Ampelsysteme müssen mit korrekten Daten versorgt werden. 
+ 
+Normale Anforderungen 
+Tritt ein Fehler in den Daten auf, die von Systemen mit „normalen Anforderungen“ an die Integrität verarbeitet 
+werden, hat dies nicht direkt schwerwiegende Folgen. Fehler können nachträglich korrigiert werden. 
+Geschäftsprozesse können auch mit fehlerhaften Daten durchgeführt werden. 
+- Fehler in einer Abrechnung (Buchungen) können nachträglich korrigiert werden. 
+- Fehler in Video/Ton-Daten können interpoliert werden, so dass der Inhalt immer noch verständlich ist. 
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 9 - Aufgaben 
+   
+ 
+ 
+Anlage 6 - XML-Datei Struktur zu IT 3.1 
+ 
+ 
+ 
+ 
+ 
+
+Alle IT- Berufe 
+Beispielaufgabe 
+     - 10 - 
+Aufgaben 
+ 
+ 
+Anlage 7 - Sortiment Auswahl zu IT 1.1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bitt
+e geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ Name:_______________________________________ Klasse
+:______ 
+  
+  
+  
+PC1 
+PC2 
+PC3 
+Anforderungskriterien 
+Gewichtung in %
+ 
+Punkte
+ 
+Gewichtete 
+Punkte 
+Punkte
+ 
+Gewichtete Punkte    Punkte
+ 
+Gewichtete Punkte 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Summe
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Auswahlentscheidung:  ___________________________________________________
+___________________________________________________
+_______________________ 
+ 
+ 
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 11 - Aufgaben 
+   
+ 
+ 
+Anlage 8 - Angebot zu IT 1.2      Bitte geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+ 
+Name:_______________________________________ Klasse:______ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+vielen Dank für ihre Anfrage zur Arbeitsplatzausstattung für ihren Standort in Durlach. 
+ 
+Ausgehen von ihren gewünschten Anforderungen aus der E-Mail empfehlen wir Ihnen folgendes Produkt. 
+ 
+Die vollständigen Produktinformationen können Sie dem anhängenden Produktdatenblatt entnehmen.  
+ 
+Folgendes Angebot möchte ich Ihnen unterbreiten: 
+ 
+Pos     Text Menge Einzelpreis netto Gesamtpreis
+ 
+     
+     
+     
+ Gesamtpreis netto  
+Zzgl MwSt  
+Gesamtbetrag brutto  
+ 
+Die Lieferung erfolgt 3 - 4 Wochen nach Auftragseingang. Bei Zahlung innerhalb von 14 Tagen gewähren wir 
+Ihnen 2 % Skonto. 
+ 
+ 
+Mit freundlichen Grüßen 
+ 
+Systemhaus KG 
+ 
+ 
+Systemhaus 
+KG 
+Hans-Thoma-
+Platz 2 
+76135 
+Karlsruhe 
+Geschäftsführer: 
+Karl Carlson  
+Karlsruher Kreditinstitut 
+IBAN DE03 6905 0000 0025 
+6650 7 
+BIC SOLADES1KNZ 
+Handelsregister HRB 348243 
+beim Amtsgericht Stuttgart 
+USt.-ID DE221175302 
+St.-Nr. 302/309/09111 
+ 
+      
+Evelin Schreiber 
+DarSys GmbH 
+Steinhäuserstr. 24 
+76135 Karlsruhe 
+  
+   Systemhaus KG 
+   Hans-Thoma-Platz 2 
+   76135 Karlsruhe 
+ 
+   
+ Ihr KDnr: 35/46/4148 
+ 
+Name: xxx 
+Telefon:  0721 133 2225 
+Telefax: 0721 133 5555  
+E-Mail: xxx@systemhaus.de 
+ 
+
+Alle IT-Berufe  
+Beispielaufgabe 
+ 
+- 12 - 
+Aufgaben 
+ 
+ 
+ 
+ 
+ Anlage 9 - Adresstabelle zu IT 2.1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bitte g
+eben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+                    
+    
+Device
+ 
+Interface 
+IP Adresse des Computers
+ 
+Default Gateway  (IPv4- und IPv6-Adresse)
+ 
+Netzwerk-Adresse (IPv4) Netzwerk-Präfix (IPv6)) 
+Broadcast-Adresse 
+Computer Nr. 31 
+NIC IPv4 
+192.168.3.81 
+/24 
+ 
+ 
+ 
+NIC IPv6 
+gekürzt:  
+ 
+ 
+ 
+ 
+      /64 
+gekürzt: 
+gekürzt: 
+ 
+ungekürzt:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      /64 
+Computer Nr. 45 
+NIC IPv4 
+192.168.3.95 
+/24 
+ 
+ 
+ 
+NIC IPv6 
+gekürzt:  
+ 
+ 
+ 
+ 
+      /64 
+ 
+ 
+ 
+ungekürzt:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      /64 
+  Name:_______________________________________ Klasse
+:______ 
+ 
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 13 - Aufgaben 
+   
+ 
+ 
+Anlage 10 - E-Mail zu IT 2.4    Bitte geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+Name:_______________________________________ Klasse:_____ 
+ 
+ 
+ 
+  
+Von info@Systemhaus.de 
+An schreiber@darSys.de 
+Betreff 
+Störung der Netzwerkkommunikation durch die Klimaanlage 
+Sehr geehrte Frau Schreiber, 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 14 - Aufgaben 
+   
+ 
+ 
+ 
+Anlage 11 - Auswahl Begründung zu IT 3.1     Bitte geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+Name:_______________________________________ Klasse:_____ 
+Bitte mit „X“ markieren. 
+ Streng vertraulich Vertraulich 
+Vertraulichkeit 
+▢ ▢ 
+ 
+Begründung: 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+Bitte mit „X“ markieren. 
+ Extrem hoch Sehr hoch Hoch Normal 
+Verfügbarkeit 
+▢ ▢ ▢ ▢ 
+ 
+Begründung:  
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+Bitte mit „X“ markieren. 
+ Erhöhte Anforderung Normale Anforderung 
+Integrität 
+▢ ▢ 
+ 
+Begründung: 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+
+Alle IT-Berufe  Beispielaufgabe 
+ - 15 - Aufgaben 
+   
+ 
+ 
+ 
+Anlage 12.1 - Arbeitszeiterfassung zu IT 3.2 und 3.3  Bitte geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+Name:_______________________________________ Klasse:_____ 
+ 
+ 
+Tabellenname: tblUserAccount 
+Spaltenname: Datentyp: „PK“ oder „FK“: 
+   
+   
+   
+   
+ 
+Tabellenname: tblLogEntry 
+Spaltenname: Datentyp: „PK“ oder „FK“: 
+   
+   
+   
+   
+   
+ 
+Anlage 12.2      Bitte geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+Bitte mit „X“ markieren. 
+X  
+▢ 
+Eine m:n-Beziehung 
+▢ 
+Eine 1:n-Beziehung 
+▢ 
+Eine 1:1-Beziehung 
+ 
+Begründung: 
+__________________________________________________________________________ 
+__________________________________________________________________________ 
+__________________________________________________________________________ 

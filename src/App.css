@@ -1,0 +1,265 @@
+@import './styles/aaa-theme.css';
+@import './styles/prism-mode.css';
+@import './styles/hud-gaming.css';
+
+* { box-sizing: border-box; }
+.visually-hidden { clip: rect(0,0,0,0); position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; }
+
+.app {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.app__main {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-lg);
+  padding-bottom: max(var(--space-lg), env(safe-area-inset-bottom, 0px));
+  padding-left: max(var(--space-lg), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--space-lg), env(safe-area-inset-right, 0px));
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.app__main:has(.page--wide) {
+  max-width: 88rem;
+}
+
+.app-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-xs);
+  padding: var(--space-sm) max(var(--space-md), env(safe-area-inset-left, 0px))
+    var(--space-sm) max(var(--space-md), env(safe-area-inset-right, 0px));
+  padding-top: max(var(--space-sm), env(safe-area-inset-top, 0px));
+  border-bottom: 1px solid var(--color-border);
+  background: color-mix(in srgb, var(--color-bg-elevated) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.app-nav__skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+}
+
+.app-nav__skip:focus {
+  left: var(--space-md);
+  top: var(--space-md);
+  outline: 2px solid var(--color-heading);
+  outline-offset: 2px;
+}
+
+.app-nav__link {
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: var(--radius-md);
+  white-space: nowrap;
+  transition:
+    color var(--transition-fast, 0.15s ease),
+    background var(--transition-fast, 0.15s ease),
+    box-shadow var(--transition-fast, 0.15s ease);
+}
+
+.app-nav__link:hover {
+  color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-surface) 80%, transparent);
+  box-shadow: 0 0 20px rgba(228, 184, 122, 0.1);
+}
+
+.app-nav__link--active {
+  color: var(--color-heading);
+  background: color-mix(in srgb, var(--color-surface) 90%, transparent);
+  box-shadow:
+    inset 0 -2px 0 var(--color-accent),
+    0 0 20px rgba(228, 184, 122, 0.06);
+}
+
+.app-nav__label-short {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .app-nav__label-full {
+    display: none;
+  }
+  .app-nav__label-short {
+    display: inline;
+  }
+}
+
+.app__main:focus {
+  outline: none;
+}
+
+.page { animation: page-enter 0.4s ease-out; }
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+.page__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin: 0 0 var(--space-sm);
+}
+
+.page__h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  color: var(--color-heading);
+  margin: 0 0 var(--space-md);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.page__lead {
+  color: var(--color-text);
+  margin: 0 0 var(--space-xl);
+  max-width: 36rem;
+  line-height: 1.55;
+}
+
+.page__actions { display: flex; gap: var(--space-md); flex-wrap: wrap; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-decoration: none;
+  font-family: var(--font-body);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.page--lost {
+  position: relative;
+  padding-top: var(--space-xl);
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.page--lost::before {
+  content: '404';
+  position: absolute;
+  left: 50%;
+  top: 10%;
+  transform: translateX(-50%);
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 22vw, 12rem);
+  font-weight: 600;
+  line-height: 1;
+  color: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.page--lost > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page {
+    animation: none;
+  }
+
+  /**
+   * System „Bewegung reduzieren“: alle Animationen praktisch abschalten,
+   * ergänzend zu settings.reducedMotion (viele Komponenten prüfen nur eine Quelle).
+   */
+  .app *,
+  .app *::before,
+  .app *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Lernen · Fokus-Modus: Chrome zurücknehmen, Aufmerksamkeit auf die Karte */
+html.learn-chrome-dim .app-hud-stack,
+html.learn-chrome-dim .status-bar,
+html.learn-chrome-dim .app-nav {
+  opacity: 0.3;
+  filter: saturate(0.75) brightness(0.92);
+  transition:
+    opacity 0.45s ease,
+    filter 0.45s ease;
+}
+
+html.learn-chrome-dim .app__main {
+  max-width: 46rem;
+  transition: max-width 0.45s ease;
+}
+
+@media (max-width: 640px) {
+  html.learn-chrome-dim .app__main {
+    max-width: none;
+  }
+}
+
+@keyframes blitz-screen-shake {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-3px, 2px, 0);
+  }
+  40% {
+    transform: translate3d(3px, -2px, 0);
+  }
+  60% {
+    transform: translate3d(-2px, -1px, 0);
+  }
+  80% {
+    transform: translate3d(2px, 1px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+html.blitz-screen-shake {
+  animation: blitz-screen-shake 0.38s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.blitz-screen-shake {
+    animation: none;
+  }
+}

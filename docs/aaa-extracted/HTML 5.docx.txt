@@ -1,0 +1,256 @@
+Grundaufbau
+
+
+
+HTML-Befehle
+
+Bedeutung
+
+
+
+<html> </html> oder 
+
+<!DOCTYPE html> 
+
+</html>
+
+Definiert ein HTML-Dokument und bildet somit das Rahmengerüst.
+
+<head> </head>
+
+Definierter Bereich am Anfang eines Dokuments, in welchem insbesondere der Titel vorkommt.
+
+<title> </title>
+
+Benennt einen Titel und muss im Header genannt werden.
+
+<body> </body>
+
+Alles, was nicht in den Header kommt, gehört in den Body des Dokuments. Im Allgemeinen alles, was nicht der Titel ist.
+
+<!-- Kommentar -->
+
+Was Sie in diesem Befehl schreiben, wird nicht angezeigt. Der Kommentar bietet Platz für eigene Anmerkungen. So behalten Sie in Ihrem HTML-Code den Überblick.
+
+HTML
+
+
+
+
+
+Grundaufbau
+
+
+
+HTML-Befehle
+
+Bedeutung
+
+
+
+<html> </html> oder 
+
+<!DOCTYPE html> 
+
+</html>
+
+Definiert ein HTML-Dokument und bildet somit das Rahmengerüst.
+
+<head> </head>
+
+Definierter Bereich am Anfang eines Dokuments, in welchem insbesondere der Titel vorkommt.
+
+<title> </title>
+
+Benennt einen Titel und muss im Header genannt werden.
+
+<body> </body>
+
+Alles, was nicht in den Header kommt, gehört in den Body des Dokuments. Im Allgemeinen alles, was nicht der Titel ist.
+
+<!-- Kommentar -->
+
+Was Sie in diesem Befehl schreiben, wird nicht angezeigt. Der Kommentar bietet Platz für eigene Anmerkungen. So behalten Sie in Ihrem HTML-Code den Überblick.
+
+<meta charset="UTF-8">
+
+Verwendete Codierung - mit UTF-8 können Sonderzeichen direkt genutzt werden (im Deutschen z.B. Umlaute öäü)
+
+<html lang="de">
+
+Umschließt den kompletten Inhalt und es wird im Inhalt als Sprache Deutsch verwendet
+
+Strukturierung und Ausrichtung
+
+
+
+Befehl
+
+Bedeutung
+
+<h1> </h1>
+
+Hauptüberschrift, definiert durch Schriftgröße.
+
+<h2> </h2> bis <h6> </h6>
+
+Zwischenüberschriften, die in absteigender Reihenfolge verwenden werden sollten.
+
+<p> </p>
+
+Bildet einen Absatz. In HTML5 kannst du das </p> weglassen und vor jeden deiner Absätze einfach nur ein <p> schreiben
+
+<br>
+
+Erzwingt einen Zeilenumbruch.
+
+<hr>
+
+Erzeugt eine Trennlinie.
+
+<table> </table>
+
+Erzeugt eine Tabelle.
+
+<li> </li>
+
+Erzeugt einen Aufzählungspunkt, wenn es in einem <ol> oder <ul> Tag drin ist.
+
+<strong> … </strong>
+
+wichtiger Bereich, Schrift wird fett angezeigt(engl. strong = kräftig, überzeugend)
+
+
+
+
+
+Schriftbild
+
+
+
+Befehl
+
+	Bedeutung
+
+<b> </b>
+
+Schrift wird fett angezeigt.
+
+<i> </i>
+
+Schrift wird kursiv angezeigt.
+
+<u> </u>
+
+Schrift wird unterstrichen angezeigt.
+
+<s> </s>
+
+Schrift wird durchgestrichen angezeigt.
+
+<sup> </sup>
+
+Erzeugt hochgestellte Zeichen, wie etwa x2.
+
+<sub> </sub>
+
+Erzeugt tiefgestellte Buchstaben, wie etwa H2O.
+
+
+
+
+
+externer Link
+
+
+
+<a href="https://www.php-kurs.com/"> …</a>
+
+externer Linkexterner Link	
+
+
+
+
+
+
+
+Bereiche definieren
+
+
+
+Befehl
+
+Bedeutung
+
+<div id="NAME">BEREICH</div>
+
+Über DIV wird ein Bereich definiert. Diesen Bereich kann man über CSS dann ein Design „überstülpen“. Angesprochen wird der Bereich über seinen ID-Namen. Bei DIV handelt es sich um ein Blockelement - das Blockelement nutzt die komplette Bildschirmbreite.(engl. div = division = Bereich, Gruppierung von Elementen)
+
+<div class="NAME">BEREICH</div>
+
+Der DIV-Bereich kann per CSS über seinen Klassen-Namen angesprochen werden.(engl. class = Klasse)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aufzählungen
+
+Befehl
+
+Bedeutung
+
+<li>AUFZÄHLUNGSPUNKT</li>
+
+Jeder einzelne Punkt bei einer Aufzählung muss von diesem HTML-Befehl umschlossen werden.(engl. li = list item = Listeneintrag)
+
+<ul> … </ul>
+
+Art der Auflistung. Umschließt alle einzelnen <li>Wird für Aufbau der Seitennavigation benötigt und andere Aufzählungen (engl. ul = unordered list = unsortierte Liste)
+
+<ol> … </ol>
+
+Art der Auflistung. Umschließt alle einzelnen <li>Die einzelnen Listenpunkte bekommen dann entsprechende Nummerierung 1., 2., 3. usw. (engl. ol = ordered list = nummerierte Liste)
+
+
+
+Beispiele
+
+<ul> (unordered list)
+
+  <li>Erster Punkt</li>
+
+  <li>Zweiter Punkt</li>	
+
+  <li>Dritter Punkt</li>
+
+</ul>
+
+Ergebnis:
+
+Erster Punkt
+
+Zweiter Punkt
+
+Dritter Punkt 
+
+<ol> (ordered list)  <li>Erster Schritt</li>  <li>Zweiter Schritt</li>  <li>Dritter Schritt</li></ol>
+
+Ergebnis: 
+
+Erster Schritt
+
+Zweiter Schritt
+
+Dritter Schritt 
+

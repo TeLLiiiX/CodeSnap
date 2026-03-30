@@ -1,0 +1,171 @@
+/* Original-PDFs – ruhige Show-Optik, gut lesbare Tabellen */
+.teil2.page {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.teil2 .page__h1 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.teil2 .page__lead {
+  max-width: 44rem;
+  line-height: 1.65;
+}
+
+.teil2__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin: 1.25rem 0 0.75rem;
+}
+
+.teil2__search {
+  flex: 1 1 220px;
+}
+
+.teil2__input {
+  width: 100%;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.35);
+  color: inherit;
+  font: inherit;
+}
+
+.teil2__input:focus {
+  outline: 2px solid rgba(99, 102, 241, 0.55);
+  outline-offset: 2px;
+}
+
+.teil2__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0.92;
+  cursor: pointer;
+  user-select: none;
+}
+
+.teil2__toggle input {
+  accent-color: #6366f1;
+}
+
+.teil2__meta {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin-bottom: 1.25rem;
+}
+
+.teil2__sections {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.teil2__section-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 0.65rem;
+  color: rgba(228, 184, 122, 0.95);
+}
+
+.teil2__table-wrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.teil2__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.teil2__table th,
+.teil2__table td {
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  vertical-align: top;
+}
+
+.teil2__table th {
+  font-weight: 600;
+  opacity: 0.85;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.teil2__table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.teil2__table tbody tr:hover {
+  background: rgba(99, 102, 241, 0.06);
+}
+
+.teil2__table tr:last-child td {
+  border-bottom: none;
+}
+
+.teil2__stem {
+  font-weight: 500;
+  max-width: 14rem;
+  word-break: break-word;
+}
+
+.teil2__folder {
+  opacity: 0.8;
+  max-width: 12rem;
+  word-break: break-word;
+  font-size: 0.82rem;
+}
+
+.teil2__link {
+  color: #93c5fd;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.teil2__link:hover {
+  color: #bfdbfe;
+}
+
+.teil2__link--muted {
+  color: #86efac;
+}
+
+.teil2__link--muted:hover {
+  color: #bbf7d0;
+}
+
+.teil2__na {
+  opacity: 0.35;
+}
+
+.teil2__empty {
+  opacity: 0.8;
+  margin: 1.5rem 0;
+}
+
+.teil2__footer {
+  margin-top: 2.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

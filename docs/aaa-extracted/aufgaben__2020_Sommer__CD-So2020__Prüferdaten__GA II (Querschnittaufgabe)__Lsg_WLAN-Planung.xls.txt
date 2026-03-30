@@ -1,0 +1,206 @@
+
+
+### Lösung V1
+
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+"Büro I
+Consultant"				"Besprechungsraum I
+"				"Büro II
+Assistenten"				"Küche
+"				"Büro V
+Sekretariat/Verwaltung"				"Büro VI
+Consultant"				"Besprechungsraum III
+"				"Büro VII
+Consultant"			
+																															
+																															
+														Technik																	
+																															
+																															
+																															
+														Empfang							WC D	WC H									
+																															
+																															
+"Büro III
+Consultant"				Besprechungsraum II				"Büro IV
+Consultant"							Eingang					Warteraum Kunden				Besprechungsraum iV							
+																															
+																															
+													 Rampe																		
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+
+### Lösung V2
+
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+"Büro I
+Consultant"				"Besprechungsraum I
+"				"Büro II
+Assistenten"				"Küche
+"				"Büro V
+Sekretariat/Verwaltung"				"Büro VI
+Consultant"				"Besprechungsraum III
+"				"Büro VII
+Consultant"			
+																															
+																															
+														Technik																	
+																															
+																															
+																															
+														Empfang							WC D	WC H									
+																															
+																															
+"Büro III
+Consultant"				Besprechungsraum II				"Büro IV
+Consultant"							Eingang					Warteraum Kunden				Besprechungsraum iV							
+																															
+																															
+													 Rampe																		
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+																															
+
+### KL-Planung mit Lücken-1
+
+																																			
+																																			
+																																			
+Achtung: Keine korrekte Lösung!																																			
+																																			
+																																			
+																																			
+																																			
+				"Büro I
+Consultant"				"Besprechungsraum I
+"				"Büro II
+Assistenten"				"Küche
+"				"Büro V
+Sekretariat/Verwaltung"				"Büro VI
+Consultant"				"Besprechungsraum III
+"				"Büro VII
+Consultant"			
+																																			
+																																			
+																		Technik																	
+																																			
+																																			
+																																			
+																		Empfang							WC D	WC H									
+																																			
+																																			
+				"Büro III
+Consultant"				Besprechungsraum II				"Büro IV
+Consultant"							Eingang					Warteraum Kunden				Besprechungsraum iV							
+																																			
+																																			
+																	 Rampe																		
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+																																			
+
+### KL-Planung mit Lücken-2
+
+																																					
+Achtung: Keine korrekte Lösung!																																					
+																																					
+																																					
+																																					
+						"Büro I
+Consultant"				"Besprechungsraum I
+"				"Büro II
+Assistenten"				"Küche
+"				"Büro V
+Sekretariat/Verwaltung"				"Büro VI
+Consultant"				"Besprechungsraum III
+"				"Büro VII
+Consultant"			
+																																					
+																																					
+																				Technik																	
+																																					
+																																					
+																																					
+																				Empfang							WC D	WC H									
+																																					
+																																					
+						"Büro III
+Consultant"				Besprechungsraum II				"Büro IV
+Consultant"							Eingang					Warteraum Kunden				Besprechungsraum iV							
+																																					
+																																					
+																			 Rampe																		
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					

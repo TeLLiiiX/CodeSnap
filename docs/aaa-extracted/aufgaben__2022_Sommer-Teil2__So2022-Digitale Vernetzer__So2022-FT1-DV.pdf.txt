@@ -1,0 +1,288 @@
+
+
+ 
+ 
+Abschlussprüfung Sommer 2022 
+der Berufsschulen (gewerbl. Bereich) 
+Ministerium für Kultus, Jugend und Sport  
+Baden-Württemberg 
+Abschlussprüfung Sommer 2022 
+der Industrie-  und Handelskammern 
+(schriftlicher Teil) 
+Baden-Württemberg 
+ 
+Fachinformatiker/-in Fachrichtung Digitale  
+Vernetzung  
+ 
+FA 237 
+ 
+ 
+Betrieb und Erweiterung von vernetzten 
+Systemen 
+ 
+Bearbeitungszeit: 
+90 Minuten 
+ 
+Verlangt: 
+ 
+Alle Aufgaben 
+ 
+ 
+Hilfsmittel: 
+Nicht programmierter Taschenrechner 
+ 
+Bewertung:  
+Die Bewertung der einzelnen Aufgaben ist durch Punkte näher vorgegeben. 
+ 
+Zu beachten: 
+Die Prüfungsunterlagen sind vor Arbeitsbeginn auf Vollständigkeit zu überprüfen. 
+ 
+Der Aufgabensatz zu Teil 1 der gestreckten Abschlussprüfung besteht aus: 
+ 
+•  den Aufgaben 1 bis 5 
+ 
+Bei Unstimmigkeiten ist sofort die Aufsicht zu informieren. 
+ 
+Klare und übersichtliche Darstellung der Rechengänge mit Formeln und Einheiten 
+wird entscheidend mitbewertet. 
+ 
+  
+
+FA 237 Sommer 2022 Betrieb und Erweiterung 
+ - 2 - von vernetzen Systemen 
+ 
+ 
+Aufgaben 
+  Punkte 
+ 
+ 
+Aufgabe 1 
+ 
+ 
+19 
+ 
+Ausgangssituation 
+In Ihrer Firma „Schmith und Partner GmbH“ werden in der nächsten Zeit die Mitarbeiter häufi-
+ger im Homeoffice arbeiten. Der dadurch nicht mehr benötigte Platz im Firmengebäude soll 
+modernisiert und anschließend an andere Firmen vermietet werden. Aktuell ist das gesamte 
+Firmengebäude mit Cat5e-Kabeln ausgestattet. 
+ 
+Im Rahmen der Überarbeitung der strukturierten Verkabelung für das Netzwerk sollen die Lei-
+tungen auf Eignung für zukünftige Ansprüche überprüft werden.  
+ 
+ 
+1.1 Für die Standortverkabelung (Sekundärverkabelung) gibt es die Überlegungen, die neue An-
+bindung mit Glasfaser oder mit Kupferleitung Cat 7 zu realisieren.  
+Vergleichen Sie die beiden Möglichkeiten hinsichtlich der Kriterien: Kosten, Verlegungsauf-
+wand, Bandbreite, Reichweite und Zukunftsfähigkeit.   
+ 
+10 
+1.2 Geben Sie eine Empfehlung für den Kunden ab und begründen Sie diese. 
+ 
+3 
+1.3 Die Standortanbindung (Primärverkabelung) soll mit Glasfaser realisiert werden. Um eine mög-
+lichst kostengünstige Anbindung zu erreichen, kommen zwei Möglichkeiten in Frage: eigene 
+Glasfaserleitung verlegen oder Glasfaseranbindung mieten.  
+Erläutern Sie, welche zwei Vor- und Nachteile die jeweilige Möglichkeit bietet. 
+ 
+6 
+   
+Aufgabe 2 
+ 
+20 
+ 
+Ausgangssituation 
+Um die Kosten für die geplante Glasfaseranbindung zu vergleichen, sollen Sie die Kosten ge-
+genüberstellen: 
+ 
+ 
+ 
+Angebote Glasfaseranbindung 
+Kauf einer eigenen Glasfaserleitung Miete einer Glasfaserleitung 
+Installation der Leitung durch eine 
+Fremdfirma: 55.000 € 
+Einmalige Anschlusskosten: 1.200 € 
+Monatliche Miete: 650 € 
+ 
+2.1 Berechnen Sie die Gesamtkosten für die Anmietung der Glasfaserleitung für einen Zeitraum 
+von fünf Jahren. 
+ 
+3 
+2.2 Berechnen Sie, nach wie vielen Jahren sich der Kauf einer firmeneigenen Glasfaserleitung 
+amortisieren würde? 
+ 
+3 
+2.3 Um die Kosten für die Anschaffung einer eigenen Glasfaserleitung über einen längeren Zeit-
+raum zu verteilen, überlegt die Firma die Kosten zu finanzieren. Von der Hausbank liegt Ihnen 
+ein Angebot für die 55.000 € vor: Zinsen pro Jahr von 3,5 % bei einer jährlichen Tilgung von 
+20 %.  
+Füllen Sie die angebende Tabelle in der Anlage 1 aus. 
+ 
+10 
+2.4 Erläutern Sie in einer Stellungnahme, welche der beiden Möglichkeiten Sie empfehlen würden. 4 
+ 
+  
+
+FA 237 Sommer 2022 Betrieb und Erweiterung 
+ - 3 - von vernetzen Systemen 
+ 
+ 
+Aufgaben 
+  Punkte 
+ 
+ 
+Aufgabe 3 
+ 
+ 21 
+ Ausgangssituation 
+Die Räumlichkeiten der einzelnen Firmen sind auf mehrere Etagen verteilt. So kommt es zu 
+der Situation, dass im Netzwerk der einzelnen Etagen unterschiedliche Firmen integriert sind. 
+Aus Sicherheitsgründen sollen deshalb VLANs zum Einsatz kommen. Die Etagenverteiler sind 
+dazu als vlanfähige Switches angeschafft worden. Trotz der geteilten Nutzung der Räumlich-
+keiten, soll der Zugriff auf abteilungsinterne Ressourcen auf die jeweilige Abteilung begrenzt 
+sein (vgl. Ausschnitt des Gebäude-Netzwerks). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.1 Beschreiben Sie, wie Sie die Switche 1.Etage und 2.Etage grundsätzlich konfigurieren müssen, 
+damit Sie eine Trennung der Netze innerhalb der Etage mit VLAN umsetzen können. 
+ 
+4 
+3.2 Erläutern Sie, wie die Verbindung zwischen den Gebäudeverteiler und den jeweiligen Etagen-
+verteilern konfiguriert werden muss, damit Hosts im gleichen VLAN auf den verschiedenen Eta-
+gen kommunizieren können. 
+ 
+4 
+3.3 Erläutern Sie zwei Vorteile von VLANs im Vergleich zu einer klassischen Netztrennung mit 
+Subnetting (Routern). 
+ 
+4 
+3.4 Nach der VLAN-Konfiguration der Switches und das Einrichten von Subinterfaces von Router 1 
+funktioniert der Zugriff auf den Server nicht mehr. 
+ 
+ 
+3.4.1 Erläutern Sie, welche Anpassungen auf den Routern durchgeführt werden müssen, um den Zu-
+griff der Clients auf den Webserver zu gewährleisten.  
+ 
+4 
+3.4.2 Geben Sie einen Lösungsvorschlag an, um die Erreichbarkeit des Servers herzustellen. 
+ 
+3 
+3.5 Beschreiben Sie eine Möglichkeit, wie der Zugriff zwischen den einzelnen Netzwerken der ver-
+schiedenen Firmen verhindert werden kann. 
+2 
+  
+
+FA 237 Sommer 2022 Betrieb und Erweiterung 
+ - 4 - von vernetzen Systemen 
+ 
+ 
+Aufgaben 
+  Punkte 
+ 
+ 
+Aufgabe 4 
+ 
+ 
+20 
+ 
+Ausgangssituation 
+Für die Mitarbeiter der jeweiligen Firmen soll im gesamten Gebäude ein jeweils zur Firma ge-
+hörendes WLAN-Netz „XYZ“ zur Verfügung gestellt werden (BYOD-Bring your own device). 
+Hierbei wird vor allem auf eine durchgehende gute Signalverbindung geachtet werden. 
+ 
+ 
+4.1 Beschreiben Sie drei Faktoren, die Sie bei der Bestimmung der Anzahl der Access Points be-
+achten sollten. 
+ 
+6 
+4.2 Die Access Points sollen Multi-SSID-fähig sein. Erläutern Sie, wie Sie diese Eigenschaft in der 
+Firma einsetzen können. 
+ 
+4 
+4.3 Einige Desktop-PCs verfügen nur über einen Ethernet-Abschluss. Diese sollen mit einem 
+WLAN-Adapter erweitert werden. In den Anlagen 2 - 4 befinden sich drei Datenblätter. 
+Treffen Sie eine begründete Auswahl eines Adapters.  
+ 
+6 
+4.4 Um die Sicherheit des WLANs zu erhöhen, gibt es verschieden Möglichkeiten.  
+Erläutern Sie zwei Sicherheitseinstellungen, die nach heutigem Standard unbedingt notwendig 
+sind. 
+4 
+   
+   
+Aufgabe 5 
+ 
+ 
+10 
+ Ausgangssituation 
+Da in den letzten Jahren die Cyberkriminalität zugenommen hat, sollen Sie die Sicherheit des 
+Kundennetzwerks auf den neuesten Stand bringen. Sie sollen dabei auf die Absicherung und 
+Überwachung des Firmenbereichs und die Gefahr „Social Engineering“ eingehen. 
+ 
+ 
+5.1 Beschreiben Sie mögliche Gefahren, die durch „Social Engineering“ für Firmen entstehen kön-
+nen. 
+ 
+3 
+5.2 Eine der am weitesten verbreitete Angriffsmethode ist Phishing. Erläutern Sie, wie diese Me-
+thode in der Praxis eingesetzt wird. 
+ 
+4 
+5.3 Ein Mitarbeiter aus der Finanzbuchhaltung bekommt kurz vor dem Feierabend einen Anruf von 
+einem Kollegen aus der Nachbarabteilung. Dieser erklärt ihm, dass heute noch im Auftrag des 
+zuständigen Abteilungsleiters dringend eine Rechnung für einen Kunden beglichen werden 
+muss. Er schickt Ihnen gleich per Mail die notwendigen Daten.  
+Geben Sie dem Mitarbeiter eine Empfehlung, wie er sich in diesem Fall verhalten sollte. 
+3 
+
+ 
+ 
+Bitte geben Sie dieses Blatt mit Ihren Lösungen ab. 
+ 
+Name, Vorname: ______________________ Klasse: ______ 
+ 
+Anlage 1 zu Aufgabe 2.3. 
+Kreditsumme Zinsen Tilgung Jährliche 
+Belastung 
+Restschuld 
+     
+     
+     
+     
+     
+ 
+Anlage 2 
+
+ 
+ 
+Anlage 3 
+
+ 
+ 
+Anlage 4 
+ 

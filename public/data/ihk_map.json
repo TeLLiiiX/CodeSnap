@@ -1,0 +1,1048 @@
+{
+  "version": 2,
+  "title": "IHK Strategic Command Map · Heilbronn-Franken (AP1 / AP2 AE & FISI)",
+  "locale": "DE-HEILBRONN-FRANKEN",
+  "clusters": [
+    "HARDWARE",
+    "NETZWERK",
+    "SICHERHEIT",
+    "DEV",
+    "BUSINESS",
+    "SYSTEM",
+    "META"
+  ],
+  "source_note": "Cluster: HARDWARE, NETZWERK, SICHERHEIT, DEV (C++/C#/OOP/SQL), BUSINESS (WiSo), SYSTEM (FISI), META. Inhalt aus IHK-typischen Prüfungsthemen und App-Lernzonen. PDF-Quellen können nachgepflegt werden.",
+  "mission_game": "code-harvest",
+  "mission_game_hint": "Code-Harvest = /lernen mit zonePrefix. Fog of War (Focus Mode) schaltet du im Hub unter „Strategic Command“.",
+  "nodes": [
+    {
+      "id": "net-bit-physical",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "Physikalische Schicht · Bitübertragung, Medien, Duplex",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk"
+    },
+    {
+      "id": "net-osi-model",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "OSI-Modell · Schichten 1–7 & Zuordnung typischer Protokolle",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-bit-physical"
+      ]
+    },
+    {
+      "id": "net-ethernet-switching",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "Sicherungsschicht · Ethernet, MAC, Switches, Collision Domain",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-osi-model"
+      ]
+    },
+    {
+      "id": "net-ipv4-basics",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "IPv4 · Adressen, Präfix, Netz- & Broadcast-Adresse",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-osi-model"
+      ]
+    },
+    {
+      "id": "net-subnetting",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "Subnetting · Netze teilen, Hostanzahl, CIDR",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ipv4-basics"
+      ]
+    },
+    {
+      "id": "net-vlsm",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "VLSM · mehrere Teilnetze effizient planen",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-subnetting"
+      ]
+    },
+    {
+      "id": "net-ipv6",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "IPv6 · Aufbau, ::, Präfix, Link-Local & Global Unicast",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ipv4-basics"
+      ]
+    },
+    {
+      "id": "net-dhcp-dora",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "DHCP · DORA (Discover/Offer/Request/Ack), Reservierungen",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ipv4-basics"
+      ]
+    },
+    {
+      "id": "net-dns",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "DNS · Namensauflösung, Rekursiv/iterativ, Resource Records",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ipv4-basics"
+      ]
+    },
+    {
+      "id": "net-routing",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "Routing · Default-Gateway, statisch vs. dynamisch (Konzept)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ipv4-basics"
+      ]
+    },
+    {
+      "id": "net-nat",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "NAT/NAPT · private ↔ öffentliche Adressen",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-routing"
+      ]
+    },
+    {
+      "id": "net-vlan",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "VLAN · logische Segmentierung, Trunk (Konzept)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ethernet-switching"
+      ]
+    },
+    {
+      "id": "net-stp",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "STP · Schleifenfreiheit in geswitchten Netzen",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-vlan"
+      ]
+    },
+    {
+      "id": "net-vpn-concept",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "VPN · Tunnel, Site-to-Site vs. Remote Access (Konzept)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-routing",
+        "sec-crypto-basics"
+      ]
+    },
+    {
+      "id": "net-ports-protos",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "Anwendungsprotokolle · HTTP/S, SSH, SMTP, IMAP, FTP + Ports",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-osi-model"
+      ]
+    },
+    {
+      "id": "net-diagnostics",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "Diagnose · ping, tracert, ipconfig/ifconfig, nslookup, arp",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-dns",
+        "net-ipv4-basics"
+      ]
+    },
+    {
+      "id": "net-ap-pillar-nw",
+      "area": "Netzwerke",
+      "cluster": "NETZWERK",
+      "topic": "AP-Prüfung · Netzwerkfall (BW-Schwerpunkt, Original-PDFs)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Netzwerk",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Netzwerk",
+      "depends_on": [
+        "net-subnetting",
+        "net-dns"
+      ]
+    },
+    {
+      "id": "hw-components",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "PC-Architektur · CPU, RAM, Mainboard, Busse, BIOS/UEFI",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware"
+    },
+    {
+      "id": "hw-storage-media",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "Speichermedien · HDD, SSD, NVMe, Schnittstellen",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware",
+      "depends_on": [
+        "hw-components"
+      ]
+    },
+    {
+      "id": "hw-raid",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "RAID · 0, 1, 5, 6, 10 – Nutzen & Risiko",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware",
+      "depends_on": [
+        "hw-storage-media"
+      ]
+    },
+    {
+      "id": "hw-ups",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "USV · VFD, VI, VFI; Dimensionierung (Grundlagen)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware",
+      "depends_on": [
+        "hw-components"
+      ]
+    },
+    {
+      "id": "hw-virt-snap",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "Server-Virtualisierung · Hypervisor, VM, Snapshots & Backup-Risiko",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware",
+      "depends_on": [
+        "hw-storage-media"
+      ]
+    },
+    {
+      "id": "hw-peripherals",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "Peripherie · USB-C, Thunderbolt, DisplayPort, HDMI, RJ-45",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware",
+      "depends_on": [
+        "hw-components"
+      ]
+    },
+    {
+      "id": "hw-ap-pillar",
+      "area": "Hardware",
+      "cluster": "HARDWARE",
+      "topic": "AP-Prüfung · IT-Systeme & Peripherie (BW-Schwerpunkt)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Hardware",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Hardware",
+      "depends_on": [
+        "hw-raid",
+        "hw-ups"
+      ]
+    },
+    {
+      "id": "prog-datatypes",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "DEV C++/C# · Datentypen, Wert-/Referenztyp, String, Collections",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP"
+    },
+    {
+      "id": "prog-memory-cpp",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "DEV C++/C# · Stack/Heap, Zeiger/Referenzen, GC (.NET) – Überblick",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-datatypes"
+      ]
+    },
+    {
+      "id": "prog-control-flow",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "DEV C++/C# · if/else, switch, for, while, foreach",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-memory-cpp"
+      ]
+    },
+    {
+      "id": "prog-oop-basics",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "DEV C++/C# · OOP: Klasse, Objekt, Kapselung, Vererbung, Polymorphie",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-control-flow"
+      ]
+    },
+    {
+      "id": "prog-uml-class",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "UML · Klassendiagramm, Assoziation, Vererbung, Schnittstellen",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-oop-basics"
+      ]
+    },
+    {
+      "id": "prog-uml-behavior",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "UML · Sequenz-, Aktivitäts-, Anwendungsfalldiagramm",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-uml-class"
+      ]
+    },
+    {
+      "id": "prog-pseudocode",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "Struktogramm / Pseudocode / Schreibtischtest",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Software",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Software",
+      "depends_on": [
+        "prog-control-flow"
+      ]
+    },
+    {
+      "id": "prog-debugging",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "Debugging · Breakpoints, Logging, typische Fehlerklassen",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-control-flow"
+      ]
+    },
+    {
+      "id": "prog-patterns",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "Entwurfsmuster · Singleton, Factory, Observer, Adapter (Anwendung)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20Entwurfsmuster",
+      "zone_prefix": "AP2 · Entwurfsmuster",
+      "depends_on": [
+        "prog-oop-basics"
+      ]
+    },
+    {
+      "id": "prog-api-rest",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "REST & HTTP · Methoden, Statuscodes, JSON (API-Design)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20API%20%26%20HTTP",
+      "zone_prefix": "AP2 · API & HTTP",
+      "depends_on": [
+        "net-ports-protos"
+      ]
+    },
+    {
+      "id": "prog-ap-sw",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "AP-Prüfung · Softwareentwicklung & Logik (BW-Schwerpunkt)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Software",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Software",
+      "depends_on": [
+        "prog-pseudocode"
+      ]
+    },
+    {
+      "id": "db-er-model",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "ER-Modell · Entitäten, Relationen, Kardinalitäten",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20SQL%20%26%20Datenbanken",
+      "zone_prefix": "AP2 · SQL & Datenbanken"
+    },
+    {
+      "id": "db-sql-ddl",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "SQL · CREATE TABLE, Datentypen, Primär-/Fremdschlüssel",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20SQL%20%26%20Datenbanken",
+      "zone_prefix": "AP2 · SQL & Datenbanken",
+      "depends_on": [
+        "db-er-model"
+      ]
+    },
+    {
+      "id": "db-sql-dml",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "SQL · SELECT, INSERT, UPDATE, DELETE, WHERE, ORDER BY",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20SQL%20%26%20Datenbanken",
+      "zone_prefix": "AP2 · SQL & Datenbanken",
+      "depends_on": [
+        "db-sql-ddl"
+      ]
+    },
+    {
+      "id": "db-joins",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "SQL · JOINs (INNER, LEFT, ggf. RIGHT/FULL als Konzept)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20SQL%20%26%20Datenbanken",
+      "zone_prefix": "AP2 · SQL & Datenbanken",
+      "depends_on": [
+        "db-sql-dml"
+      ]
+    },
+    {
+      "id": "db-normalization",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "Normalisierung · 1NF–3NF, Redundanzen vermeiden",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20SQL%20%26%20Datenbanken",
+      "zone_prefix": "AP2 · SQL & Datenbanken",
+      "depends_on": [
+        "db-er-model"
+      ]
+    },
+    {
+      "id": "db-transactions",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "Transaktionen · ACID, COMMIT/ROLLBACK (Grundlagen)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20SQL%20%26%20Datenbanken",
+      "zone_prefix": "AP2 · SQL & Datenbanken",
+      "depends_on": [
+        "db-sql-dml"
+      ]
+    },
+    {
+      "id": "db-fisi-backup",
+      "area": "Datenbanken",
+      "cluster": "DEV",
+      "topic": "DB-Betrieb (FISI) · Backup/Restore, Dumps (Konzept)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "db-sql-dml"
+      ]
+    },
+    {
+      "id": "sec-cia",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "CIA · Vertraulichkeit, Integrität, Verfügbarkeit",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz"
+    },
+    {
+      "id": "sec-crypto-basics",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Verschlüsselung · symmetrisch vs. asymmetrisch, Hashing (Konzept)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-cia"
+      ]
+    },
+    {
+      "id": "sec-2fa",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Zwei-Faktor-Authentisierung · Faktoren, MFA in der Praxis",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-cia"
+      ]
+    },
+    {
+      "id": "sec-firewall-acl",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Firewall & ACL · Regeln, Zonen, least privilege",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "net-routing"
+      ]
+    },
+    {
+      "id": "sec-social-engineering",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Social Engineering · Phishing, Pretexting, technische Gegenmaßnahmen",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-cia"
+      ]
+    },
+    {
+      "id": "sec-malware",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Malware-Typen · Virus, Wurm, Trojaner, Ransomware",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-cia"
+      ]
+    },
+    {
+      "id": "sec-backup",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Backup · Voll, inkrementell, differentiell; 3-2-1; RTO/RPO",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-cia"
+      ]
+    },
+    {
+      "id": "sec-dsgvo",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "Datenschutz · DSGVO-Grundsätze, TOM, Betroffenenrechte (Überblick)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-cia"
+      ]
+    },
+    {
+      "id": "sec-ap-pillar",
+      "area": "Sicherheit",
+      "cluster": "SICHERHEIT",
+      "topic": "AP-Prüfung · IT-Sicherheit & Datenschutz (BW-Schwerpunkt)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Sicherheit",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Sicherheit",
+      "depends_on": [
+        "sec-backup",
+        "sec-dsgvo"
+      ]
+    },
+    {
+      "id": "wiso-rechtsformen",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Rechtsformen · Einzelunternehmen, GbR, GmbH, AG (Haftung, Merkmale)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo"
+    },
+    {
+      "id": "wiso-contracts",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Verträge · Kauf, Werk, Dienst; Angebot/Annahme; Mangel & Verzug (Grundlagen)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-rechtsformen"
+      ]
+    },
+    {
+      "id": "wiso-labor-kündigung",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Kündigungsschutz · KSchG-Überblick, soziale Rechtfertigung (Konzept)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-rechtsformen"
+      ]
+    },
+    {
+      "id": "wiso-sv",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Sozialversicherungen · Kranken-, Renten-, Arbeitslosen-, Pflegeversicherung",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-rechtsformen"
+      ]
+    },
+    {
+      "id": "wiso-payroll",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Gehaltsabrechnung · Brutto/Netto, AG-/AN-Anteile SV (Überblick)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-sv"
+      ]
+    },
+    {
+      "id": "wiso-ausbildung",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Ausbildungsvertrag · Rechte/Pflichten, Probezeit, Kündigung (BBiG-Bezug)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-contracts"
+      ]
+    },
+    {
+      "id": "wiso-br-tarif",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Betriebsrat & Tarifvertrag · Mitbestimmung, TV-L/TV-Überblick",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-labor-kündigung"
+      ]
+    },
+    {
+      "id": "wiso-steuer-basics",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Steuern · USt/Vorsteuer, Gewinn/Kosten (Grundlagen)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=WiSo",
+      "zone_prefix": "WiSo",
+      "depends_on": [
+        "wiso-rechtsformen"
+      ]
+    },
+    {
+      "id": "wiso-ihk-region",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "IHK Heilbronn-Franken · regionale Kammer, Prüfungsorganisation (Orientierung)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=IHK%20%C2%B7%20Pr%C3%BCfung%20%26%20Ausbildung",
+      "zone_prefix": "IHK · Prüfung & Ausbildung"
+    },
+    {
+      "id": "wiso-ap-wirtschaft",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "AP-Prüfung · Wirtschaftlichkeit & kaufmännische Prozesse",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Wirtschaft",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Wirtschaft",
+      "depends_on": [
+        "wiso-steuer-basics"
+      ]
+    },
+    {
+      "id": "wiso-ap-pm",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "AP-Prüfung · Projektmanagement (Netzplan, Scrum vs. Wasserfall)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Projektmanagement",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Projektmanagement"
+    },
+    {
+      "id": "wiso-ap-ergo",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "AP-Prüfung · Arbeitsplatz & Ergonomie (ASR, Green IT, SLA)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Ergonomie",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Ergonomie"
+    },
+    {
+      "id": "fisi-linux-shell",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Linux · Shell, Pfade, chmod/chown, systemd (Dienste)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Grundlagen",
+      "zone_prefix": "AP1 · Grundlagen",
+      "depends_on": [
+        "ap1-grundlagen-it"
+      ]
+    },
+    {
+      "id": "fisi-windows-ad",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Windows Server / AD · Domäne, OU, GPO (Konzept)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Grundlagen",
+      "zone_prefix": "AP1 · Grundlagen",
+      "depends_on": [
+        "net-dns",
+        "sec-2fa"
+      ]
+    },
+    {
+      "id": "fisi-monitoring",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Monitoring · SNMP, Logs, Alarmierung (Überblick)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ports-protos"
+      ]
+    },
+    {
+      "id": "fisi-backup-restore",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Restore-Tests · RTO/RPO in der Praxis",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-backup"
+      ]
+    },
+    {
+      "id": "fisi-cloud-iaas",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Cloud · IaaS/PaaS/SaaS, Shared Responsibility",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Grundlagen",
+      "zone_prefix": "AP1 · Grundlagen",
+      "depends_on": [
+        "hw-virt-snap"
+      ]
+    },
+    {
+      "id": "fisi-containers",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Container vs. VM · Images, Orchestrierung (Grundidee)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Hardware",
+      "zone_prefix": "AP1 · Hardware",
+      "depends_on": [
+        "hw-virt-snap"
+      ]
+    },
+    {
+      "id": "fisi-ldap",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Verzeichnisdienste · LDAP, Authentifizierung zentral",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Grundlagen",
+      "zone_prefix": "AP1 · Grundlagen",
+      "depends_on": [
+        "net-dns"
+      ]
+    },
+    {
+      "id": "fisi-email-flow",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "E-Mail-Infrastruktur · SMTP vs. IMAP/POP3, Relay (Konzept)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "net-ports-protos"
+      ]
+    },
+    {
+      "id": "fisi-wlan-security",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "WLAN · WPA2/WPA3, Enterprise vs. PSK",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Netzwerk",
+      "zone_prefix": "AP1 · Netzwerk",
+      "depends_on": [
+        "sec-crypto-basics"
+      ]
+    },
+    {
+      "id": "fisi-tls-pki",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "TLS & PKI · Zertifikate, CA, Vertrauenskette",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Sicherheit%20%26%20Datenschutz",
+      "zone_prefix": "AP1 · Sicherheit & Datenschutz",
+      "depends_on": [
+        "sec-crypto-basics"
+      ]
+    },
+    {
+      "id": "fisi-scripting",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "Scripting · Bash & PowerShell Automatisierung (Basics)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Grundlagen",
+      "zone_prefix": "AP1 · Grundlagen",
+      "depends_on": [
+        "ap1-grundlagen-it"
+      ]
+    },
+    {
+      "id": "ae-json-xml",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "Datenformate · JSON vs. XML, Parsing (Konzept)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20API%20%26%20HTTP",
+      "zone_prefix": "AP2 · API & HTTP",
+      "depends_on": [
+        "prog-api-rest"
+      ]
+    },
+    {
+      "id": "ae-git-basics",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "Versionsverwaltung · Git Commit, Branch, Merge (Überblick)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-debugging"
+      ]
+    },
+    {
+      "id": "ae-regex",
+      "area": "Programmierung",
+      "cluster": "DEV",
+      "topic": "Reguläre Ausdrücke · Muster, Escaping (Prüfungsrelevant)",
+      "relevance": "AP2-AE",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP2%20%C2%B7%20UML%20%26%20OOP",
+      "zone_prefix": "AP2 · UML & OOP",
+      "depends_on": [
+        "prog-datatypes"
+      ]
+    },
+    {
+      "id": "ae-scrum-deep",
+      "area": "BWL & WiSo",
+      "cluster": "BUSINESS",
+      "topic": "Scrum · Rollen, Events, Artefakte, Definition of Done",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20AP%20Schwerpunkte%20%C2%B7%20Projektmanagement",
+      "zone_prefix": "Prüfungsbank · AP Schwerpunkte · Projektmanagement",
+      "depends_on": [
+        "wiso-ap-pm"
+      ]
+    },
+    {
+      "id": "ae-itil",
+      "area": "Systemintegration",
+      "cluster": "SYSTEM",
+      "topic": "ITSM · Incident/Problem/Change (ITIL-Grundidee)",
+      "relevance": "AP2-FISI",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=IHK%20%C2%B7%20Pr%C3%BCfung%20%26%20Ausbildung",
+      "zone_prefix": "IHK · Prüfung & Ausbildung",
+      "depends_on": [
+        "wiso-ap-pm"
+      ]
+    },
+    {
+      "id": "ap1-grundlagen-it",
+      "area": "Querschnitt",
+      "cluster": "META",
+      "topic": "IT-Grundlagen · Zahlensysteme, Datenmengen, Logik (AP1)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=AP1%20%C2%B7%20Grundlagen",
+      "zone_prefix": "AP1 · Grundlagen"
+    },
+    {
+      "id": "ap1-master-bank",
+      "area": "Querschnitt",
+      "cluster": "META",
+      "topic": "Code-Harvest · gesamte IHK-Master-Fragenbank (alle Themen)",
+      "relevance": "AP1",
+      "status": "locked",
+      "mission_link": "/lernen?zonePrefix=Pr%C3%BCfungsbank%20%C2%B7%20BW%20%26%20IHK",
+      "zone_prefix": "Prüfungsbank · BW & IHK",
+      "depends_on": [
+        "ap1-grundlagen-it"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+﻿<!DOCTYPE HTML>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <link rel="stylesheet" type="text/css" href="format.css">
+    <title>Terminformular</title>
+  </head>
+  <body>
+    <div id="headline">
+      Hier können Sie eine Liste verfügbarer Termine abrufen und 
+      dann aus der Liste einen Termin verbindlich reservieren.
+    </div>
+    <div id="form1">
+      <form name="terminvereinbarung" action="termin.php" method="get">
+        <p>
+          <span class="label">Bitte wählen Sie den Arzt:</span>
+          <select name="arzt">
+            <option value="1">Dr. Sehhelfer</option>
+            <option value="2">Dr. Maier</option>
+            <option value="3">Dr. Weber</option>
+            <option value="4">Dr. Rau</option>
+          </select>
+        </p>
+        <p>
+          <span class="label">Wann haben Sie tagsüber Zeit?</span><br> 
+          <input type="radio" name="tageszeit" value="1">ganztags<br>
+          <input type="radio" name="tageszeit" value="2">nur vormittags<br>
+          <input type="radio" name="tageszeit" value="3">nur nachmittags<br>
+          <input type="radio" name="tageszeit" value="4">nur abends<br>
+        </p>
+        
+        <p>
+          <input type="submit" value="Terminvorschläge abrufen"> <br>
+          <input type="reset" value="Eingaben zurücksetzen">
+        </p>
+      </form>
+    </div>
+  </div>
+  </body>
+</html>

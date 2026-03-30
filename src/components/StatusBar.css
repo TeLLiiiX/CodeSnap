@@ -1,0 +1,118 @@
+.status-bar {
+  --sb-height: 2.75rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--color-bg-deep, #0c0e12) 82%, transparent);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border-bottom: 1px solid var(--color-border, rgba(255, 255, 255, 0.08));
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), 0 0 40px rgba(228, 184, 122, 0.04);
+  padding: 0 max(var(--space-md), env(safe-area-inset-right, 0px)) 0
+    max(var(--space-md), env(safe-area-inset-left, 0px));
+  padding-top: max(0px, env(safe-area-inset-top, 0px));
+}
+
+.status-bar__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  max-width: 72rem;
+  margin: 0 auto;
+  height: var(--sb-height);
+}
+
+.status-bar__avatar-wrap {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.1), transparent 60%);
+  border: 1px solid rgba(228, 184, 122, 0.25);
+  box-shadow: 0 0 20px rgba(228, 184, 122, 0.12);
+}
+
+.status-bar__avatar {
+  width: 1.15rem;
+  height: 1.15rem;
+  object-fit: contain;
+}
+
+.status-bar__level {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.status-bar__level-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.status-bar__level-value {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.status-bar__xp {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  height: 1rem;
+  border-radius: 999px;
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.status-bar__xp-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, var(--color-accent), color-mix(in srgb, var(--color-accent) 70%, #22c55e));
+  transition: width 0.3s ease;
+}
+
+.status-bar__xp-text {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-heading);
+  text-shadow: 0 0 2px var(--color-bg);
+}
+
+.status-bar__streak {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.status-bar__streak-icon {
+  font-size: 1rem;
+}
+
+.status-bar__streak-value {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.status-bar__streak-label {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}

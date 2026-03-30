@@ -1,0 +1,37 @@
+
+
+### Lösung
+
+Lösungsvorschlag zu Aufgabe 3 - BWL						
+						
+Lösung 3.1						
+Das Pareto-Prinzip oder auch 80-20-Regel besagt, dass 80% der Ergebnisse mit 20% des Aufwands erreicht werden.						
+Hier: Ein großer Anteil des Umsatzes (80%) wird mit einem kleinen Anteil des Schuhprogramms erwirtschaftet.						
+						
+Lösung 3.2						
+Schuhverkäufe des letzten Jahres vom Standort Indien:						
+						
+Schuhmodell-Bezeichnung	verkaufte Stückzahl	Einzelpreis in Euro	Verkaufswert je Schuhmodell in Euro	Wertanteil in %	kumulierter Wertanteil in %	Einordnung in Klassen    A, B, C
+TopSport black	73,917	229.00 €	16,926,993.00 €	33.51%	33.51%	A
+TopSport white	54,235	229.00 €	12,419,815.00 €	24.59%	58.10%	A
+TopSport blue	28,111	229.00 €	6,437,419.00 €	12.74%	70.85%	A
+Flipflop colored	89,124	49.90 €	4,447,287.60 €	8.80%	79.65%	A
+WinterGrip brown	8,256	442.00 €	3,649,152.00 €	7.22%	86.87%	B
+WinterGrip black	8,144	442.00 €	3,599,648.00 €	7.13%	94.00%	B
+AllDay black	9,512	129.00 €	1,227,048.00 €	2.43%	96.43%	C
+AllDay white	6,795	129.00 €	876,555.00 €	1.74%	98.17%	C
+SummerWalk white	4,178	89.00 €	371,842.00 €	0.74%	98.90%	C
+SummerWalk blue	2,977	89.00 €	264,953.00 €	0.52%	99.43%	C
+SummerWalk green	1,912	89.00 €	170,168.00 €	0.34%	99.76%	C
+SummerWalk yellow	1,344	89.00 €	119,616.00 €	0.24%	100.00%	C
+Summe			50,510,496.60 €	100.00%		
+						
+Lösung 3.3.1:	Ich empfehle der Geschäftsführung, die Modelle TopSport (black, white, blue) und die Flipflops 					
+	mit ins Programm aufzunehmen und künftig weltweit zu vermarkten.					
+	Grund: Die Schuhe der Klasse A verkaufen sich bisher am besten.					
+	Marketing-Maßnahme: Schuhe der Klasse A besonders bewerben, um den Umsatz und damit					
+	auch den Gewinn weiter zu steigern.					
+Lösung 3.3.2:	Ich empfehle der Geschäftsführung, die Modelle AllDay und SummerWalk aus dem Programm					
+	zu nehmen. Grund: Die Schuhe der Klasse C verkaufen sich bisher am schlechtesten.					
+	Marketing-Maßnahme: Schuh-Abverkauf mit speziellen Rabatten, damit das Lager für andere					
+	Schuhe frei wird.					

@@ -1,0 +1,56 @@
+
+
+### Sheet1
+
+"ID"	Startzeit	Fertigstellungszeit	E-Mail	Name	"Maßnahmenbewertung nach 6 Monaten
+Bereich: FISI
+Kursstart: 03/25
+MN: 62792025"	"Berufsschule / Dozenten
+
+Frage
+
+Fachliche Kompetenz.
+"	Verständliche Vermittlung.	Unterstützung bei Fragen.	Bei einer Bewertung von 2 oder schlechter bitten wir Sie um eine kurze Begründung.	"Organisation & Rahmenbedingungen bei Läpple Expert
+
+Frage
+
+Die Umschulung verläuft bisher wie angekündigt."	Stundenplan und Organisation sind transparent.	Unterrichtsräume & Ausstattung sind angemessen.	Informationen zu Prüfungen sind klar kommuniziert.	Bei einer Bewertung von 2 oder schlechter bitten wir Sie um eine kurze Begründung.2	"Inhalte & Praxisbezug
+
+Frage
+
+Ich kann dem Ausbilder fachlich gut folgen.
+"	Die Lerninhalte sind verständlich aufgebaut.	Die Unterrichtsgestaltung bietet praxisnahe Möglichkeiten.	Bei einer Bewertung von 2 oder schlechter bitten wir Sie um eine kurze Begründung.3	"Betreuung & Unterstützung
+
+Frage
+
+Ich fühle mich insgesamt gut betreut.
+"	Bei Lernschwierigkeiten erhalte ich Unterstützung.	Einzelgespräche sind hilfreich.	Bei einer Bewertung von 2 oder schlechter bitten wir Sie um eine kurze Begründung.4	"Individueller Unterstützungsbedarf
+
+Benötigen Sie aktuell zusätzliche Unterstützung?
+"	Wenn Sie Unterstützungsbedarf haben, wobei genau?	"Arbeitsmarkt & Motivation
+
+Frage
+
+Ich fühle mich für mein Praktikum gut vorbereitet.
+"	Ich bin weiterhin motiviert, die Umschulung erfolgreich abzuschließen.	Bei einer Bewertung von 2 oder schlechter bitten wir Sie um eine kurze Begründung.5	"Offene Fragen
+
+Was läuft derzeit besonders gut?
+"	Wo sehen Sie Verbesserungsbedarf?	Was würde Ihnen helfen, noch erfolgreicher zu sein?	Wenn Sie möchten, können Sie hier Ihren Namen eintragen
+1	3/23/26 9:31:23	3/23/26 9:33:11	anonymous		Entspricht das Ihrer Maßnahme?	4	4	4		4	5	5	4		5	4	4		4	4	4		Nein		4	5		Kommunikation 	Lernförderung 	....	
+2	3/23/26 9:31:45	3/23/26 9:37:16	anonymous		Entspricht das Ihrer Maßnahme?	5	4	4		4	4	4	5		4	4	4		4	4	4		Ja, im fachlichen Bereich	Ipv4	5	5		Die Zusammenarbeit von ein paar Kursteilnehmern	Die Zusammenarbeit der anderen Kursteilnehmern. 	Disziplin 😅	
+3	3/23/26 9:30:57	3/23/26 9:37:33	anonymous		Entspricht das Ihrer Maßnahme?	2	1	1	"Der Unterricht im Fach C# ist leider sehr schwierig nachzuvollziehen, insbesondere für Schüler ohne Vorkenntnisse. Die Inhalte werden so vermittelt, als ob bereits ein Grundverständnis vorhanden wäre, was bei mir persönlich nicht der Fall ist. Dadurch fällt es schwer, dem Unterricht zu folgen oder Zusammenhänge zu verstehen.
+
+Wenn man Fragen stellt, werden diese oft nicht ausreichend oder verständlich beantwortet, sodass weiterhin Unklarheiten bestehen bleiben. Statt Unterstützung zu bekommen, hat man eher das Gefühl, sich alles selbst erarbeiten zu müssen.
+
+Ohne zusätzliche eigene Recherchen, Tutorials oder externe Lernmaterialien ist es kaum möglich, den Stoff zu verstehen. Insgesamt entsteht dadurch der Eindruck, dass man in diesem Thema weitgehend auf sich allein gestellt ist."	2	3	3	4		4	3	3		3	3	4		Ja, im Prüfungsbereich	Mehr Unterricht aber dazu braucht man mehr Dozenten zusätzlich bei Läpple	2	1		-	Sie brauchen mehr Dozenten es sind zu wenig davon hier um den stoff zu vermitteln 	Bei läpple mehr Unterricht anbieten verschiedene Gruppen mit verschiedenen Wissen ständen machen	Anonymer Umschüler
+4	3/23/26 9:31:20	3/23/26 9:44:59	anonymous		Entspricht das Ihrer Maßnahme?	3	3	4		4	5	4	5		4	4	3		4	3	5		Ja, im Prüfungsbereich	"Manche Prüfungsrelevanten Fächer werden in der Berufsschule nur ""überflogen"" und etwas schlecht übermittelt."	5	5		Der Ausbilderwechsel war sehr positiv.	Es sollte einen klaren Roten Faden geben (wann wird welches Thema behandelt), Absprache mit der Berufsschule.	Mehr Praxisbezogene Lerneinheiten.	
+5	3/23/26 9:31:36	3/23/26 10:01:19	anonymous		Entspricht das Ihrer Maßnahme?	4	2	3	Manche Lehrer sind didaktisch leider weniger gut. Betrifft allen voran BWL. Zwischen- bzw. Verständnisfragen gehen leider unter. Für die Kürze der Ausbildung zu wenig Unterricht. 	1	2	5	3	Herr Neuwirth hat damals die Ausbildung anders vorgestellt. Es gibt keinen roten Faden, bzw. Leitplanken an denen man sich orientieren kann. Man ist viel zu sehr im Selbststudium, dafür kann man sich den Weg nach Heilbronn sparen. Man fühlt sich sehr oft allein gelassen. 	3	2	1	"Der Verweis auf die Möglichkeit im Labor zu arbeiten, ist für mich keine Praxisnähe. Herr Kubatin ist sehr bemüht und versucht soviel Information wie möglich bereitzustellen, was absolut positiv hervorzuheben ist. Was mir manchmal fehlt, ist nicht das präsentieren der Lösung - sondern das verstehen, wie man zur Lösung kommt. 
+
+Unter Herr Uschtrin war es sehr schwierig. Er war gefühlt nicht anwesend für die Umschüler und Herr Kubatin hatte viel zu viel mit administrativen Aufgaben zu tun. 
+Das ändert sich nun hoffentlich. 
+
+Aber auch hier, man ist zu sehr auf sich alleine gestellt. Wo fängt man, wo hört man auf. "	2	3	4	"Herr Kubatin hat immer ein offenes Ohr und ist immer bestrebt eine Lösung zu finden. Egal in welchem Bereich. 
+Bei Lernunterstützungen macht er sich sofort Gedanken, welches Infomaterial er zu Verfügung stellen kann und setzt sich mit uns auch zeitnah an den runden Tisch um darüber zu reden. 
+
+Allgemein, zum Punkt „gut betreut“ muss ich klar sagen nein. Nicht wegen des Personals, sondern wegen der Rahmenbedingungen die herrschen. Angefangen von Leitplanken, bis hin zu Umschülern die keinerlei Interesse an dem ganzen haben, aber dennoch gehalten werden, bis zum zu wenigen Unterricht (echten Unterricht an der Berufsschule). 
+Leider habe ich oft das Gefühl, ich bin nur hier, weil ich dem Unternehmen Geld bringe, ob ich meinen Abschluss schaffe, oder wie ich ihn schaffe, interessiert am Ende niemanden. "	Ja, im fachlichen Bereich	Wenn ich wüsste, was alles dran kommt, könnte ich es benennen. (Leitplanken) 	2	5	Ich glaube es fehlt einfach noch sehr viel an Wissen, was man haben sollte. 	Herr Kubatin macht sehr viel und Herr Ott scheint auch daran interessiert zu sein unsere Lücken zu füllen. 	Unterricht. 	Unterricht mit Rahmen 	Robin Wieder 

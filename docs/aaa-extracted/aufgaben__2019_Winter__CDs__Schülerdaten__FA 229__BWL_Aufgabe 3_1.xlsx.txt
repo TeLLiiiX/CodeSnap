@@ -1,0 +1,22 @@
+
+
+### Lösung zu Angebotsvgl. 1
+
+Vorlage zu Aufgabe 3.1					
+					
+Angebotsvergleich    			Eingabedaten		
+	Menge				
+Firma			Compu.ter		TecStar
+Listenpreis					
+Rabatt					
+Zieleinkaufspreis					
+Skonto					
+Bareinkaufspreis					
+Verpkg & Transp. je Stück					
+Bezugspreis je Stück					
+Menge					
+Bezugspreis (Einstandspreis)					
+Mehrwertsteuer					
+Bruttopreis					
+BGA					
+Verpkg & Transp. je Stück					

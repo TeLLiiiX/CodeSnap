@@ -1,0 +1,107 @@
+.blitz-ambience {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.blitz-ambience__mesh {
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 120%, rgba(56, 189, 248, 0.14), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 10% 20%, rgba(168, 85, 247, 0.1), transparent 45%),
+    radial-gradient(ellipse 50% 40% at 90% 30%, rgba(34, 211, 238, 0.08), transparent 40%),
+    linear-gradient(165deg, rgba(15, 23, 42, 0.65) 0%, transparent 45%);
+  animation: blitz-mesh-drift 14s ease-in-out infinite alternate;
+}
+
+.blitz-ambience--still .blitz-ambience__mesh {
+  animation: none;
+}
+
+.blitz-ambience__bolts {
+  position: absolute;
+  inset: 0;
+  opacity: 0.07;
+  background-image: repeating-linear-gradient(
+    -18deg,
+    transparent,
+    transparent 38px,
+    rgba(255, 255, 255, 0.04) 38px,
+    rgba(255, 255, 255, 0.04) 40px
+  );
+  mix-blend-mode: overlay;
+}
+
+.blitz-ambience__ring {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: min(120vw, 72rem);
+  height: min(120vw, 72rem);
+  translate: -50% -50%;
+  border-radius: 50%;
+  border: 1px solid rgba(34, 211, 238, 0.12);
+  box-shadow:
+    0 0 80px rgba(34, 211, 238, 0.06),
+    inset 0 0 60px rgba(168, 85, 247, 0.05);
+  opacity: 0.55;
+  animation: blitz-ring-breathe 5.5s ease-in-out infinite;
+}
+
+.blitz-ambience--tier-0 .blitz-ambience__ring {
+  opacity: 0.28;
+}
+
+.blitz-ambience--tier-2 .blitz-ambience__mesh {
+  filter: saturate(1.15) brightness(1.05);
+}
+
+.blitz-ambience--tier-3 .blitz-ambience__mesh {
+  filter: saturate(1.35) brightness(1.08);
+}
+
+.blitz-ambience__pulse {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(34, 211, 238, 0.09), transparent 52%);
+  animation: blitz-pulse 2.8s ease-in-out infinite;
+}
+
+.blitz-ambience--still .blitz-ambience__ring,
+.blitz-ambience--still .blitz-ambience__pulse {
+  animation: none;
+}
+
+@keyframes blitz-mesh-drift {
+  0% {
+    transform: translate(-2%, -1%) scale(1);
+  }
+  100% {
+    transform: translate(2%, 1%) scale(1.03);
+  }
+}
+
+@keyframes blitz-ring-breathe {
+  0%,
+  100% {
+    transform: scale(0.98);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 0.62;
+  }
+}
+
+@keyframes blitz-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}

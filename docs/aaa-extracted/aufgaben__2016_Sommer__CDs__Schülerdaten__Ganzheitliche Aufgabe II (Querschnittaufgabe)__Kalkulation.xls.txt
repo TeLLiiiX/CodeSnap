@@ -1,0 +1,28 @@
+
+
+### ABC_Analyse
+
+		Anlage zur Aufgabe 1				
+						
+Rang	Nummer	Bezeichnung	Stück	Einzelpreis	Gesamt-wert €	Wertanteil in %
+						
+	200114	Federgabel	1	 61.20 € 		
+	210421	Speichen	60	 0.10 € 		
+	220321	Reifen	2	 29.25 € 		
+	200532	Scheibenbremsen	2	 38.33 € 		
+	200692	Schaltung	1	 120.00 € 		
+	220452	Zug	2	 0.80 € 		
+	200634	Rahmen	1	 242.21 € 		
+	210123	Griffe	2	 3.80 € 		
+		Summe:				
+						
+		Rang	Bezeichnung	Wertanteil		Einordnung
+				%	kumuliert	A,B,C-Gut
+		1				
+		2				
+		3				
+		4				
+		5				
+		6				
+		7				
+		8				

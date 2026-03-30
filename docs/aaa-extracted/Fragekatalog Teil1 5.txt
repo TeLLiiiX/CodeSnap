@@ -1,0 +1,1946 @@
+
+
+Fragen zur mündlichen Prüfung:
+
+
+
+Nenne alle Backup Arten: Vollbackup, Differentielles Backup und Inkrementelles Backup
+
+Vollbackup – Alle Daten werden gesichert/kopiert
+
+Differentielles Backup – setzte ein Vollbackup voraus, danach werden alle Daten die neu hinzugekommen sind oder geändert wurden, seit dem letzten Vollbackup gesichert.
+
+Inkrementelles Backup – Setzt auch ein Vollbackup voraus, sichert nur die neuen bzw. geänderten Daten seit dem letzten Backup.
+
+Raid erklären, was ist das und 0,1,5,10
+
+RAID 0 – Mindestens 2 Festplatten, die Daten werden auf die Platten gleichmäßig verteilt. Keine Ausfallsicherheit, dafür schneller im Lesen und Schreiben. Maximale Speicherkapazität
+
+Raid 1 – Mindestens 2 Festplatten davon darf eine ausfallen. Die Daten werden gespiegelt. Anzahl der Festplatten - 2
+
+RAID 5 – Mindestens 3 Festplatten. Die Daten werden durch die Parität gesichert. Eine davon darf ausfallen, damit die Daten wieder hergestellt werden können. Kapazität = Anzahl der Festplatten – 1 * Kapazität der kleinsten.
+
+RAID 10 – ist die Kombination aus RAID 1 und 0. Dadurch ergeben sich die Vorteile der Geschwindigkeit von RAID 0 und die Sicherheit von RAID 1. Mindestens 4 Festplatten werden dazu benötigt. Eine darf ausfallen. Kapazität ist Anzahl der Festplatten / 2 * Kapazität der kleinsten.
+
+Symmetrisches und asymmetrisches und hybrides Verschlüsseln erklären
+
+Symmetrisch – der Schlüssel zum Verschlüsseln ist derselbe, wie der Schlüssel zum Entschlüsseln. (schnell)
+
+Asymmetrisch – Es wird mit verschiedenem Schlüssel verschlüsselt und entschlüsselt. (langsam)
+
+Hybrid – Hier wird erst in einem Asymmetrischen verschlüsselungsverfahren der Symmetrische Schlüssel ausgetauscht und dann werden die eigentlichen Daten mit einem symmetrischen verschlüsselungsverfahren versendet
+
+Welche Ports mit Bezeichnung kennst du
+
+20/FTP - Datenübertragung
+
+21/FTP - Steuerung
+
+22/SSH
+
+23/Telnet
+
+80/http
+
+443/https
+
+3389/RDP
+
+445/SMB
+
+110/POP3
+
+123/NTP
+
+53/DNS
+
+995/POP3s
+
+143/IMAP
+
+993/IMAPs
+
+Welche Protokolle kennst du? 
+
+TCP/UDP
+
+FTP
+
+SMPT
+
+MQTT
+
+ICMP
+
+Welche Unternehmensformen kennst du? GmbH…
+
+GmbH & Co KG
+
+GbR
+
+OHG
+
+KG
+
+AG
+
+e.V
+
+Stiftung
+
+eG
+
+UG
+
+Was ist ein Gantt Diagramm, was gibt es noch
+
+Ein Grafische Darstellung von Prozessabläufen und Zusammenhängen
+
+Netzplan
+
+Welche Firewall Arten gibt es?
+
+Hybride Firewall
+
+Next Generation Firewall
+
+Applikation Firewall
+
+WAF – Web Applikation Firewall
+
+Stateful Packet Firewall
+
+Stateless Firewall
+
+Personal Firewall (Hostbasiert)
+
+
+
+
+
+
+
+
+
+
+
+Welche 3 Kriterien betrachtet eine Firewall? 
+
+1. Quell-IP-Adresse (woher)
+
+Warum: Firewalls prüfen die Quell-IP, um sicherzustellen, dass nur autorisierte Geräte auf das Netzwerk zugreifen können. Zum Beispiel könnte eine Firewall den gesamten Verkehr aus bestimmten IP-Bereichen blockieren, die als unsicher gelten.
+
+2. Ziel-IP-Adresse (wohin)
+
+Warum: Firewalls überprüfen die Ziel-IP-Adresse, um sicherzustellen, dass der Verkehr nur an die gewünschten, erlaubten Ziele weitergeleitet wird. Beispielsweise könnte eine Firewall den Verkehr zu bestimmten Servern oder Diensten blockieren, um Sicherheitsrichtlinien durchzusetzen.
+
+3. Protokoll (wie)
+
+Warum: Firewalls verwenden Protokolle, um sicherzustellen, dass nur bestimmte Arten von Datenverkehr zugelassen werden. Zum Beispiel könnte die Firewall den Verkehr über ICMP (z. B. Ping-Anfragen) blockieren, um bestimmte Netzwerkanfragen zu verhindern, oder den Zugang zu TCP-Ports wie Port 80 (HTTP) und Port 443 (HTTPS) erlauben.
+
+Zusammenfassung:
+
+Die Firewall prüft den Datenverkehr anhand von:
+
+Quell-IP-Adresse (woher kommt der Verkehr?)
+
+Ziel-IP-Adresse (wohin geht der Verkehr?)
+
+Protokoll (wie wird die Kommunikation durchgeführt?)
+
+
+
+warum benötigt man VPN?
+
+Ein VPN wird benötigt, um sich mit Netzwerken zu verbinden die an einem anderen geographischen Standort sind. Oder um seinen Standort zu verschleiern.
+
+Ein VPN nutzt hierfür in der Regel die unsicheren Verbindungswege im öffentlichen Internet, indem der darüber laufende Netzwerkverkehr innerhalb des VPN s verschlüsselt wird. Die IHK Prüfer stehen darauf "unsichere Verbindung im öffentlichen Internet"
+
+was ist eine DOS Attacke
+
+Denial Of Services – Dadurch wird versucht durch Überlastung von Systemen z. B. durch Anfragen auf einen DHCP-Server diese zu überlasten und ausfallen zu lassen.
+
+
+
+
+
+Welche Schadprogramme kennst du noch? 
+
+
+
+1. Viren
+
+- Infizieren Dateien oder Programme und verbreiten sich durch Benutzerinteraktion.  
+
+- Beispiel: **ILOVEYOU**-Virus  
+
+
+
+2. Würmer
+
+- Verbreiten sich selbstständig über Netzwerke, ohne Benutzereingriff.  
+
+- Beispiel: **Conficker**, **Morris-Wurm**  
+
+
+
+3. Trojaner
+
+- Täuschen nützliche Software vor, enthalten jedoch schädlichen Code.  
+
+- Beispiel: **Emotet**, **Zeus**  
+
+
+
+4. Ransomware
+
+- Verschlüsselt Daten und fordert Lösegeld für die Freigabe.  
+
+- Beispiel: **WannaCry**, **Locky**  
+
+
+
+5. Spyware
+
+- Überwacht und sammelt heimlich Benutzerdaten.  
+
+- Beispiel: **Keylogger**, **CoolWebSearch**  
+
+
+
+6. Adware
+
+- Zeigt unerwünschte Werbung an und sammelt möglicherweise Daten.  
+
+- Beispiel: **Fireball**  
+
+
+
+7. Rootkits
+
+- Verbergen sich tief im System, um unentdeckt zu bleiben und Angreifern Zugriff zu ermöglichen.  
+
+- Beispiel: **Stuxnet**  
+
+
+
+8. Botnet-Malware
+
+- Infiziert Geräte, um sie zu einem Botnetz zusammenzuschließen und für Angriffe zu nutzen.  
+
+- Beispiel: **Mirai-Botnet**  
+
+
+
+9. Phishing-Malware
+
+- Täuscht Benutzer, um sensible Daten wie Passwörter zu stehlen.  
+
+- Beispiel: Gefälschte Banking-Apps  
+
+
+
+10. Cryptojacking
+
+- Nutzt unbemerkt die Rechenleistung eines Geräts, um Kryptowährungen zu minen.  
+
+- Beispiel: **CoinHive**  
+
+
+
+
+
+
+
+13.SMART	
+
+Spezifisch: Das Ziel ist klar und eindeutig definiert.
+
+Messbar: Der Fortschritt kann objektiv gemessen werden.
+
+Attraktiv: Das Ziel ist motivierend und erreichbar.
+
+Realistisch: Das Ziel ist machbar und im Rahmen der Ressourcen realisierbar.
+
+Terminiert: Das Ziel hat einen festen Zeitrahmen.
+
+
+
+Erkläre und formuliere den Begriff aus Hypervisor
+
+
+
+Ein Hypervisor ist ein Host der Ressourcen für virtuelle Maschinen bereitstellen und verwalten kann. Es gibt den Typ 1 der direkt auf der Hardware betrieben wird und den Typ 2 der ein Betriebssystem benötigt auf dem er läuft.
+
+
+
+Erkläre und formuliere den Begriff aus: DNS
+
+
+
+Domain Name System – Ist eine Technologie die IP-Adressen zu Hostnamen oder andersherum auflöst. Oder IP-Adressen zum Namen der Website und andersherum
+
+
+
+Erkläre und formuliere den Begriff aus: DHCP
+
+
+
+Dynamic Host Configuration Protocol – verteilt Automatisch IPv4-Adressen und weitere Konfigurationseinstellungen (DNS, NTP, Gateway,…) nach dem DORA-Prinzip.
+
+
+
+Erkläre und formuliere den Begriff aus: NAT
+
+
+
+Network Address Translation. Eine Technologie die IP-Adressen übersetzt. Zum Beispiel IPv4 zu IPv6. Aber auch IPv4 von Netzwerkkarte 1 zu IPv4 von Netzwerkkarte zwei möglich
+
+
+
+Erkläre und formuliere den Begriff aus: PAT
+
+
+
+Port Address Translation. Eine Technologie die doppelte Source-Ports verwaltet. Wenn 2 verschiedene Anwendungen mit dem gleichen Port senden ändert der Router den Port und führt eine PAT-Tabelle in der er den Ursprungs Port mit zugehöriger IP Speichert und den neu vergebenen Port damit bei der Rückkommunikation die Datenpakete wieder bei der Richtigen Anwendung ankommen.
+
+
+
+Erkläre und formuliere den Begriff aus: ARP
+
+
+
+Adress Resolution Protocol – Arbeitet auf Layer 2 und ermittelt MAC-Adressen. Es übersetzt MAC-Adressen in IP Adressen und verwaltet dies in einer ARP Tabelle
+
+
+
+Was ist eine Wasserfallmethode?
+
+Ist ein klassisches Vorgehensmodell das strikt durchgeplant ist und alle Schritte nacheinander abgearbeitet werden. Hat den Vorteil das es Übersichtlich ist und man den Projektstand einfach und genau ermitteln kann, was aber den Nachteil hat das es unflexibel auf Veränderungen reagiert und Fehler sich durch das ganze Projekt ziehen und meist spät erkannt werden.
+
+
+
+Was ist ein EPK
+
+
+
+Ereignis gesteuerte Prozesskette zur grafischen Darstellung von Prozessabläufen und Vorgehensweisen.
+
+
+
+Was ist SQL und für was wird es verwendet?
+
+Antwort: SQL (Structured Query Language) ist eine standardisierte Programmiersprache, die zur Verwaltung und Manipulation von relationalen Datenbanken verwendet wird. Mit SQL können Daten abgefragt, eingefügt, aktualisiert und gelöscht werden.
+
+Was ist der Unterschied zwischen einer Datenbank und einer Tabelle?
+
+Antwort:
+
+Datenbank: Eine Sammlung von miteinander verbundenen Tabellen und anderen Datenbankobjekten (z. B. Sichten, Indizes).
+
+Tabelle: Eine Struktur innerhalb einer Datenbank, die aus Zeilen und Spalten besteht, um Daten zu speichern.
+
+Was versteht man unter einem Primärschlüssel und warum ist er wichtig?
+
+Antwort: Ein Fremdschlüssel ist ein Feld in einer Tabelle, das auf den Primärschlüssel einer anderen Tabelle verweist, um eine Beziehung zwischen den beiden Tabellen herzustellen.
+
+Beschreibe die 3 Normalformen
+
+
+
+Was ist eine Datenbanknormalisierung? Nenne die ersten drei Normalformen.
+
+Antwort: Datenbanknormalisierung ist der Prozess, Daten so zu organisieren, dass Redundanz minimiert und Datenintegrität maximiert wird. Die ersten drei Normalformen sind:
+
+1. Normalform (1NF): Alle Spalten enthalten nur atomare (unteilbare) Werte.
+
+2. Normalform (2NF): Erfüllt 1NF und alle nicht-schlüssel Attribute sind voll funktional vom Primärschlüssel abhängig.
+
+3. Normalform (3NF): Erfüllt 2NF und alle nicht-schlüssel Attribute sind nur vom Primärschlüssel abhängig und nicht von anderen nicht-schlüssel Attributen.
+
+
+
+Was sind die verschiedenen Arten von Datenbankstrukturen?
+
+Relationale Datenbanken: Speichern Daten in Tabellen, die miteinander in Beziehung stehen. Beispiele: MySQL, PostgreSQL, Oracle.
+
+NoSQL-Datenbanken: Speichern Daten in nicht-relationalen Formaten wie Dokumenten, Schlüssel-Wert-Paaren oder Graphen. Beispiele: MongoDB, Redis, Cassandra.
+
+Hierarchische Datenbanken: Daten werden in einer baumartigen Struktur gespeichert. Beispiel: IBM IMS.
+
+Netzwerk-Datenbanken: Ähnlich wie hierarchische Datenbanken, aber mit komplexeren Verbindungen. Beispiel: IDMS.
+
+
+
+Was sind Aggregatfunktionen in SQL?
+
+
+
+Antwort: Aggregatfunktionen werden verwendet, um Berechnungen auf einer Gruppe von Datensätzen anzuwenden. Beispiele:
+
+COUNT(): Zählt die Zeilen.
+
+SUM(): Addiert die Werte.
+
+AVG(): Berechnet den Durchschnitt.
+
+MIN() und MAX(): Finden den kleinsten bzw. größten Wert.
+
+
+
+Was ist der Unterschied zwischen Bilanz und GuV (Gewinn- und Verlustrechnung)?
+
+Antwort:
+
+Bilanz: Zeigt die finanzielle Lage eines Unternehmens zu einem bestimmten Zeitpunkt, mit den Posten Aktiva (Vermögenswerte) und Passiva (Kapital).
+
+GuV: Zeigt die Ertragslage eines Unternehmens über einen Zeitraum, mit den Posten Erträge und Aufwendungen.
+
+
+
+ Was ist der Begriff "Liquidität"?
+
+Antwort: Liquidität bezeichnet die Fähigkeit eines Unternehmens, seine kurzfristigen Verbindlichkeiten zu begleichen. Eine hohe Liquidität bedeutet, dass das Unternehmen genug flüssige Mittel hat, um seine Zahlungsverpflichtungen zu erfüllen.
+
+
+
+28. Was versteht man unter "Kostenrechnung"?
+
+Antwort: Die Kostenrechnung dient der Erfassung und Kontrolle der Kosten im Unternehmen. Sie hilft, die Wirtschaftlichkeit von Produktionsprozessen zu analysieren und zu steuern.
+
+
+
+29. Was ist eine "Amortisation"?
+
+Antwort: Amortisation bezeichnet den Prozess der Rückzahlung einer Investition oder eines Kredits über einen bestimmten Zeitraum. Es ist die Aufteilung der Investitionssumme auf mehrere Jahre, bis diese vollständig abbezahlt ist.
+
+
+
+30. Was ist der Unterschied zwischen Fixkosten und variablen Kosten?
+
+Antwort:
+
+Fixkosten: Kosten, die unabhängig von der Produktionsmenge konstant bleiben (z. B. Miete).
+
+Variable Kosten: Kosten, die mit der Produktionsmenge variieren (z. B. Materialkosten).
+
+
+
+31. Was versteht man unter "Marktforschung"?
+
+Antwort: Marktforschung ist der Prozess der systematischen Sammlung, Analyse und Auswertung von Informationen über Märkte, Wettbewerber und Zielgruppen, um fundierte Geschäftsentscheidungen zu treffen.
+
+
+
+32. Was sind die Ziele eines Unternehmens?
+
+Gewinnmaximierung: Maximierung des Gewinns aus der Geschäftstätigkeit.
+
+Marktstellung: Etablierung und Sicherung der Position auf dem Markt.
+
+Nachhaltigkeit: Langfristige Sicherung des Unternehmens durch ökologische und soziale Verantwortung.
+
+
+
+33.Was ist eine SWOT-Analyse?
+
+Antwort: Die SWOT-Analyse ist ein Instrument zur strategischen Planung, das die Stärken (Strengths), Schwächen (Weaknesses), Chancen (Opportunities) und Risiken (Threats) eines Unternehmens oder Projekts untersucht.
+
+34.Was ist eine "Kosten-Nutzen-Analyse"?
+
+Antwort: Die Kosten-Nutzen-Analyse vergleicht die Kosten eines Projekts oder einer Entscheidung mit den erwarteten Nutzen, um zu entscheiden, ob eine Investition lohnenswert ist.
+
+
+
+35. Was versteht man unter "Deckungsbeitrag"?
+
+Antwort: Der Deckungsbeitrag ist der Betrag, der nach Abzug der variablen Kosten von den Erlösen übrig bleibt, um die Fixkosten zu decken und Gewinn zu erzielen.
+
+
+
+36. Was ist der "Break-even-Point"?
+
+Antwort: Der Break-even-Point ist der Punkt, an dem die Gesamtkosten eines Unternehmens durch den Gesamtumsatz gedeckt sind. Es wird weder Gewinn noch Verlust erzielt.
+
+
+
+37. Was bedeutet "Cashflow"?
+
+Antwort: Cashflow bezeichnet den Zufluss und Abfluss von flüssigen Mitteln in einem Unternehmen innerhalb eines bestimmten Zeitraums. Ein positiver Cashflow zeigt an, dass das Unternehmen genug Liquidität hat.
+
+
+
+38. Was ist "Marketing"?
+
+Antwort: Marketing umfasst alle Aktivitäten, die darauf abzielen, Produkte oder Dienstleistungen zu entwickeln, zu bewerben und zu verkaufen, um die Bedürfnisse der Kunden zu erfüllen.
+
+39. Was ist der Unterschied zwischen "Staatshaushalt" und "Unternehmenshaushalt"?
+
+Staatshaushalt: Der Haushalt eines Staates, der alle Einnahmen und Ausgaben des Staates umfasst.
+
+Unternehmenshaushalt: Der Haushalt eines Unternehmens, der die finanziellen Mittel zur Finanzierung von Betriebsausgaben und Investitionen darstellt.
+
+
+
+40. Was ist der Unterschied zwischen "BWL" und "VWL"?
+
+BWL (Betriebswirtschaftslehre): Befasst sich mit der wirtschaftlichen Analyse und Steuerung einzelner Unternehmen.
+
+
+
+VWL (Volkswirtschaftslehre): Bezieht sich auf die gesamtwirtschaftlichen Zusammenhänge und die Funktionsweise der Wirtschaft als Ganzes.
+
+
+
+
+
+41. Was ist eine "Rechnung" im betriebswirtschaftlichen Kontext?
+
+Antwort: Eine Rechnung ist ein Dokument, das eine Zahlungsforderung des Unternehmens an einen Kunden darstellt, nachdem eine Leistung oder ein Produkt geliefert wurde
+
+
+
+42. Was ist "Controlling"?
+
+Antwort: Controlling ist der Prozess der Planung, Steuerung und Überwachung der Unternehmensressourcen, um die Unternehmensziele zu erreichen. Es beinhaltet die Kontrolle der Finanzdaten und die Verbesserung der Effizienz.
+
+
+
+43. Was regelt das Jugendarbeitsschutzgesetz (JArbSchG)?Das Jugendarbeitsschutzgesetz (JArbSchG) schützt minderjährige Arbeitnehmer und regelt die Arbeitszeiten, Pausen, Urlaubsansprüche und die Art der Arbeit, die Jugendliche ausführen dürfen. Es gilt für alle Jugendlichen unter 18 Jahren.
+
+
+
+44. Welche Arbeitszeiten gelten für Jugendliche nach dem Jugendarbeitsschutzgesetz?
+
+Antwort:
+
+Maximale Arbeitszeit: 8 Stunden pro Tag, 40 Stunden pro Woche.
+
+Arbeitszeiten: Arbeiten dürfen nur zwischen 6:00 und 20:00 Uhr erfolgen, außer in bestimmten Branchen (z. B. Gastronomie).
+
+Ruhepausen: Ab einer Arbeitszeit von mehr als 4,5 Stunden müssen mindestens 30 Minuten Pause gewährt werden, bei mehr als 6 Stunden mindestens 60 Minuten.
+
+45. Welche Tätigkeiten sind Jugendlichen nach dem Jugendarbeitsschutzgesetz verboten?
+
+Antwort:Jugendlichen ist es untersagt, gefährliche, gesundheitsschädliche oder belastende Arbeiten zu verrichten, wie z. B. Arbeiten mit gefährlichen Maschinen, in starkem Lärm oder unter extremen Temperaturen.
+
+
+
+46. Was ist das Mutterschutzgesetz (MuSchG)?
+
+Antwort:Das Mutterschutzgesetz (MuSchG) schützt schwangere Frauen und Mütter in der Zeit vor, während und nach der Schwangerschaft. Es regelt unter anderem 
+
+
+
+Beschäftigungsverbote, Arbeitszeiten, Kündigungsschutz und den Anspruch auf Mutterschaftsgeld.
+
+
+
+47. Welche Rechte haben Schwangere nach dem Mutterschutzgesetz?
+
+Antwort:
+
+Beschäftigungsverbote: Schwangere dürfen in den letzten 6 Wochen vor der Entbindung und bis 8 Wochen nach der Entbindung nicht arbeiten (außer auf Wunsch der Frau).
+
+Kündigungsschutz: Während der Schwangerschaft und bis 4 Monate nach der Entbindung besteht ein spezieller Kündigungsschutz.
+
+Mutterschaftsgeld: Anspruch auf Mutterschaftsgeld während der Schutzfristen.
+
+
+
+48. Was regelt der Ausbildungsvertrag?
+
+Antwort:Der Ausbildungsvertrag regelt die Rechte und Pflichten des Auszubildenden und des Ausbilders während der Ausbildung. Er enthält Angaben zur Ausbildungsdauer, Vergütung, Arbeitszeit, Urlaub, Probezeit und den vorgesehenen Ausbildungsinhalten.
+
+
+
+49. Was muss zwingend in einem Ausbildungsvertrag enthalten sein?
+
+Antwort:
+
+Daten des Auszubildenden und Ausbilders.
+
+Beginn und Dauer der Ausbildung.
+
+Ziel der Ausbildung (Ausbildungsberuf).
+
+Dauer der täglichen/ wöchentlichen Arbeitszeit.
+
+Höhe der Vergütung.
+
+Urlaubsanspruch.
+
+Hinweis auf Tarifverträge oder Betriebsvereinbarungen (falls zutreffend).
+
+Probezeit und Kündigungsbedingungen.
+
+
+
+
+
+
+
+
+
+50. Wie lange dauert die Probezeit in einem Ausbildungsvertrag?
+
+Antwort:Die Probezeit in einem Ausbildungsvertrag dauert zwischen 1 und 4 Monate. 
+
+
+
+51. Was sind die Pflichten des Auszubildenden im Ausbildungsvertrag?
+
+Antwort:
+
+Erlernung des Ausbildungsberufs.
+
+Einhaltung der betrieblichen Regeln und Vorschriften.
+
+Pflege des Ausbildungsnachweises (z. B. Berichtsheft).
+
+Korrekte und pünktliche Arbeitsweise.
+
+Mitwirkung an Prüfungen und Weiterbildungen.
+
+Geheimhaltungspflicht
+
+
+
+52. Was sind die Pflichten des Ausbilders im Ausbildungsvertrag?
+
+Antwort:
+
+Vermittlung der Ausbildungsinhalte.
+
+Bereitstellung eines geeigneten Ausbildungsplatzes.
+
+Überwachung und Unterstützung der Ausbildung.
+
+Ausbildungsvergütung zahlen.
+
+Ausbildungsnachweise kontrollieren.
+
+
+
+53. Was passiert, wenn ein Auszubildender seine Pflichten im Ausbildungsvertrag verletzt?
+
+Antwort:Verletzt der Auszubildende seine Pflichten (z. B. unentschuldigte Fehlzeiten), kann dies zu einer Abmahnung oder im schlimmsten Fall zur Kündigung führen, je nach Schwere des Verstoßes und je nach vertraglicher Vereinbarung.
+
+
+
+
+
+
+
+
+
+54. Welche Kündigungsfristen gelten im Ausbildungsverhältnis?
+
+Antwort:Während der Probezeit kann das Ausbildungsverhältnis von jedem Vertragspartner jederzeit ohne Einhaltung einer Kündigungsfrist 
+
+Nach der Probezeit kannst du gemäß § 22 Abs. 2 Nr. 2 BBiG mit einer Kündigungsfrist von vier Wochen dein Ausbildungsverhältnis beenden. Deine Kündigung muss schriftlich und unter Angaben von wichtigen Gründen erfolgen.
+
+
+
+55. Was ist der Unterschied zwischen einem Arbeitsvertrag und einem Ausbildungsvertrag?
+
+Antwort:
+
+Ein Arbeitsvertrag regelt das Arbeitsverhältnis ohne explizite Ausbildungsziele und ist auf eine Beschäftigung ausgerichtet.
+
+Ein Ausbildungsvertrag regelt das Ausbildungsverhältnis mit dem Ziel, einen bestimmten Beruf zu erlernen. Der Vertrag ist auf die Vermittlung von Fähigkeiten und Wissen ausgerichtet.
+
+56. Was passiert, wenn ein Auszubildender die Ausbildung vorzeitig abbrechen möchte?
+
+Antwort:Ein vorzeitiger Abbruch des Ausbildungsverhältnisses ist nur mit gegenseitigem Einverständnis oder bei Vorliegen eines wichtigen Grundes möglich. Die Kündigung muss schriftlich erfolgen und muss sowohl die Gründe als auch die Zustimmung des Arbeitgebers beinhalten.
+
+57. Was ist das magische Dreieck im Projektmanagement
+
+Das magische Dreieck des Projektmanagements beschreibt die drei zentralen Faktoren eines Projekts:
+
+Zeit (Zeitplan)
+
+Kosten (Budget)
+
+Qualität (Leistung/Scope)
+
+Änderungen an einer dieser Größen beeinflussen die anderen. Beispielsweise führt eine Verkürzung der Zeit oft zu höheren Kosten oder geringerer Qualität.
+
+
+
+
+
+
+
+
+
+58. WLAN Sicherheit: 
+
+SSID: Die SSID (Service Set Identifier) ist der Name eines WLANs.
+
+Einen individuellen Namen statt der Standard-SSID wählen (erschwert Angriffe)
+
+SSID verstecken
+
+
+
+WPA2/3: WPA2/WPA3 (Wi-Fi Protected Access) sind Sicherheitsstandards für WLANs
+
+WPA2 (älter, aber noch weit verbreitet) nutzt AES-Verschlüsselung.
+
+WPA3 (moderner, sicherer) bietet besseren Schutz gegen Brute-Force-Angriffe und nutzt SAE statt PSK.
+
+
+
+RADIUS (Remote Authentication Dial-In User Service) ist ein Netzwerkprotokoll zur zentralen Authentifizierung, Autorisierung und Abrechnung (AAA).
+
+Wird oft bei WPA2/WPA3-Enterprise für sichere WLAN-Zugänge genutzt.
+
+Erfordert einen RADIUS-Server zur Verwaltung von Nutzeranmeldungen.
+
+Unterstützt verschiedene Authentifizierungsmethoden (z. B. EAP-TLS mit Zertifikaten).
+
+Vorteil: Höhere Sicherheit durch individuelle Login-Daten statt eines gemeinsamen Passworts.
+
+
+
+PSK (Pre-Shared Key)
+
+Einfach einzurichten (nur ein gemeinsames Passwort nötig).
+
+Geeignet für Heimnetzwerke und kleine Unternehmen.
+
+Weniger sicher: Wenn das Passwort bekannt wird, haben alle Zugriff.
+
+Enterprise (802.1X/RADIUS)
+
+Jeder Nutzer hat eigene Login-Daten → höhere Sicherheit.
+
+Erfordert einen RADIUS-Server → aufwendigere Einrichtung.
+
+Ideal für größere Unternehmen, Universitäten und Behörden.
+
+🔹 Fazit: Für hohe Sicherheit → Enterprise. Für einfache Nutzung → PSK.
+
+
+
+
+
+
+
+59. Der Promiscuous-Modus
+
+Der Promiscuous-Modus ist ein Betriebsmodus einer Netzwerkkarte, bei dem alle Pakete im Netzwerk erfasst werden, nicht nur die, die an die eigene MAC-Adresse adressiert sind.
+
+🔹 Einsatzgebiete:
+
+Netzwerkanalyse (z. B. mit Wireshark)
+
+Intrusion Detection Systems (IDS)
+
+Packet Sniffing & Netzwerkdiagnose
+
+⚠️ Sicherheitsrisiko:
+
+Kann für unerlaubtes Mitschneiden von Daten missbraucht werden.
+
+Wird oft von Angreifern bei Man-in-the-Middle-Angriffen genutzt.
+
+📌 Standardmäßig deaktiviert, kann aber von Admins oder Tools aktiviert werden.
+
+
+
+60.Was ist MFA?
+
+MFA (Multi-Faktor-Authentifizierung) ist eine Sicherheitsmethode, bei der mindestens zwei verschiedene Faktoren zur Anmeldung erforderlich sind
+
+Biometrie – Fingerabdruck, Gesichtserkennung
+
+Besitz – Smartphone, Token, Smartcard
+
+Wissen – Passwort, PIN, Sicherheitsfrage
+
+Beispiel: Login mit Passwort + Einmalcode per SMS oder Authenticator-App.
+
+
+
+61. Was ist eine Top-Level-Domain	
+
+Eine Top-Level-Domain (TLD) ist der letzte Teil einer Internetadresse, der nach dem letzten Punkt erscheint. (com org oder net)
+
+TLDs spielen eine wichtige Rolle im Domain Name System (DNS), das dafür sorgt, dass Benutzer eine Website anhand ihres Domainnamens erreichen können.
+
+
+
+
+
+
+
+
+
+
+
+62. Full und Half Duplex im Netzwerk bedeutet?
+
+Full Duplex bedeutet, dass Daten gleichzeitig in beide Richtungen übertragen werden können (z. B. Telefonieren, beide Parteien sprechen gleichzeitig).
+
+Half Duplex bedeutet, dass Daten nur in eine Richtung zur gleichen Zeit übertragen werden können (z. B. Walkie-Talkies, bei denen immer nur einer spricht).
+
+63. OSI-Schichtenmodell:
+
+Das OSI-Modell (Open Systems Interconnection Model) ist ein theoretisches Konzept, das die Kommunikation in einem Netzwerk in sieben Schichten unterteilt. Jede Schicht hat spezifische Aufgaben, die den Austausch von Daten zwischen Computern ermöglichen. Die Schichten sind:
+
+Schicht 1 - Physikalische Schicht (Physical Layer): Definiert die physische Verbindung zwischen Geräten, z. B. Kabel, Stecker, elektrische Signale.
+
+Schicht 2 - Data Link Layer: Verantwortlich für die fehlerfreie Übertragung von Datenrahmen über das physikalische Medium, z. B. MAC-Adressen, Ethernet.
+
+Schicht 3 - Netzwerkschicht (Network Layer): Bestimmt den besten Weg für die Datenübertragung zwischen Geräten im Netzwerk, z. B. IP-Adressen, Routing.
+
+Schicht 4 - Transportschicht (Transport Layer): Stellt eine zuverlässige Datenübertragung zwischen den Endsystemen sicher, z. B. TCP, UDP.
+
+Schicht 5 - Sitzungsschicht (Session Layer): Verwaltet Sitzungen oder Verbindungen zwischen Anwendungen, z. B. Verbindungsaufbau, -erhaltung und -beendigung.
+
+Schicht 6 - Darstellungsschicht (Presentation Layer): Übersetzt und formatiert Daten für die Anwendung, z. B. Verschlüsselung, Datenkompression.
+
+Schicht 7 - Anwendungsschicht (Application Layer): Bietet Dienste und Protokolle für die Benutzeranwendungen, z. B. HTTP, FTP, E-Mail.
+
+
+
+64. Welche Kabel nimmt man, wenn man 450m zum Gebäude hat?
+
+Für eine Strecke von 450 Metern zum Gebäude sollte man LWL (Lichtwellenleiter, auch Glasfaserkabel genannt) verwenden, da Kupferkabel wie Ethernet (Cat5e, Cat6, etc.) über diese Entfernung nicht zuverlässig funktionieren. (max. 100 m)
+
+LWL (Glasfaser) bietet die folgenden Vorteile:
+
+Sehr hohe Übertragungsgeschwindigkeiten.
+
+Geringe Signalverluste auf langen Strecken.
+
+Unempfindlich gegenüber elektromagnetischen Störungen.
+
+Es gibt zwei Haupttypen von Glasfaserkabeln:
+
+Singlemode-Faser (SMF): Ideal für lange Distanzen, da sie weniger Dämpfung aufweist.
+
+Multimode-Faser (MMF): Geeignet für kürzere Distanzen, allerdings bei 450 Metern könnte es je nach Netzwerkgeschwindigkeit zu Einschränkungen kommen.
+
+
+
+65. Was ist ein SNTP (Simple Network Time Protocol)
+
+SNTP ist eine vereinfachte Version von NTP (Network Time Protocol).
+
+Es wird verwendet, um die Uhrzeit von Geräten in einem Netzwerk zu synchronisieren.
+
+
+
+66. Was ist ein SMTP
+
+SMTP (Simple Mail Transfer Protocol) ist ein Protokoll, das zum Senden und Weiterleiten von E-Mails über Netzwerke verwendet wird. Es wird hauptsächlich für den Versand von E-Mails zwischen Servern genutzt, also zum Verschicken von Nachrichten an den Empfänger.
+
+Hauptfunktionen von SMTP:
+
+Senden von E-Mails: SMTP ermöglicht es E-Mail-Servern, Nachrichten zu senden und an andere Server weiterzuleiten.
+
+Kommunikation zwischen Mailservern: SMTP wird verwendet, um E-Mails von einem Mailserver zu einem anderen zu übertragen.
+
+Wichtige Merkmale:
+
+SMTP funktioniert nur für den Versand, nicht für den Empfang von E-Mails. Zum Empfangen von E-Mails werden andere Protokolle wie POP3 oder IMAP verwendet.
+
+SMTP arbeitet in der Regel auf den Ports 25
+
+
+
+
+
+     67. Die wichtigsten Ports sind:
+
+Port 20/21 – FTP (File Transfer Protocol):
+
+20: Datenübertragung, 21: Steuerung und Verbindung (Dateitransfer).
+
+Port 22 – SSH (Secure Shell):
+
+Sicherer Remote-Zugriff auf Server.
+
+Port 25 – SMTP (Simple Mail Transfer Protocol):
+
+Zum Senden von E-Mails.
+
+Port 53 – DNS (Domain Name System):
+
+Zur Namensauflösung von Domainnamen in IP-Adressen.
+
+Port 80 – HTTP (Hypertext Transfer Protocol):
+
+Unverschlüsselte Übertragung von Webseiten.
+
+Port 110 – POP3 (Post Office Protocol 3):
+
+Zum Abrufen von E-Mails vom Server.
+
+Port 143 – IMAP (Internet Message Access Protocol):
+
+Zum Abrufen von E-Mails, mit erweiterten Funktionen.
+
+Port 443 – HTTPS (Hypertext Transfer Protocol Secure):
+
+Verschlüsselte Übertragung von Webseiten.
+
+Port 3389 – RDP (Remote Desktop Protocol):
+
+Für den Remotezugriff auf Windows-Computer.
+
+Port 161/162 – SNMP (Simple Network Management Protocol):
+
+
+
+Was ist PXE?
+
+PXE (Preboot Execution Environment) ist ein Netzwerkprotokoll, das es einem Computer ermöglicht, sein Betriebssystem über ein Netzwerk zu laden, bevor es von einer lokalen Festplatte oder einem anderen Speichermedium gestartet wird.
+
+Wie es funktioniert:
+
+Beim Starten des Computers wird eine Anfrage an einen PXE-Server gesendet, der über das Netzwerk erreichbar ist.
+
+Der PXE-Server stellt dann eine Boot-Datei zur Verfügung, die den Computer mit einem Betriebssystem versorgt (z. B. für die Installation oder Wiederherstellung des Systems).
+
+
+
+
+
+PXE ist besonders nützlich in großen Netzwerken, da es die zentrale Verwaltung und Bereitstellung von Betriebssystemen und Software vereinfacht, ohne dass jedes Gerät ein lokales Medium wie eine CD, DVD oder Festplatte benötigt.
+
+Einsatzgebiete:
+
+Automatische Installation von Betriebssystemen in einer großen Zahl von Computern (z. B. in Rechenzentren oder bei der Systembereitstellung).
+
+
+
+
+
+Was ist ein IPS?
+
+
+
+Ein IPS (Intrusion Prevention System) ist ein Sicherheitsmechanismus, der dazu dient, unbefugte oder schadhafte Aktivitäten in einem Netzwerk zu erkennen und aktiv zu blockieren, bevor sie Schäden anrichten können.
+
+Funktionen eines IPS:
+
+Erkennung von Angriffen: Das IPS überwacht den Netzwerkverkehr auf Muster, die mit bekannten Bedrohungen wie Viren, Würmern oder DoS (Denial of Service)-Angriffen übereinstimmen.
+
+Blockieren von Bedrohungen: Im Gegensatz zu einem IDS (Intrusion Detection System), das nur Bedrohungen erkennt, kann ein IPS den schädlichen Verkehr aktiv blockieren oder unterbrechen.
+
+Präventive Sicherheitsmaßnahme: Das IPS reagiert in Echtzeit auf Angriffe und verhindert deren Erfolg, indem es den schadhafteren Datenverkehr stoppt, bevor er das Ziel erreicht.
+
+
+
+Topologische Position einer Firewall
+
+
+
+Eine Firewall wird strategisch an verschiedenen Punkten in einem Netzwerk platziert, abhängig vom Schutzbedarf. Die häufigsten topologischen Positionen sind:
+
+Zwischen dem internen Netzwerk und dem Internet (Perimeter-Firewall)
+
+Typischerweise an der Grenze zwischen einem privaten Netzwerk (LAN) und dem öffentlichen Internet (WAN).
+
+Schützt das interne Netzwerk vor externen Bedrohungen.
+
+Innerhalb eines Netzwerks (Interne Segmentierung, Zonen-Firewall)
+
+Trennt verschiedene interne Netzwerksegmente, z. B. zwischen der IT-Abteilung und der Produktion.
+
+Wird häufig in großen Unternehmen oder sicherheitskritischen Umgebungen eingesetzt.
+
+Vor oder hinter speziellen Servern (Host-Firewall oder DMZ-Firewall)
+
+Schützt besonders kritische Server (z. B. Webserver, Datenbankserver) durch eine Demilitarisierte Zone (DMZ).
+
+Ermöglicht kontrollierten Zugriff von außen, während interne Ressourcen geschützt bleiben.
+
+
+
+Logische Anzahl von Firewalls
+
+
+
+Die logische Anzahl von Firewalls hängt von der Sicherheitsarchitektur des Netzwerks ab. In einem einfachen Heimnetzwerk kann eine einzige Firewall (z. B. im Router integriert) ausreichen, während in Unternehmensnetzwerken oft mehrere Firewalls logisch vorhanden sind.
+
+
+
+
+
+
+
+Kleine Netzwerke (z. B. Heimnetz, kleine Büros) → 1 bis 2 Firewalls (z. B. Router-Firewall + Host-Firewall).
+
+Mittelgroße Netzwerke (Unternehmen, Rechenzentren) → 3 bis 5 Firewalls (Perimeter, interne Segmentierung, DMZ, Hosts).
+
+Große Netzwerke (Cloud, Großunternehmen, kritische Infrastruktur) → Mehr als 5 Firewalls (physische, virtuelle, softwarebasierte Kombinationen).
+
+
+
+Integration einer Cloud in ein Firmennetzwerk
+
+
+
+Direkt über das Internet (Public Cloud)
+
+Die einfachste Form: Mitarbeiter greifen über eine gesicherte Internetverbindung auf Cloud-Dienste zu (z. B. Microsoft 365, Google Workspace).
+
+Sicherheit erfolgt durch:
+
+VPN (Virtual Private Network)
+
+SSL/TLS-Verschlüsselung
+
+Zero Trust Network Access (ZTNA)
+
+Einsatz: Geeignet für SaaS-Lösungen oder einfache Cloud-Anwendungen.
+
+
+
+ Cloud als eigene Netzwerkzone (DMZ für Cloud-Dienste)
+
+Cloud-Ressourcen können in einer separaten Netzwerkzone (DMZ) betrieben werden.
+
+Firewall-Regeln sorgen dafür, dass nur autorisierte Systeme Zugriff haben.
+
+Einsatz: Gut für Webserver, Datenbanken oder APIs, die sowohl intern als auch extern genutzt werden.
+
+
+
+
+
+Fazit: Wo kommt die Cloud ins Firmennetzwerk?
+
+
+
+Public Cloud: Direkt über das Internet (z. B. SaaS-Lösungen).
+
+Hybrid Cloud: Über VPN oder SD-WAN, um sichere Verbindungen zu ermöglichen.
+
+Private Cloud: Direkt über MPLS oder dedizierte Leitungen für maximale Sicherheit.
+
+Cloud als eigene Zone: DMZ-Integration für spezifische Cloud-Dienste.
+
+Die beste Lösung hängt von den Anforderungen an Sicherheit, Leistung und Flexibilität ab.
+
+
+
+Warum ist Raid kein Backup? 
+
+
+
+Warum reicht RAID nicht als Backup?
+
+RAID schützt nicht vor versehentlichem Löschen → Wenn eine Datei gelöscht wird, ist sie auf allen RAID-Festplatten weg.
+
+RAID schützt nicht vor Viren oder Ransomware → Schädliche Software kann alle Daten auf dem RAID-Array infizieren.
+
+RAID schützt nicht vor Überspannung oder Hardware-Ausfällen → Wenn der RAID-Controller ausfällt, kann das gesamte Array unbrauchbar werden.
+
+RAID schützt nicht vor Naturkatastrophen oder Diebstahl → Ein Brand oder Einbruch kann alle Festplatten zerstören.
+
+Fazit: RAID + Backup kombinieren
+
+RAID sorgt für Betriebssicherheit und schützt vor Festplattenausfällen.
+
+Ein Backup sichert Daten unabhängig von der RAID-Struktur und sollte extern gespeichert werden.
+
+Deshalb gilt: RAID ist kein Backup, sondern nur ein Schutz gegen Hardware-Ausfälle!
+
+
+
+Das Großvater-Vater-Sohn-Prinzip (GVS-Prinzip)
+
+
+
+Sohn (Tägliche Sicherung) → Das jüngste Backup (z. B. tägliche Sicherungen).
+
+Vater (Wöchentliche Sicherung) → Ein Wochen-Backup wird gespeichert, ältere tägliche Backups können gelöscht werden.
+
+Großvater (Monatliche Sicherung) → Das älteste Backup, das langfristig erhalten bleibt.
+
+📌 Beispiel:
+
+Täglich (Sohn): Jeden Tag wird ein Backup erstellt.
+
+Wöchentlich (Vater): Am Ende jeder Woche wird ein Backup gespeichert und die alten täglichen Backups gelöscht.
+
+Monatlich (Großvater): Am Monatsende wird eine Sicherung aufbewahrt, während ältere Wochen-Backups überschrieben werden.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+75. Unterschiede zwischen einer GbR und GmbH?
+
+
+
+
+
+
+
+76. Synchrone, asynchrone und hybride Verschlüsselung
+
+Bei der synchronen (symmetrischen) Verschlüsselung wird derselbe Schlüssel zum Verschlüsseln und Entschlüsseln verwendet. Sie ist sehr schnell und effizient, hat jedoch das Problem, dass der Schlüssel sicher zwischen Sender und Empfänger ausgetauscht werden muss (z. B. AES, DES).
+
+
+
+Die asynchrone (asymmetrische) Verschlüsselung arbeitet mit einem Schlüsselpaar: einem öffentlichen Schlüssel zum Verschlüsseln und einem privaten Schlüssel zum Entschlüsseln. Dadurch entfällt der direkte Schlüsselaustausch, was die Sicherheit erhöht. Allerdings ist sie rechenintensiver und langsamer (z. B. RSA, ECC).
+
+
+
+Die hybride Verschlüsselung kombiniert beide Ansätze: Ein symmetrischer Schlüssel verschlüsselt die Daten schnell und effizient, während dieser Schlüssel selbst mithilfe der asymmetrischen Verschlüsselung sicher übertragen wird. Dies bietet sowohl Sicherheit als auch Performance (z. B. bei HTTPS).
+
+77. Für was steht SNMP?
+
+SNMP steht für Simple Network Management Protocol.
+
+Es ist ein Netzwerkprotokoll, das zur Überwachung und Verwaltung von Netzwerkgeräten wie Router, Switches, Servern und Druckern verwendet wird.
+
+
+
+78. Was ist MIB
+
+Die MIB (Management Information Base) ist eine Datenbank in der SNMP-Umgebung (Simple Network Management Protocol), die alle verwaltbaren Objekte eines Netzwerkgeräts definiert.
+
+Wenn ein SNMP-Manager (z. B. eine Netzwerküberwachungssoftware) Informationen von einem SNMP-Agenten (z. B. einem Router) anfordert, greift der Agent auf seine MIB zu und liefert die angefragten Werte zurück.
+
+
+
+79. Was ist eine OID
+
+Eine OID (Object Identifier) ist eine eindeutige Identifikationsnummer, die einzelne Objekte in der MIB (Management Information Base) eines SNMP-Systems (Simple Network Management Protocol) beschreibt.
+
+
+
+80. Was machen die Ports 161 und 162 bei snmp
+
+Port 161: Kommunikation vom Manager zum Agenten (Abfragen & Steuerung).
+
+Port 162: Kommunikation vom Agenten zum Manager (Alarme & Benachrichtigungen).
+
+
+
+81. Unterschied vom Modem und einer Fritzbox
+
+Ein Modem (Modulator-Demodulator) wandelt das digitale Signal deines Computers in ein analoges Signal um und umgekehrt, damit es über die Internetleitung (z. B. DSL, Kabel, Glasfaser) übertragen werden kann.
+
+Die FritzBox ist ein Multifunktionsgerät der Firma AVM, das Modem, Router, Switch, WLAN-Access-Point und oft Telefonanlage in einem Gerät vereint.
+
+
+
+Ein Modem verbindet nur mit dem Internet, bietet jedoch keine Netzwerk- und WLAN-Funktionen.
+
+Eine FritzBox kombiniert Modem, Router, WLAN und viele zusätzliche Funktionen in einem Gerät.
+
+
+
+      82. Adern Anzahl eines RJ45 Kabel 
+
+			hat 8 Adern, die in 4 Aderpaaren angeordnet sind.
+
+
+
+83. Geschwindigkeit bei 4 Adern und bei 8 Adern
+
+Adern sind ausreichend für 100 Mbit/s (Fast Ethernet), was für die meisten Heimnetzwerke ausreicht.
+
+8 Adern sind erforderlich, um 1000 Mbit/s (Gigabit Ethernet) zu ermöglichen, was für moderne Netzwerke und schnelle Datenübertragung nötig ist.
+
+
+
+84. Was ist eine VM und welche Unterschiede gibt es?
+
+Eine VM (virtuelle Maschine) ist eine Software-Emulation eines physischen Computers. Sie läuft auf einem Host-System und verhält sich wie ein eigenständiger Computer mit eigenem Betriebssystem, RAM, Prozessor und Speicher. Sie ermöglicht es, mehrere Betriebssysteme auf einem einzigen physischen Computer gleichzeitig auszuführen.
+
+Unterschiede zwischen VMs und Containern liegen hauptsächlich in der Ressourcennutzung und der Isolierung: VMs bieten vollständige Isolation, während Container effizienter sind, aber den Kernel des Host-Betriebssystems teilen.
+
+85. Was ist ein Hypervisor?
+
+Ein Hypervisor ist eine Software, die die Virtualisierung auf einem Computer ermöglicht, indem sie mehrere virtuelle Maschinen (VMs) auf einem physischen Host-System ausführt und verwaltet. Er sorgt dafür, dass die VMs auf den physischen Ressourcen wie CPU, Arbeitsspeicher und Festplatte zugreifen können, ohne sich gegenseitig zu stören.
+
+
+
+Typ 1 Hypervisor (bare-metal):
+
+Direkt auf der Hardware: Dieser Hypervisor läuft direkt auf der physischen Hardware des Hosts, ohne ein Betriebssystem dazwischen.
+
+Typ 2 Hypervisor (hosted):
+
+Läuft auf einem Betriebssystem: Der Hypervisor läuft auf einem bestehenden Betriebssystem des Hosts und nutzt dessen Ressourcen.
+
+86. Was kann ich bei einem Accesspoint mit einem Monitoring überwachen?
+
+
+
+Die Überwachung eines Access Points hilft dabei, Leistungsprobleme, Sicherheitslücken und Netzwerküberlastungen zu erkennen. Ein gutes Monitoring-Tool ermöglicht eine detaillierte Einsicht in die Datenrate, Signalstärke, Anzahl verbundener Geräte und viele andere Metriken, um die Netzwerkleistung zu optimieren.
+
+
+
+     87. Welche Switcharten kennen sie?
+
+Unmanaged Switches sind einfach und für kleine Netzwerke geeignet.
+
+Managed Switches bieten volle Kontrolle und erweiterte Funktionen für größere Netzwerke.
+
+Smart Switches bieten eine Mischung aus einfachen und erweiterten Funktionen.
+
+PoE Switches liefern Strom über Ethernet für Geräte wie Access Points und IP-Kameras.
+
+Layer 2 und Layer 3 Switches unterscheiden sich in der Art der Datenweiterleitung und Routing.
+
+
+
+88. Wie funktioniert ein Ping?
+
+Ein Ping ist ein einfaches Netzwerktool, das verwendet wird, um zu überprüfen, ob ein bestimmtes Ziel (z. B. ein Computer oder Server) im Netzwerk erreichbar ist und wie lange es dauert, eine Nachricht zu senden und zu empfangen. Es basiert auf dem ICMP-Protokoll (Internet Control Message Protocol), das in der Netzwerkschicht des OSI-Modells arbeitet.
+
+
+
+Wenn keine Antwort kommt, zeigt Ping einen Paketverlust an. Dies kann auf Netzwerkprobleme oder ein Blockieren von ICMP-Paketen durch Firewalls hinweisen.
+
+Firewall und Sicherheit:
+
+Einige Firewalls blockieren ICMP-Pakete, was dazu führt, dass die Antwort auf einen Ping-Befehl nicht empfangen wird, selbst wenn das Ziel erreichbar ist.
+
+
+
+89. Was ist ein PoE, PoE+ und PoE-E?
+
+PoE (IEEE 802.3af): Bis zu 15,4 Watt Leistung, ideal für kleinere Geräte wie IP-Telefone und Access Points.
+
+PoE+ (IEEE 802.3at): Bis zu 25,5 Watt Leistung, geeignet für leistungsstärkere Geräte wie größere IP-Kameras oder Access Points mit höherem Energiebedarf.
+
+PoE-E (IEEE 802.3bt): Bis zu 60 Watt (bis zu 100 Watt in bestimmten Varianten), perfekt für Geräte mit sehr hohem Strombedarf wie PTZ-Kameras und sogar Laptops.
+
+
+
+Vorteile von PoE-Technologien:
+
+Vereinfachte Verkabelung:
+
+Es wird nur ein Ethernet-Kabel für sowohl Strom als auch Daten benötigt, was Kabelaufwand und Installationskosten reduziert.
+
+
+
+Zentralisierte Stromversorgung:
+
+Stromversorgung und Netzwerkverbindung können über einen zentralen PoE-Switch bereitgestellt werden, was eine vereinfachte Verwaltung und Fehlerbehebung ermöglicht
+
+
+
+90. Wie werden die Daten in einer Datenbank gespeichert?
+
+In einer Datenbank werden Daten in strukturierten Formaten gespeichert, typischerweise in Tabellen, wenn es sich um relationale Datenbanken handelt. 
+
+1. Relationale Datenbanken:
+
+Tabellen: Daten werden in Tabellen gespeichert, die aus Zeilen (Datensätzen) und Spalten (Felder) bestehen.
+
+Zeile (Datensatz): Eine Zeile repräsentiert einen vollständigen Datensatz (z. B. ein Kunde, ein Produkt).
+
+Spalte (Feld): Eine Spalte enthält einen bestimmten Datentyp (z. B. Name, Alter, Preis).
+
+Primärschlüssel: Eindeutige Kennung für jede Zeile (z. B. Kundennummer).
+
+Beziehungen: Tabellen können miteinander verknüpft werden (z. B. über Fremdschlüssel).
+
+Beispiel: MySQL, PostgreSQL, Oracle.
+
+2. NoSQL-Datenbanken:
+
+Dokumentenorientiert: Daten werden als JSON-ähnliche Dokumente gespeichert (z. B. MongoDB).
+
+Key-Value-Speicher: Einfache Schlüssel-Wert-Paare (z. B. Redis).
+
+Spaltenorientiert: Daten werden spaltenweise gespeichert (z. B. Cassandra).
+
+Graph-Datenbanken: Speichern Knoten und Kanten für Netzwerkstrukturen (z. B. Neo4j).
+
+91. Welche Speichermedien kennst du?
+
+
+
+1. Magnetische Speichermedien:
+
+Festplattenlaufwerk (HDD): Speichert Daten magnetisch auf rotierenden Scheiben, geeignet für große Datenmengen bei moderaten Kosten.
+
+Magnetband: Wird vor allem für Backups und Archivierungen eingesetzt, bietet eine hohe Speicherkapazität zu niedrigen Kosten, jedoch langsamer Zugriff.
+
+
+
+2. Halbleiterbasierte Speichermedien:
+
+Solid State Drive (SSD): Nutzt Flash-Speicher, bietet schnelle Lese- und Schreibgeschwindigkeiten, ideal für Betriebssysteme und Programme.
+
+USB-Sticks: Praktische, tragbare Speicherlösung, ebenfalls basierend auf Flash-Speicher.
+
+Speicherkarten (z. B. SD-Karten, microSD): Häufig in Kameras, Smartphones und anderen mobilen Geräten verwendet.
+
+
+
+3. Optische Speichermedien:
+
+CD (Compact Disc): Bis zu 700 MB Speicher, geeignet für Musik und kleinere Datenmengen.
+
+DVD (Digital Versatile Disc): Bis zu 4,7 GB (Single Layer) oder 8,5 GB (Dual Layer), oft für Filme oder Software.
+
+Blu-ray: Bietet bis zu 25 GB (Single Layer) oder 50 GB (Dual Layer), ideal für HD-Videos.
+
+
+
+4. Netzwerk- und Cloud-Speicher:
+
+NAS (Network Attached Storage): Lokaler Speicher im Netzwerk, ideal für Datensicherung und Freigabe im Heim- oder Firmennetzwerk.
+
+Cloud-Speicher (z. B. Google Drive, OneDrive): Externe Speicherung auf Servern, bietet Flexibilität und Zugriff von überall mit Internetverbindung.
+
+
+
+5. Weitere Speichermedien:
+
+RAM (Random Access Memory): Flüchtiger Speicher, in dem temporäre Daten während der Nutzung gespeichert werden.
+
+ROM (Read-Only Memory): Nichtflüchtiger Speicher, enthält z. B. Firmware (BIOS).
+
+
+
+92. Was sind Kennzahlen für ITSM
+
+1. Service Desk und Incident Management:
+
+Anzahl der Tickets: Gesamtzahl der eingegangenen Serviceanfragen und Störungen.
+
+Erstlösungsrate (First Contact Resolution): Anteil der Anfragen, die direkt beim ersten Kontakt gelöst werden können.
+
+
+
+
+
+Durchschnittliche Bearbeitungszeit: Zeitspanne vom Eingang bis zur Lösung eines Tickets.
+
+Antwortzeit: Zeit, bis ein Ticket erstmals bearbeitet wird.
+
+Ticket-Backlog: Anzahl der offenen Tickets, die noch bearbeitet werden müssen.
+
+Kundenzufriedenheit (Customer Satisfaction, CSAT): Misst die Zufriedenheit der Nutzer mit dem IT-Support.
+
+⏱️ 2. Service Level Management:
+
+Einhaltung von SLAs (Service Level Agreements): Prozentsatz der Tickets, die innerhalb der vereinbarten Zeit gelöst wurden.
+
+MTTR (Mean Time to Repair): Durchschnittliche Zeit zur Behebung eines Problems.
+
+MTBF (Mean Time Between Failures): Durchschnittliche Zeit zwischen zwei Störungen.
+
+Verfügbarkeitsrate: Prozentuale Verfügbarkeit eines Services im definierten Zeitraum.
+
+🔄 3. Change und Problem Management:
+
+Anzahl der Changes: Gesamtzahl der durchgeführten Änderungen.
+
+Erfolgsquote von Changes: Anteil der Changes, die ohne negative Auswirkungen umgesetzt wurden.
+
+Anzahl der Problems (Probleme): Identifizierte grundlegende Ursachen für wiederkehrende Incidents.
+
+Zeit zur Problembehebung: Dauer vom Identifizieren eines Problems bis zur Lösung.
+
+💰 4. Kosten- und Ressourcenmanagement:
+
+Kosten pro Ticket: Durchschnittliche Kosten zur Bearbeitung eines Tickets.
+
+IT-Budgeteinhaltung: Vergleich von geplantem und tatsächlichem Budgetverbrauch.
+
+Nutzung von IT-Ressourcen: Auslastung von Hardware, Software und Personalressourcen.
+
+📊 5. Kontinuierliche Verbesserung:
+
+Anzahl der umgesetzten Verbesserungsvorschläge: Wie viele Optimierungsmaßnahmen wurden realisiert?
+
+Prozess-Effizienz: Vergleich von Aufwand und Nutzen bei IT-Prozessen.
+
+
+
+
+
+93. Was ist das Tiering-Modell?
+
+Das Tiering-Modell (oft auch Storage-Tiering genannt) ist ein Konzept zur Datenverwaltung, bei dem Daten basierend auf ihrer Zugriffshäufigkeit, Wertigkeit oder Leistungserfordernissen auf verschiedene Speicherebenen (Tiers) verteilt werden. Ziel ist es, die Kosten zu optimieren und gleichzeitig hohe Performance zu gewährleisten.
+
+
+
+
+
+94. Was ist das TOTP?
+
+TOTP steht für Time-based One-Time Password und ist ein Verfahren zur Zwei-Faktor-Authentifizierung (2FA). Es erzeugt zeitlich begrenzte Einmalpasswörter, die zusätzlich zum regulären Passwort eingegeben werden müssen.
+
+
+
+Wie funktioniert TOTP?
+
+Schlüsselgenerierung:Beim Einrichten der 2FA generiert der Server einen geheimen Schlüssel (Shared Secret). Dieser wird dem Benutzer meist als QR-Code oder alphanumerischer Code zur Verfügung gestellt.
+
+Speicherung auf dem Gerät:Der Benutzer speichert diesen Schlüssel in einer Authenticator-App wie z. B.:
+
+Google Authenticator
+
+Microsoft Authenticator
+
+Authy
+
+1Password
+
+Passwortgenerierung:Die App verwendet den geheimen Schlüssel und die aktuelle Uhrzeit, um mithilfe eines Hash-Algorithmus (z. B. HMAC-SHA-1) ein 6- bis 8-stelliges Einmalpasswort zu generieren.
+
+Das Passwort ist typischerweise 30 Sekunden gültig.
+
+Nach Ablauf der Zeit wird automatisch ein neues Passwort erstellt.
+
+Überprüfung:Bei der Anmeldung gibt der Benutzer neben seinem regulären Passwort auch das TOTP ein.
+
+Der Server berechnet anhand des geheimen Schlüssels und der aktuellen Zeit ebenfalls das erwartete TOTP.
+
+Stimmen die Passwörter überein, wird der Zugriff gewährt.
+
+
+
+🔄 Vorteile von TOTP:
+
+Sicherheit: Selbst wenn das reguläre Passwort kompromittiert wird, benötigt der Angreifer auch den Zugriff auf das Gerät mit dem TOTP-Generator.
+
+Offline-Funktion: Da die App nur die Zeit benötigt, ist keine Internetverbindung erforderlich.
+
+Einfachheit: Viele kostenlose Authenticator-Apps verfügbar.
+
+
+
+95. Was ist ein Active-Directory?
+
+Active Directory (AD) ist ein Verzeichnisdienst von Microsoft, der in Windows-Netzwerken genutzt wird, um Benutzer, Computer, Gruppen, Anwendungen und andere Ressourcen zentral zu verwalten. Er ermöglicht es Unternehmen, die Sicherheit, Zugriffsrechte und Richtlinien für alle Geräte und Nutzer im Netzwerk zu steuern.
+
+
+
+96. Wie funktioniert Active Directory?
+
+Active Directory basiert auf einer hierarchischen Struktur, die aus folgenden Komponenten besteht:
+
+Domäne:
+
+Die Domäne ist die Kerneinheit im AD.
+
+Sie umfasst Benutzerkonten, Computer, Gruppen und Ressourcen mit gemeinsamen Sicherheits- und Verwaltungsrichtlinien.
+
+Benutzer melden sich bei der Domäne an, um auf Netzwerkressourcen zuzugreifen.
+
+Organisations-einheiten (OUs):
+
+OUs dienen der logischen Strukturierung innerhalb der Domäne.
+
+Sie helfen dabei, Objekte (Benutzer, Computer, Gruppen) zu gruppieren und Richtlinien gezielt anzuwenden.
+
+Objekte:
+
+Jedes Element im Netzwerk ist ein Objekt im AD, z. B.:
+
+Benutzer: Kontoinformationen, Profile, Berechtigungen.
+
+Computer: Geräteverwaltung, Softwareverteilung.
+
+Gruppen: Bündelung von Benutzern zur einfacheren Rechtevergabe.
+
+Ressourcen: Drucker, Server, Dateien.
+
+Domain Controller (DC):
+
+Ein Server, der die Active Directory-Datenbank hostet und die Authentifizierung sowie Autorisierung im Netzwerk übernimmt.
+
+Verwaltet Benutzeranmeldungen und Sicherheitsrichtlinien.
+
+
+
+    97. Anwendungsbeispiele von AD?
+
+Unternehmen: Verwaltung von Mitarbeiterkonten, Gruppenrichtlinien, Rechtevergabe und Netzwerkressourcen.
+
+Schulen: Zentrale Verwaltung von Schüler- und Lehrerkonten sowie Computerpools.
+
+ITSM (IT Service Management): Automatisierung von Benutzer-Provisionierung, Passwort-Reset-Prozessen und Self-Service-Portalen.
+
+
+
+Zentrale Verwaltung: Einheitliche Steuerung aller Netzwerkressourcen.
+
+Sicherheit: Strikte Richtlinienverwaltung und Zugriffskontrollen.
+
+Skalierbarkeit: Für kleine bis große Unternehmensnetzwerke geeignet.
+
+
+
+98. Auf welcher OSI-Schicht befindet sich die AD?
+
+Active Directory agiert hauptsächlich auf der Anwendungsschicht (Schicht 7) des OSI-Modells, da es auf Anwendungsprotokolle wie LDAP, Kerberos und DNS angewiesen ist.
+
+Die tatsächliche Kommunikation im Netzwerk erfolgt jedoch durch unterliegende Schichten, insbesondere durch TCP/IP (Schicht 4) und physische Verbindungen (Schicht 1 und 2).
+
+
+
+99. Kennst du ein Gerät auf Layer 2?
+
+Switch
+
+
+
+100. Auf welchem Layer arbeitet eine Firewall?
+
+
+
+Layer 3 (Vermittlungsschicht):
+
+Packet Filter Firewall:
+
+Prüft IP-Adressen, Protokolle (z. B. ICMP, TCP, UDP) und Ports.
+
+Arbeitet wie eine Zugangskontrollliste (ACL).
+
+Beispielregel: Blockiere alle eingehenden Verbindungen auf Port 22 (SSH).
+
+Layer 4 (Transportschicht):
+
+Stateful Inspection Firewall:
+
+Verfolgt den Status aktiver Verbindungen.
+
+Entscheidet basierend auf dem Verbindungsstatus, ob ein Paket erlaubt oder verworfen wird.
+
+Beispiel: Erlaubt nur Antworten auf ausgehende Anfragen (z. B. Webtraffic).
+
+Layer 7 (Anwendungsschicht):
+
+Application Layer Firewall:
+
+Analysiert den Datenverkehr auf Anwendungsebene.
+
+
+
+Erkennt und blockiert bösartige Inhalte oder spezifische Anwendungen.
+
+Beispiel: Web Application Firewalls (WAF) können SQL-Injection-Angriffe auf Webserver verhindern.
+
+Layer 3 bis 7 (Next-Generation Firewall):
+
+NGFW (Next-Generation Firewall):
+
+Kombiniert klassische Firewall-Funktionen mit tiefgehender Paketinspektion (DPI) und Intrusion Prevention Systemen (IPS).
+
+Kann Anwendungsverhalten analysieren und Benutzer-basierte Regeln anwenden.
+
+
+
+
+
+101. Welche Arten von Projektmanagement gibt es
+
+Es gibt im Wesentlichen drei Hauptarten des Projektmanagements: klassisches, agiles und hybrides Projektmanagement. Während klassische Ansätze (z. B. Wasserfall) auf detaillierter Planung und linearen Abläufen basieren, setzen agile Methoden (z. B. Scrum, Kanban) auf Flexibilität und iterative Prozesse. Hybride Modelle verbinden das Beste aus beiden Welten. 
+
+1. Klassisches Projektmanagement
+
+Fokus liegt auf einer detaillierten Planung, Budgetierung und linearen Phasenabwicklung.
+
+ Wasserfall-Methode: Sequenzielle Projektphasen, ideal für klare Anforderungen.
+
+V-Modell: Standardisiertes Modell, oft in der Softwareentwicklung mit direkter Testzuordnung.
+
+PRINCE2: Ein strukturiertes, rollenbasiertes Rahmenwerk. 
+
+2. Agiles ProjektmanagementFokus auf dynamische Anpassung, kurze Feedback-Zyklen und Selbstorganisation. 
+
+Scrum: Strukturierte agile Methode mit Sprints und klaren Rollen.
+
+Kanban: Visualisierung des Arbeitsflusses zur kontinuierlichen Verbesserung.
+
+Lean Management: Maximierung von Mehrwert durch Vermeidung von Verschwendung. 
+
+3. Hybrides ProjektmanagementKombination aus klassischen Planungselementen und agilen Umsetzungsmethoden. 
+
+Beispiel: Ein Projekt wird in der Übersicht wie im Wasserfall geplant, aber die Umsetzung erfolgt agilen Prinzipien folgend (z. B. Scrumban). 
+
+
+
+102. Erkläre TLS Verschlüsselung
+
+TLS (Transport Layer Security) ist das Standard-Sicherheitsprotokoll zur Verschlüsselung der Datenübertragung im Internet, oft erkennbar am „s“ in https://. Es schützt E-Mails, Webseiten und Chats vor dem Mitlesen (Vertraulichkeit) und Manipulieren (Integrität) durch Dritte. Zudem authentifiziert TLS den Server mittels Zertifikaten, um Identitätsdiebstahl zu verhindern. 
+
+Nachfolger von SSL: TLS ist die moderne, sichere Weiterentwicklung des veralteten Secure Sockets Layer (SSL).
+
+Funktionsweise: Beim sogenannten "TLS-Handshake" tauschen Browser (Client) und Server Zertifikate aus und vereinbaren geheime Schlüssel für die Sitzung.
+
+Verschlüsselung: Es werden asymmetrische Verfahren für den Schlüsselaustausch und symmetrische Verfahren für die eigentliche Datenübertragung genutzt.
+
+
+
+
+
+Sicherheit: Aktuelle Versionen (TLS 1.2, 1.3) garantieren, dass Daten nicht von Dritten entschlüsselt werden können, auch wenn sie abgefangen werden.
+
+Anwendungsgebiete: Neben HTTPS (Web) wird TLS für E-Mail (IMAP/SMTP/POP3) und VPNs genutzt. 
+
+
+
+103. Aus welchen Organen besteht eine AG?
+
+Die drei Organe der AG im Detail:
+
+Vorstand:
+
+Aufgaben: Leitet das Unternehmen eigenverantwortlich, vertritt es nach außen und entwickelt die Geschäftsstrategie.
+
+Zusammensetzung: Kann aus einer oder mehreren Personen bestehen.
+
+Bestellung: Wird vom Aufsichtsrat bestellt und entlassen.
+
+Aufsichtsrat:
+
+Aufgaben: Überwacht und kontrolliert den Vorstand, bestellt und entlässt dessen Mitglieder, prüft Jahresabschluss und Bilanz.
+
+Zusammensetzung: Muss mindestens drei Mitglieder haben.
+
+Bestellung: Wird von der Hauptversammlung gewählt.
+
+Hauptversammlung:
+
+Aufgaben: Oberstes Beschlussorgan, besteht aus allen Aktionären; trifft Entscheidungen über Satzungsänderungen, Kapitalmaßnahmen, Gewinnverwendung, Entlastung von Vorstand und Aufsichtsrat sowie die Wahl des Aufsichtsrats.
+
+Zusammensetzung: Alle Aktionäre, deren Stimmrechte sich nach ihren Aktienanteilen richten. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+104. Arten von VPNs (VPN‑Topologien)
+
+1. Remote‑Access‑VPN
+
+Einzelne Nutzer verbinden sich von außen ins Firmennetz.
+
+Beispiel: Homeoffice → Firmenserver
+
+
+
+2. Site‑to‑Site‑VPN (Standort‑VPN)
+
+Zwei Firmennetze werden dauerhaft verbunden.
+
+Beispiel: Niederlassung ↔ Hauptsitz
+
+Unterarten:
+
+Intranet‑VPN: interne Standorte verbinden
+
+Extranet‑VPN: Partnerfirmen einbinden
+
+
+
+3. Client‑to‑Site‑VPN (User‑VPN)
+
+Typisches Nutzerszenario: VPN‑Client → Firmen-VPN-Gateway.
+
+
+
+4. Consumer‑VPN (Persönliche VPN‑Dienste)
+
+Wird genutzt für:
+
+✔ Privatsphäre im Netz
+
+✔ Geoblocking umgehen
+
+✔ Schutz in öffentlichen WLANs
+
+
+
+105. VPN Protokolle
+
+Hier ist ein Überblick über die gängigsten VPN-Protokolle:
+
+WireGuard: Das modernste Protokoll, das hohe Geschwindigkeit, Sicherheit und einfache Handhabung bietet. Es wird mittlerweile als Industriestandard betrachtet.
+
+OpenVPN: Ein etablierter Open-Source-Standard, der für seine hohe Sicherheit (AES-256-Verschlüsselung) und Konfigurierbarkeit bekannt ist.
+
+IKEv2/IPsec: Schnell und stabil, besonders gut geeignet für mobile Geräte, da es problemlos zwischen WLAN und Mobilfunk wechseln kann.
+
+
+
+
+
+Lightway: Von ExpressVPN entwickeltes Protokoll, das auf Geschwindigkeit und Leistung optimiert ist.
+
+SSTP: Wird von Microsoft entwickelt und funktioniert gut beim Umgehen von Firewalls.
+
+
+
+106. Funktion VPN
+
+Ein VPN (Virtual Private Network) erstellt einen verschlüsselten „Tunnel“ zwischen Ihrem Gerät und einem privaten VPN-Server, wodurch Ihre IP-Adresse maskiert und der Datenverkehr vor Dritten geschützt wird. Es erhöht die Sicherheit in öffentlichen WLANs, ermöglicht den Zugriff auf regionale Inhalte (Geoblocking) und anonymisiert Online-Aktivitäten. 
+
+
+
+107. 10 Wichtige Dinge über Scripte für Fachinformatiker
+
+ Skripte automatisieren wiederkehrende Aufgaben
+
+Egal ob Linux, Windows oder Netzwerkgeräte – Skripte erledigen:
+
+Backups
+
+Benutzerverwaltung
+
+Log-Analysen
+
+Deployments\ → Du sparst Zeit und vermeidest Fehler.
+
+
+
+Skripte sind nicht dasselbe wie Programme
+
+Skripte:
+
+werden interpretiert (bash, PowerShell, Python)
+
+sind oft kürzer
+
+werden für Automatisierung genutzt
+
+Programme:
+
+müssen kompiliert werden
+
+sind meist komplexer
+
+dienen zur Softwareentwicklung
+
+
+
+
+
+
+
+
+
+
+
+Die wichtigsten Skriptsprachen kennen
+
+Für Fachinformatiker sind besonders wichtig:
+
+Bash (Linux/Unix)
+
+PowerShell (Windows)
+
+Python (überall, sehr mächtig)
+
+Batch (für ältere Systeme, Legacy)
+
+Du musst nicht alle perfekt können, aber Grundwissen ist Pflicht.
+
+
+
+Variablen und Datentypen verstehen
+
+Jedes Skript nutzt Variablen, z. B.:
+
+name="Alex"
+
+echo "Hallo $name"
+
+Wichtig: Manche Skriptsprachen sind typisiert, andere nicht.
+
+
+
+Kontrollstrukturen sind dein Werkzeugkasten
+
+Ohne if, loop, case geht nichts:
+
+if/else (Entscheidungen)
+
+for/while loops (Wiederholungen)
+
+case/switch (Mehrfachauswahl)
+
+Beispiel PowerShell:
+
+foreach ($user in $users) {
+
+    Write-Output $user
+
+}
+
+Skripte müssen sicher geschrieben werden
+
+Wichtige Punkte:
+
+Eingaben validieren
+
+Rechte minimieren
+
+Keine Passwörter im Klartext speichern
+
+try/catch benutzen
+
+Logs schreiben
+
+Gerade in Unternehmen extrem wichtig!
+
+
+
+
+
+Dateisystem- und Prozessautomatisierung gehört zum Alltag
+
+Skripte verwalten:
+
+Dateien kopieren
+
+Ordner erstellen
+
+Prozesse starten/stoppen
+
+Dienste überwachen
+
+In Prüfungssituationen oft gefragt.
+
+
+
+Skripte müssen dokumentiert werden
+
+Ein Skript ohne Kommentare = später unbrauchbar.
+
+Besser:
+
+# Dieses Skript prüft Logdateien auf Fehler
+
+``
+
+Gute Skripte lesen sich wie ein Kochrezept:
+
+Was macht es?
+
+Welche Parameter?
+
+Welche Voraussetzungen?
+
+
+
+Fehlerbehandlung (Error Handling)
+
+Beispiel in PowerShell:
+
+try {
+
+    Get-Content "datei.txt"
+
+}
+
+catch {
+
+    Write-Output "Datei nicht gefunden!"
+
+}
+
+``
+
+Ohne Fehlerbehandlung bricht ein Skript im schlimmsten Fall ganze Prozesse ab.
+
+
+
+
+
+
+
+Versionierung & Struktur
+
+Auch Skripte gehören in Versionierung, z. B.:
+
+Git
+
+GitHub
+
+GitLab
+
+Azure DevOps
+
+Außerdem wichtig:
+
+klare Ordnerstrukturen
+
+Namenskonventionen
+
+modulare Skripte
+
+Das spart Zeit im Team und macht deine Arbeit professionell.
+
+
+
+108. Wichtige Lizenzarten und -modelle in der IT:
+
+Proprietäre Lizenz: Restriktive Nutzung, Code ist nicht offen, meist kostenpflichtig (z.B. Microsoft Office).
+
+Open-Source-Lizenz (OSL): Quellcode ist frei zugänglich, Nutzung, Änderung und Weitergabe sind erlaubt (z.B. GPL, Apache).
+
+Freeware: Kostenlos nutzbare Software, aber nicht zwingend Open Source.
+
+Public Domain: Gemeinfrei; der Urheber verzichtet auf Rechte, uneingeschränkte Nutzung.
+
+Abonnementlizenz (Subscription): Zeitlich begrenzte Nutzung gegen regelmäßige Gebühr, z.B. SaaS (Software as a Service).
+
+Unbefristete Lizenz (Perpetual): Einmaliger Kauf, dauerhaftes Nutzungsrecht.
+
+Einzelplatzlizenz (Single User): Nutzung beschränkt auf einen Benutzer oder ein Gerät.
+
+Volumenlizenz/Volumenvertrag: Lizenzierung einer festen Anzahl von Installationen für Unternehmen.
+
+Concurrent User (Floating License): Eine begrenzte Anzahl von Nutzern kann gleichzeitig auf die Software zugreifen.
+
+Named User: Eine spezifische Person wird lizenziert, die Software zu nutzen.
+
+Campuslizenz: Unbeschränkte Nutzung innerhalb einer Institution/Universität.
+
+Entwicklerlizenz (Developer): Spezielle Lizenz für die Erstellung von Software. 
+
+
+

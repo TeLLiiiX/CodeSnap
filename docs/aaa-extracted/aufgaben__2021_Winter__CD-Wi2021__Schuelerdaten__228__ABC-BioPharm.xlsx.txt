@@ -1,0 +1,19 @@
+
+
+### Tabelle1
+
+									
+Nr.	Produkt	verkaufte Einheiten in Stück	Verkaufspreis je Stück (netto)	Umsatz in Euro	Umsatz-anteil in %	A-Gut (in Prozent)	B-Gut (in Prozent)	C-Gut (in Prozent)	
+1	Ginkobil Filmtabletten 120 mg	402,000.00	 67.20 € 						
+2	Nasen-Spray	1,750,000.00	 2.01 € 						
+3	Tovedeso Retardtabletten 3,5 mg	541,200.00	 4.20 € 						
+4	Diclo-ratiopharm Schmerztabletten	1,290,000.00	 7.22 € 						
+5	Vitamin B-Komplex, 120 Tabletten	745,000.00	 27.34 € 						
+6	IBU-Lystin-ratiopharm	350,247.00	 16.72 € 						
+7	Paracetamol-Tabletten, 500 mg, 20 Tabletten	925,050.00	 2.51 € 						
+8	IBU-ratiopharm direkt, 400 mg	922,100.00	 7.52 € 						
+9	Pantoprazol, 14 Tabletten	512,200.00	 8.32 € 						
+10	Laxans ratiopharm, 7,5 mg	402,321.00	 16.78 € 						
+11	ratiopharm Schmerzgel, 50 gr.	1,920,278.00	 5.80 € 						
+12	Ratiopyrian, Schmerztabletten	820,045.00	 3.18 € 						
+			Summe:						

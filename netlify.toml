@@ -1,0 +1,30 @@
+# Online stellen (Netlify):
+# 1) Site → Environment variables: VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY (für Live-Duell; beim Build eingebettet)
+# 2) Optional: VITE_SITE_URL=https://deine-site.netlify.app für korrekte og:image-URLs im HTML-Build
+# 3) Nach dem ersten Deploy: gleiche Live-URL in QR-/Einladungslinks (window.location.origin)
+#
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Vite: hashed filenames – aggressives Caching für Live-Deploy (kleiner Initial-Download bei Updates)
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

@@ -1,0 +1,98 @@
+
+
+Bestellhinweise
+TypBestell-Nr.
+Zubehör
+WLAN Access Point Compact IEEE802.11 g/bWLANAP0C
+Aufschraubbare Demo Whip Antenne 2 dBi im
+Lieferumfang enthalten
+WLAN Client IEEE802.11 g/bWLANCL00
+Standard-DipolantenneWLANANT55
+Whipantenne 2,4 GHz@4 dBi
+HochleistungsantenneWLANANT90
+Stabantenne 2,4 GHz@9 dBi m. 1,5 m Kabel
+Hutschienen-Schaltnetzteil 230VAC/24VDCPS24V03AA
+l
+l
+l
+l
+IEEE 802.11g/b 54 Mbps Wireless Netzwerk
+Schnelle Übergabe bei Roaming der Clients
+Wireless-Client-Isolation
+Konfigurierbar über Webinterface und Windows-Software
+Upgrade-fähige Firmware über Netzwerkverbindung
+Metallgehäuse und Normschienenmontage
+Aufschraubbare Demo Whip Antenne 2 dBi im Lieferumfang
+enthalten
+l
+l
+l
+Der  Wachendorff  Wireless  Access  Point  WLANAP0C  bietet  einen
+drahtlosen Zugang zu Ethernet-Netzwerken nach IEEE 802.11g/b in
+industrieller Ausführung. Robust durch Metallgehäuse, muss das Gerät
+nur  auf  Normschiene  aufgeschnappt  werden  und  ist  mit  24  VDC
+Versorgung sofort betriebsbereit. Die frontseitigen LEDs informieren
+auf einen Blick über alle wichtigen Betriebszustände oder eventuelle
+Störungen.  Inbetriebnahme  und  Parametrierung  des  Gerätes  sind
+sowohl über Webinterface als auch über die mitgelieferte Windows-
+Software sehr einfach.
+Das Gerät arbeitet auf der weltweit lizenzfreien 2,4 GHz Frequenz mit
+einer Reichweite von bis zu 300 m. MitDatendurchsatz
+ist  es  ist  eine  ideale  und  kostengünstige  Lösung  für  eine  drahtlose
+Ethernetverbindung  in  wirklich  allen  Bereichen  der  Prozess-  und
+Automatisierungstechnik.
+2 + 8 MB(2 MB für Bootloader),
+32 MB SDRAM,  2 KByte
+hardwareseitig eingebauter
+Nach   IEEE802.3   Norm
+max. 54 Mbps
+32-Bit CPU, 150 MHz RISC Prozessor mit MMU,
+Flash-Speicher
+EEPROM,
+Watch-Dog.
+,   1x   RJ-45   Buchse,   10/100   Mbps
+Datendurchsatzrate mit automatischer Erkennung, Auto MDI/MDI-X.
+Nach IEEE802.11g/b Norm, Mini-PCI Steckplatz (für Wireless Module),
+64-Bit/128-Bit   WEP   Datenverschlüsselung,   WPA/WPA2-PSK
+kompatibel (Unterstützt TKIP/AES Verschlüsselung).
+Modulationsverfahren: CCK, DQPSK, DBPSK, OFDM (11g)
+Sendeleistung 11b: 15 dBm, 11g: 14 dBm,
+Empfängerempfindlichkeit: -66 dBm@54 Mbps, -80 dBm@11 Mbps,
+54   Mbps   (max.)   Übertragungsrate   mit   Auto-Fallback,   bei   einer
+Übertragungsreichweite von bis zu 300 m.
+Topologie: Infrastruktur, Ad-Hoc
+Antennenstecker: invertierter SMA
+Der  WLAN  Access  Point  ist  speziell  für  den  industriellen  Einsatz
+entwickelt und getestet worden. Die Kombination mit nichtindustriellen
+WLAN-USB Sticks wird nicht empfohlen.
+9 VDC bis 48 VDC, max. 4,5 W Leistungs-
+aufnahme (bei Sendebetrieb)
+System
+Ethernet
+WLAN
+Spannungsversorgung:
+Temperaturbereiche:
+Abmessungen (BxHxT):
+Software und Konfiguration:
+Unterstützte Protokolle:
+Betriebstemperatur:  0 °C bis +65 °C,
+Lagertemperatur : -40 °C bis +85 °C
+45mmx91mmx80mm
+Webinterface / Windows-Programm
+ICMP, IP, TCP, UDP, DHCP Client,
+DNS, SNMP, HTTP,
+Telnet,
+SMTP, SNTP
+Copyright by Wachendorff Prozesstechnik GmbH & Co. KG. Alle Angaben ohne Gewähr, Irrtümer und Änderungen vorbehalten.
+Der Inhalt des Dokuments ist Inhalt einer wiederkehrenden Revision; die jeweils aktuelle Version finden Sie auf unserer Homepage. Datum: 19.12.2012
+Wireless Access Point 802.11g/b WLANAP0C
+Wachendorff Prozesstechnik GmbH & Co. KG
+Industriestrasse 7
+D-65366 Geisenheim
+Tel.: +49 (0) 67 22 / 99 65 - 20
+Fax: +49 (0) 67 22 / 99 65 - 78
+www.wachendorff-prozesstechnik.de
+WLANAP0C
+Abmessungen in mm
+45,4
+90,6

@@ -1,0 +1,40 @@
+
+
+### Tabelle1
+
+	Kundeneinteilung							
+	"Kunden-
+klasse"	"          kumulierter Umsatzanteil in % 
+               von                           bis"						
+	A	0%	75%					
+	B	>75%	90%					
+	C	>90%	100%					
+								
+Rang	Kunden-Nr.	Name	Umsatz 2020			ABC-Klasse		
+	8379	Haidelberg DM AG	23,540.00 €					
+	8380	Dachs GmbH & Co. KG	21,980.00 €					
+	8381	Kercher SE & Co. KG	32,450.00 €					
+	8382	Zappelin GmbH	265,833.00 €					
+	8383	Michalin OHG	470,000.00 €					
+	8384	Bächtle e.K.	16,200.00 €					
+	8385	Stahl AG & Co. KG	56,376.00 €					
+	8386	Dörr Systems AG	710,050.00 €					
+	8387	Hausbau AB	54,211.00 €					
+	8388	Male GmbH	44,780.00 €					
+	8389	Wirth AG	23,900.00 €					
+	8390	Barsch GmbH	822,555.00 €					
+	8391	Weiss Beteiligungs GmbH	78,932.00 €					
+	8392	SEP SE	12,547.00 €					
+	8393	Seemens AG	108,943.00 €					
+	8394	Perscho KG	121,000.00 €					
+	8395	Miller GmbH & Co. KG	10,940.00 €					
+	8396	MEN SE	76,394.00 €					
+	8397	BOSF SE	22,405.00 €					
+	8398	Shall Deutschland GmbH	45,987.00 €					
+	8399	TOI AG	65,871.00 €					
+								
+								
+								
+								
+								
+								

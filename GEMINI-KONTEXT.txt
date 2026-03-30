@@ -1,0 +1,255 @@
+================================================================================
+IHK LERNAPP – KONTEXT FÜR WEITERENTWICKLUNG (z. B. Gemini, andere KI, Team)
+Stand: März 2026
+================================================================================
+
+PROJEKT KURZ
+------------
+Lokale Browser-Lern-App (React 18, Vite 5, React Router, PWA mit vite-plugin-pwa).
+Daten primär in IndexedDB (Paket idb). Kein zentrales Backend für Kern-Daten.
+Inhalt: Karteikarten, Lernmodi, Prüfungsmodus, Statistik, Gamification, Quests, u. a.
+
+================================================================================
+EINGEBAUTE / GEÄNDERTE FEATURES (DETAIL)
+================================================================================
+
+1) SPEICHERN & LADEN – NUTZERRÜCKMELDUNG
+---------------------------------------
+- saveState() liefert Promise<boolean> (true nur bei erfolgreichem Schreiben).
+- AppStore: persistNotice = null | 'save-failed' | 'load-fallback'
+  - Nach debounced Save, Flush und initialem Merge-Schreiben: bei !ok → save-failed
+  - Load mit Timeout/Fehler → load-fallback + frischer Default-State
+- StorageNoticeBanner: Hinweis oben, Link zu /einstellungen, Button „Verstanden“
+- App.jsx: Banner an persistNotice / dismissPersistNotice gebunden
+- notifyPersistSaveFailed() im Store: für explizite Schreibversuche (Import, Wipe),
+  damit Banner wieder erscheint auch nach vorherigem Dismiss
+- Einstellungen: bei fehlgeschlagenem Speichern nach Import oder Reset → Banner
+  statt alert; bei ungültiger JSON → Inline-Fehlermeldung unter Savegame-Sektion
+
+Relevante Dateien:
+  src/lib/db/indexedDB.js
+  src/context/AppStore.jsx
+  src/components/StorageNoticeBanner.jsx
+  src/components/StorageNoticeBanner.css
+  src/App.jsx
+  src/pages/Einstellungen.jsx
+  src/pages/Einstellungen.css (Klasse einstellungen__inline-msg--error)
+
+
+2) TESTS (VITEST + PLAYWRIGHT SMOKE)
+------------------------------------
+- vitest + vitest.config.js (environment: node, src/**/*.test.js)
+- npm run test
+- Playwright: playwright.config.js, e2e/smoke.spec.js — npm run test:e2e
+  (Smoke: Navigation + Flash korrekt (SRS „Gut“) + Flash falsch (Intervall 1 Min, Tutorial
+  überspringen); startet Vite auf
+  127.0.0.1:5173; Chromium via npx playwright install chromium)
+- npm run check enthält bewusst nur validate + lint + Vitest + build (kein E2E)
+- Erste Vitest-Tests u. a.:
+  - gradeCardAnswer (verschiedene Kartentypen)
+  - shuffleMcDisplay (buildMcOptionPermutation, permuteMcOptions)
+  - buildLernenDeck (Due/Weak/State, Zone-Filter, fehlende IDs)
+
+Dateien:
+  playwright.config.js
+  e2e/smoke.spec.js
+  vitest.config.js
+  src/lib/study/gradeCardAnswer.test.js
+  src/lib/study/shuffleMcDisplay.test.js
+  src/lib/lernen/buildLernenDeck.test.js
+  package.json (scripts)
+
+
+3) CI (GITHUB ACTIONS)
+----------------------
+- .github/workflows/ci.yml: push/PR auf main|master → npm ci, Playwright Chromium
+  (--with-deps), npm run check, npm run test:e2e (CI=true: kein reuseExistingServer).
+- Repo auf GitHub pushen, dann wird die Pipeline automatisch ausgeführt.
+
+
+4) NETLIFY
+----------
+- netlify.toml: Build publish dist, SPA-Redirect /* → index.html
+- Security-Header für /*:
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+- Kein strenges Content-Security-Policy in toml (Inline-Styles u. a.)
+
+
+5) OPEN GRAPH / LINK-VORSCHAU
+------------------------------
+- Vite-Plugin in vite.config.js (og-image-inject):
+  Beim Build werden og:image und twitter:image auf {Basis-URL}/pwa-512.svg gesetzt
+  und twitter:card auf summary_large_image, wenn gesetzt:
+  - URL oder DEPLOY_PRIME_URL (Netlify Build)
+  - oder VITE_SITE_URL
+  Lokal ohne diese Variablen: keine zusätzlichen OG-Meta-Tags im Output.
+
+
+6) CODE-QUALITÄT / ESLINT
+-------------------------
+- eslint-plugin-jsx-a11y (flatConfigs.recommended) für src/**/*.{js,jsx}; autofocus
+  durch programmatischen Fokus / document-keydown für Tutorial-Dialog ersetzt wo nötig
+- getHighlightedMapNodeIds nach src/lib/ihk/lernenMindmapHighlight.js ausgelagert
+  (LernenMindmapBackdrop + LernenHubMindmap importieren von dort)
+- useMemo-Stabilität: Mindmap-Backdrop nodes, StrategicCommandMap nodes,
+  Lernen/LernenHubPage buildLernenDeck-Dependencies, CardRenderer (MC/Order)
+- eslint.config.js: react-refresh/only-export-components aus für
+  src/context/** und src/main.jsx
+- lint umfasst: src, vite.config.js, vitest.config.js
+- Test-Dateien: Vitest-Globals in ESLint
+
+
+7) SONSTIGES PROJEKTVERHALTEN (KURZ)
+------------------------------------
+- Lernen: Kartenreihenfolge der Session nicht global gemischt (Nutzer-Feedback);
+  Multiple-Choice-Optionen können gemischt dargestellt werden.
+
+8) LERNPLAN & INHALTSAUSBAU
+---------------------------
+- Hub (Home): Abschnitt „Dein Plan“ mit Links (fällig, Schwächen, Prüfungsmodus,
+  Prüfungsbank BW & IHK, AP Schwerpunkte BW, AAA-Lernpaket, Statistik, Teil2-PDFs, Backup).
+- npm run report:cards – Karten pro Thema, markiert Blöcke unter Zielgröße (55).
+- VORBEREITUNG-AP-IHK-FRANKEN.txt – Prüfungsstrategie AP1/AP2/WiSo.
+- Standard-Bank: IHK-Themen + Prüfungsbank + AAA-Lernpaket (siehe 11)); Gesamtzahl
+  in src/data/defaultCardCount.js muss mit ALL_DEFAULT_CARDS.length übereinstimmen
+  (npm run validate:masterclass).
+
+9) BUNDLE, STATE-VERSION, DOKU (Stand Erweiterung)
+---------------------------------------------------
+- Standard-Karten: dynamischer Import (loadDefaultCards.js), eigener Chunk; leichte
+  Kartenanzahl in src/data/defaultCardCount.js (Sync mit Bank: validate:masterclass).
+- APP_STATE_VERSION in src/lib/db/appStateVersion.js; Merge-Logik für IDB-Laden in
+  src/lib/db/mergePersistedAppState.js (Tests: mergePersistedAppState.test.js).
+- IndexedDB kompakt: saveState strippt Masterbank-Karten (deckId quest-ihk-master-bank);
+  nur CSV-/Custom-Quest-Karten + meta.cardStorage compact-v1; Hydration beim Laden in
+  cardPersistence.js; Legacy-Volle-Speicherung wird einmalig neu weggeschrieben.
+- Lernen-Deck: buildLernenDeck nutzt fallbackDeck = state.cards (kein mockQuest/Default-Bank-Import
+  im Lernen-Chunk); vite build.target es2022.
+- A11y: useFocusMainOnRoute — nach interner Navigation Fokus auf #main-content
+  (nicht beim ersten Seitenladen); unter prefers-reduced-motion: minimale Animations-
+  Dauer für .app * (ergänzend zu settings.reducedMotion).
+- Lernen: Nach Fehlantwort Intervall wählen (1 / 5 / 10 Min. oder SM-2 Standard),
+  settings.srsPickWrongInterval; Fortschritt-Feld progress[].nextReviewAt (ISO);
+  Komponente SrsWrongIntervalPanel; Einstellungen: Toggle unter „Prüfung & Rhythmus“.
+- Nach richtig: Schwer / Gut / Einfach (outcome hard|good|easy → SM-2 Qualität 3/4/5),
+  progress.lastOutcome entsprechend; SrsCorrectGradePanel + SrsWrongIntervalPanel: position
+  fixed, z-index 100; in Lernen.jsx außerhalb der 3D-Karten-Viewport-Wrapper (sonst waren
+  Klicks durch perspective/transform „gekoppelt“ und das HUD fing Events ab).
+- Bundle-Analyse: npm run build:analyze → tools/bundle-stats.html (gitignored).
+- README.md (Setup/Befehle/Persistenz), LICENSE (All Rights Reserved – anpassen).
+
+================================================================================
+WICHTIGE PFADE (STICHWORTE)
+================================================================================
+src/main.jsx
+src/App.jsx
+src/context/AppStore.jsx
+src/hooks/useFocusMainOnRoute.js
+src/data/loadDefaultCards.js
+src/data/defaultCardCount.js
+src/lib/db/appStateVersion.js
+src/lib/db/mergePersistedAppState.js
+src/lib/db/cardPersistence.js
+src/data/cards/cardUtils.js (DECK_ID)
+src/data/cards/aaaBundle.js (bündelt theme-aaa-*.js für index.js)
+src/data/cards/theme-aaa-*.js (AAA-Lernpaket, siehe Abschnitt 10)
+docs/aaa/ , docs/aaa-extracted/ , scripts/extract-docs-aaa.mjs , scripts/build-aaa-*.mjs
+src/context/GamificationContext.jsx
+src/context/QuestContext.jsx
+src/lib/db/indexedDB.js
+src/pages/Einstellungen.jsx
+src/pages/Lernen.jsx
+src/lib/study/spacedRepetition.js
+src/components/SrsWrongIntervalPanel.jsx
+src/components/SrsCorrectGradePanel.jsx
+src/components/SrsCorrectGradePanel.css
+vite.config.js
+netlify.toml
+index.html
+package.json
+vitest.config.js
+playwright.config.js
+e2e/smoke.spec.js
+.github/workflows/ci.yml
+eslint.config.js
+
+================================================================================
+BEFEHLE
+================================================================================
+npm run dev          – Entwicklung
+npm run build        – Produktion
+npm run build:analyze – Produktion + tools/bundle-stats.html (Treemap)
+npm run test         – Vitest
+npm run test:e2e     – Playwright (3 Smokes: Navigation, Flash+SRS, Flash+Fehlerpfad)
+npm run lint         – ESLint
+npm run check        – validate + lint + test + build
+npm run report:cards – Karten pro Thema (Coverage-Hinweise)
+npm run deploy       – check + netlify deploy --prod (lokal mit CLI)
+npm run extract:docs-aaa – docs/aaa → docs/aaa-extracted (+ _index.json)
+npm run build:cards-aaa-fragekatalog | build:cards-aaa-cmd | build:cards-aaa-angriffsmuster
+npm run build:cards-aaa-all-extra – Fachbegriffe, MQTT, HTML, PM, KI, BTI (ein Aufruf)
+   Einzeln: build:cards-aaa-fachbegriffe | mqtt | html | pm | ki | bti
+
+================================================================================
+10) AAA-LERNPAKET (docs/aaa → Standard-Fragenbank)
+================================================================================
+Ziel: Kurs-/Prüfungsmaterial aus docs/aaa extrahieren und als theme-aaa-*.js in
+ALL_DEFAULT_CARDS mergen (deckId bleibt quest-ihk-master-bank, siehe cardUtils.js).
+
+Pipeline: (1) Material nach docs/aaa (2) npm run extract:docs-aaa
+(3) passende scripts/build-aaa-*.mjs (4) Neue AAA-Themes in src/data/cards/aaaBundle.js
+   einbinden (Import + allAaaThemeCards + aaaThemeCardCounts); defaultCardCount.js
+   an ALL_DEFAULT_CARDS.length anpassen (5) npm run validate:masterclass
+
+Filter im Lernen: /lernen?zonePrefix=AAA%20%C2%B7 erfasst alle pathLabel „AAA · …“
+(Link auf Home unter „Prüfungsnähe“). Domain/Quest: ihk-default-quests.js
+(domain-aaa-paket, quest-aaa-bundle).
+
+Generierte Themen (Typisch): Fragekatalog mündlich, CMD, Angriffsmuster, Fachbegriffe
+DE/EN, MQTT, HTML (5/7/8), Projektmanagement, KI-Grundlagen, BTI-Stichpunkte,
+AP1/AP2-Überblick (BWL · BTI · BTS) aus AP1 und AP2 Themen.docx.txt
+(build-aaa-ap1ap2-themen-cards.mjs).
+Automatische Karten: masterclass = Rückseite (Validator-Pflicht).
+
+Roh/Extrakt: docs/aaa/, docs/aaa-extracted/, scripts/extract-docs-aaa.mjs
+Riesige PDF-Archive (FISI/FIAE) ggf. separat kuratieren – nicht blind einbinden.
+
+================================================================================
+11) ROADMAP: „WELTKLASSE“-QUALITÄT & BESSER LERNEN (Arbeitspakete)
+================================================================================
+Qualität / Technik (schrittweise)
+- Barrierefreiheit: jsx-a11y recommended aktiv (weitere Strikt-Regeln / @axe-core/react
+  in DEV optional); Tastaturpfade in komplexen Views gezielt prüfen.
+- E2E: weitere Fälle (MC, Prüfungsmodus) optional.
+- Lighthouse: Performance + PWA + A11y auf Preview-URL bei Deploy (zusätzlich zu GitHub CI).
+- Security: npm audit regelmäßig; externe Links target=_blank mit rel noopener.
+- PWA: Precache-Strategie feinjustieren; Update-Hinweis bei neuer SW-Version.
+
+Lern-Erlebnis ausbauen (Produkt)
+- Wiederholung: FSRS oder feinere SM-2-Parameter; „Fast Review“-Modus nur falsch/heute.
+- Überblick: Themen-Mastery (pro pathLabel), Lücken-Report aus progress + falsch.
+- Motivation: erkennbare Lernziele (z. B. „Prüfung in X Tagen“) mit Micro-Tasks;
+  optionale Erinnerung (lokal, keine Server-Pflicht).
+- Inhalt: Lückentext-Karten gezielt ausbauen; Prüfungsbank + erklärende Snippets.
+- Export: Anki-CSV oder getrennter „nur Fortschritt“-Export für Power-User.
+- Audio: TTS optional pro Karte / stummschalten global (schon Teile vorhanden).
+
+Bereits umgesetzt (Kontext)
+- Kleiner Haupt-Chunk, Karten-Chunks, kompakte IDB, Merge-Tests, Route-Fokus auf
+  #main-content, OS prefers-reduced-motion unter .app, es2022-Build, jsx-a11y recommended,
+  Playwright-Smoke (test:e2e), GitHub Actions CI (.github/workflows/ci.yml).
+
+================================================================================
+VORSCHLAG: WAS DU EINER KI FRAGEN KANNST
+================================================================================
+„Das ist der aktuelle Stand einer React/Vite-PWA mit IndexedDB. Bitte schlag
+konkrete nächste Verbesserungen vor: UX, Offline/PWA-Robustheit, Tests,
+Performance, Barrierefreiheit, SEO/OG, Security-Header, Datenmigrationen.
+Kurz priorisiert: Quick Wins vs. größere Baustellen.“
+
+================================================================================
+ENDE
+================================================================================

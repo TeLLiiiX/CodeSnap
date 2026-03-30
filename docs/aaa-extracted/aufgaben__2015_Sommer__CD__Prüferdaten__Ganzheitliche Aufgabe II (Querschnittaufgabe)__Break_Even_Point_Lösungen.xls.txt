@@ -1,0 +1,179 @@
+
+
+### graphische Lösung
+
+Aufgabe 4.						
+						
+Kosten und Erlöse						
+						
+Menge	Fixkosten	Gesamtkosten	Stückkosten	Erlöse		
+0 	680,000.00  	680,000.00  	140.00  	0.00 €		
+1,000 	680,000.00  	820,000.00  	140.00  	200,000.00 €		
+2,000 	680,000.00  	960,000.00  	140.00  	400,000.00 €		
+3,000 	680,000.00  	1,100,000.00  	140.00  	600,000.00 €		
+4,000 	680,000.00  	1,240,000.00  	140.00  	800,000.00 €		
+5,000 	680,000.00  	1,380,000.00  	140.00  	1,000,000.00 €		
+6,000 	680,000.00  	1,520,000.00  	140.00  	1,200,000.00 €		
+7,000 	680,000.00  	1,660,000.00  	140.00  	1,400,000.00 €		
+8,000 	680,000.00  	1,800,000.00  	140.00  	1,600,000.00 €		
+9,000 	680,000.00  	1,940,000.00  	140.00  	1,800,000.00 €		
+10,000 	680,000.00  	2,080,000.00  	140.00  	2,000,000.00 €		
+11,000 	680,000.00  	2,220,000.00  	140.00  	2,200,000.00 €		
+12,000 	680,000.00  	2,360,000.00  	140.00  	2,400,000.00 €		
+13,000 	680,000.00  	2,500,000.00  	140.00  	2,600,000.00 €		
+14,000 	680,000.00  	2,640,000.00  	140.00  	2,800,000.00 €		
+15,000 	680,000.00  	2,780,000.00  	140.00  	3,000,000.00 €		
+						
+						
+						
+
+### rechnerische Lösung
+
+Aufg. 1.1						
+						
+variable Kosten 		 2,618,000.00 € 				
++ fixe Kosten		 680,000.00 € 				
+						
+= Gesamtkosten		 3,298,000.00 € 				
+						
+						
+Gesamtkosten 		 3,298,000.00 € 				
+/ Stückzahl		18,700				
+						
+= Stückkosten		 176.36 € 				
+						
+						
+Erlös je Stück		 200.00 € 				
+- Stückkosten		 176.36 € 				
+						
+= Stückgewinn		 23.64 € 				
+						
+						
+Aufg. 1.2						
+Berechnung Stückzahl:						
+variable Kosten 		 2,618,000.00 € 				
+/Gesamtproduktion (St.)		18,700				
+						
+Variable Stückkosten		 140.00 € 				
+						
+18,700	Stück (=100%)					
+70%	=	13,090	Stück			
+						
+variable Kosten 						
+						
+variable Kosten 		 1,832,600.00 € 				
++ fixe Kosten		 680,000.00 € 				
+						
+= Gesamtkosten		 2,512,600.00 € 				
+						
+						
+Gesamtkosten 		 2,512,600.00 € 				
+/ Stückzahl		13,090				
+						
+= Stückkosten		 191.95 € 				
+						
+						
+Erlös je Stück		 200.00 € 				
+- Stückkosten		 191.95 € 				
+						
+= Stückgewinn		 8.05 € 				
+						
+						
+Aufg. 1.3						
+E 	=	K				
+p * m	=	kv * m + Kf				
+						
+200 *m	=	140 * m +680.000				
+						
+60 * m	=	680,000.00				
+						
+m	=	11,333	Stück 			
+				 		
+Aufg. 1.4	"Tabelle ""graphische Lösung"""					
+						
+Aufg. 1.5						
+neue Kapazität						
+120%	von	18,700	=	22,440 	Stück	
+						
+neue Fixkosten						
+140%	von 	 680,000.00 € 	=	 952,000.00 € 		
+						
+neue variable Kosten						
+90%	von 	 140.00 € 		 126.00 € 		
+						
+						
+volle Kapazitätsauslastung						
+						
+var. Kosten	22440	*	 126.00 € 		 2,827,440.00 € 	
+fixe Kosten					 952,000.00 € 	
+						
+Gesamtkosten					 3,779,440.00 € 	
+						
+Stückkosten	3,779,440.00	:	22,440 	=	 168.42 € 	
+						
+Verkaufspreis Zusatzauftrag					 150.00 € 	
+						
+Deckungsbeitrag Zusatzauftrag					 24.00 € 	
+						
+Deckungsbeitrag >0: Zusatzauftrag annehmen						
+						
+Aufg. 1.6						
+						
+Freie Kapazität muss vorhanden sein						
+"Das ""normale Geschäft"" (Verkaufspreis, Menge) darf durch das zusätzliche Angebot auf dem Markt nicht beeinflußt werden."						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+
+### Tabelle1
+
+Aufgabe 1								
+								
+	Aufgabe 1.1		Aufgabe 1.2					
+Auslastung	100%		70%					
+Produktionsmenge	18,700		13,090					
+	Gesamt	je Stück	Gesamt	je Stück				
+Fixkosten	680,000.00 €	36.36 €	680,000.00 €	51.95 €				
+Variable Kosten	2,618,000.00 €	140.00 €	1,832,600.00 €	140.00 €				
+								
+Gesamtkosten	3,298,000.00 €	176.36 €	2,512,600.00 €	191.95 €				
+Verkaufserlöse	3,740,000.00 €	200.00 €	2,618,000.00 €	200.00 €				
+								
+Gewinn	442,000.00 €	23.64 €	105,400.00 €	8.05 €				
+								
+								
+Aufgabe 1.3								
+								
+Break-Even-Point:	Erlöse	=	Gesamtkosten					
+								
+	Menge*Preis	=	Fixkosten+Menge*variable Stückkosten					
+								
+	Menge	=	Fixkosten/(Preis-variable Stückkosten)					
+								
+	Menge	=	680.000/(200-140)					
+								
+	Menge	=	11,333					
+								
+Aufgabe 1.5								
+								
+	bisher	Veränderung	neu					
+Kapazität	18,700	20%	22,440					
+Fixkosten	680,000.00 €	40%	952,000.00 €					
+Fixkosten je Stück			42.42 €					
+variable Kosten je Stück	140.00 €	-10%	126.00 €					
+Gesamtkosten je Stück			168.42 €					
+Verkaufspreis 			150.00 €					
+Deckungsbeitrag			18.42 €					
+								
+Deckungsbeitrag >0: Auftrag annehmen								
+								
+Aufg. 1.6								
+								
+Freie Kapazität muss vorhanden sein.								
+"Das ""normale Geschäft"" (Verkaufspreis, Menge) darf durch das zusätzliche Angebot auf dem Markt nicht beeinflußt werden."								

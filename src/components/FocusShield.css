@@ -1,0 +1,86 @@
+.focus-shield {
+  position: relative;
+  width: 5.25rem;
+  height: 5.25rem;
+  filter: drop-shadow(0 0 20px rgba(228, 184, 122, 0.15));
+}
+
+.focus-shield__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--color-surface), var(--color-bg-elevated));
+  border: 2px solid var(--color-border-strong);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.focus-shield__fill {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--color-accent) 0deg,
+    var(--color-accent) calc(var(--progress, 1) * 360deg),
+    transparent calc(var(--progress, 1) * 360deg)
+  );
+  mask: radial-gradient(circle 65% at 50% 50%, transparent 65%, black 65%);
+  -webkit-mask: radial-gradient(circle 65% at 50% 50%, transparent 65%, black 65%);
+  transition: --progress 0.5s linear;
+}
+
+.focus-shield__center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.focus-shield__time {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-heading);
+}
+
+.focus-shield__perfect {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.focus-shield--paused .focus-shield__ring {
+  opacity: 0.55;
+  filter: grayscale(0.35);
+}
+
+.focus-shield__paused-label {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.focus-shield--blitz .focus-shield__ring {
+  border-color: rgba(244, 114, 182, 0.42);
+  box-shadow:
+    inset 0 2px 8px rgba(0, 0, 0, 0.35),
+    0 0 28px rgba(168, 85, 247, 0.2);
+}
+
+.focus-shield--blitz .focus-shield__fill {
+  background: conic-gradient(
+    #22d3ee 0deg,
+    #a855f7 calc(var(--progress, 1) * 180deg),
+    #f472b6 calc(var(--progress, 1) * 360deg),
+    transparent calc(var(--progress, 1) * 360deg)
+  );
+}
+
+.focus-shield--blitz .focus-shield__time {
+  color: #e0f2fe;
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.45);
+}

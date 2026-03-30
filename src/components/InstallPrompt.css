@@ -1,0 +1,76 @@
+.install-prompt {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: var(--space-md);
+  padding-bottom: max(var(--space-md), env(safe-area-inset-bottom, 0px));
+  padding-left: max(var(--space-md), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--space-md), env(safe-area-inset-right, 0px));
+  pointer-events: none;
+}
+
+.install-prompt__inner {
+  max-width: 28rem;
+  margin: 0 auto;
+  padding: var(--space-lg);
+  background: linear-gradient(
+    165deg,
+    color-mix(in srgb, var(--color-bg-elevated) 92%, transparent) 0%,
+    color-mix(in srgb, var(--color-surface) 70%, transparent) 100%
+  );
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-xl);
+  box-shadow:
+    0 -12px 48px rgba(0, 0, 0, 0.5),
+    0 0 36px rgba(228, 184, 122, 0.1);
+  backdrop-filter: blur(16px) saturate(1.15);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  pointer-events: auto;
+  animation: install-prompt-in 0.45s var(--ease-out-expo, ease-out) both;
+}
+
+@keyframes install-prompt-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.install-prompt__title {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--color-heading);
+  letter-spacing: 0.02em;
+}
+
+.install-prompt__text {
+  margin: 0 0 var(--space-md);
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.install-prompt__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.install-prompt__btn {
+  flex: 1;
+  min-width: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .install-prompt__inner {
+    animation: install-prompt-in 0.2s ease both;
+  }
+}

@@ -1,0 +1,22 @@
+
+
+### Lösung zu Angebotsvgl. 1
+
+Lösung zu 3.1					
+					
+Angebotsvergleich    		Eingabedaten			
+	Menge				
+Firma			Compu.ter		TecStar
+Listenpreis	1		 30.00 € 		 27.00 € 
+Rabatt	1	10%	 3.00 € 	0%	 -   € 
+Zieleinkaufspreis	1		 27.00 € 		 27.00 € 
+Skonto	1	2%	 0.54 € 	2%	 0.54 € 
+Bareinkaufspreis	1		 26.46 € 		 26.46 € 
+Verpkg & Transp. je Stück	1		 5.00 € 		 -   € 
+Bezugspreis je Stück	1		 31.46 € 		 26.46 € 
+Menge	50		 1,573.00 € 		
+Bezugspreis (Einstandspreis)			 1,573.00 € 		
+Mehrwertsteuer	50	19%	 298.87 € 		
+Bruttopreis	50		 1,871.87 € 		
+BGA	50		 1,323.00 € 		
+Verpkg & Transp. je Stück	50		 250.00 € 		

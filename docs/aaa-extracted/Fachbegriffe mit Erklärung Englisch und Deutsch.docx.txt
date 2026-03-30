@@ -1,0 +1,206 @@
+Fachbegriffe mit Erklärung 
+
+Inhalt
+
+Fachinformatiker Anwendungsentwicklung (AE)	1
+
+Programmierung & Softwarearchitektur	1
+
+Entwicklungsmethoden & Prozesse	2
+
+Datenbanken & Backend	2
+
+Testing & Qualitätssicherung	2
+
+Fachinformatiker Systemintegration (FISI)	3
+
+Netzwerke & Infrastruktur	3
+
+Server & Betriebssysteme	3
+
+Virtualisierung & Cloud	3
+
+Sicherheit & Administration	4
+
+Komplexere Begriffe (AE & FISI gemeinsam)	4
+
+
+
+
+
+Fachinformatiker Anwendungsentwicklung (AE)
+
+
+
+Programmierung & Softwarearchitektur
+
+Quellcode → Source Code — Der vom Entwickler geschriebene Code.
+
+Compiler → Compiler — Übersetzt Code in ausführbare Programme.
+
+Interpreter → Interpreter — Führt Code Zeile für Zeile aus.
+
+Laufzeitumgebung → Runtime Environment — Umgebung, in der ein Programm ausgeführt wird.
+
+Abstraktion → Abstraction — Vereinfachung komplexer Systeme durch Reduktion auf das Wesentliche.
+
+Kapselung → Encapsulation — Schutz von Daten durch Zugriffsbeschränkungen.
+
+Vererbung → Inheritance — Klassen übernehmen Eigenschaften anderer Klassen.
+
+Polymorphie → Polymorphism — Methoden verhalten sich je nach Objekt unterschiedlich.
+
+Entwurfsmuster → Design Pattern — Wiederverwendbare Lösungsansätze für typische Softwareprobleme.
+
+Modul → Module — Abgeschlossene Funktionseinheit im Code.
+
+
+
+Entwicklungsmethoden & Prozesse
+
+Versionsverwaltung → Version Control — Verwaltung von Codeänderungen (z. B. Git).
+
+Repository → Repository — Speicherort für Codeprojekte.
+
+Continuous Integration → Continuous Integration (CI) — Automatisches Bauen/Testen bei jeder Änderung.
+
+Continuous Deployment → Continuous Deployment (CD) — Automatisches Ausrollen neuer Versionen.
+
+Agile Entwicklung → Agile Development — Flexible, iterative Softwareentwicklung.
+
+Scrum → Scrum — Agiles Framework mit Sprints und festen Rollen.
+
+User Story → User Story — Beschreibung einer Anforderung aus Nutzersicht.
+
+
+
+Datenbanken & Backend
+
+Datenbank → Database — Strukturierte Datenspeicherung.
+
+Abfrage → Query — Datenbankanfrage (z. B. SQL).
+
+Primärschlüssel → Primary Key — Eindeutige Identifikation eines Datensatzes.
+
+Fremdschlüssel → Foreign Key — Verknüpft Tabellen miteinander.
+
+API → Application Programming Interface — Schnittstelle zwischen Systemen.
+
+REST → Representational State Transfer — Architektur für Web‑APIs.
+
+JSON → JavaScript Object Notation — Datenformat für APIs.
+
+
+
+Testing & Qualitätssicherung
+
+Unit-Test → Unit Test — Test einzelner Codeeinheiten.
+
+Integrationstest → Integration Test — Zusammenspiel mehrerer Module.
+
+Testabdeckung → Test Coverage — Anteil getesteten Codes.
+
+Fehlerbericht → Bug Report — Dokumentation eines Fehlers.
+
+
+
+
+
+
+
+
+
+
+
+Fachinformatiker Systemintegration (FISI)
+
+Netzwerke & Infrastruktur
+
+Netzwerk → Network — Verbund aus Geräten zur Kommunikation.
+
+Subnetzmaske → Subnet Mask — Teilt Netzwerke in logische Bereiche.
+
+Gateway → Gateway — Übergangspunkt in andere Netzwerke.
+
+DNS → Domain Name System — Wandelt Domainnamen in IP-Adressen um.
+
+DHCP → Dynamic Host Configuration Protocol — Automatische IP‑Vergabe.
+
+VLAN → Virtual Local Area Network — Virtuelle Netzwerksegmentierung.
+
+Load Balancer → Load Balancer — Verteilt Last auf mehrere Server.
+
+
+
+Server & Betriebssysteme
+
+Domäne → Domain — Zentrale Verwaltung von Benutzern/Computern.
+
+Active Directory → Active Directory (AD) — Microsoft-Verzeichnisdienst.
+
+Gruppenrichtlinie → Group Policy (GPO) — Zentrale Konfiguration von Systemen.
+
+Dienst → Service — Hintergrundprozess eines Systems.
+
+Rolle → Role — Funktion eines Servers (z. B. DNS‑Server).
+
+Failover → Failover — Automatischer Wechsel auf Ersatzsysteme.
+
+
+
+Virtualisierung & Cloud
+
+Virtuelle Maschine → Virtual Machine (VM) — Simulierter Computer.
+
+Hypervisor → Hypervisor — Software zur Verwaltung von VMs.
+
+Snapshot → Snapshot — Zustandssicherung einer VM.
+
+Containerisierung → Containerization — Leichtgewichtige Virtualisierung (z. B. Docker).
+
+Cloud-Dienst → Cloud Service — Bereitstellung von IT‑Ressourcen über das Internet.
+
+Infrastructure as a Service → IaaS — Virtuelle Hardware aus der Cloud.
+
+
+
+
+
+
+
+Sicherheit & Administration
+
+Authentifizierung → Authentication — Identitätsprüfung.
+
+Autorisierung → Authorization — Rechtevergabe.
+
+Verschlüsselung → Encryption — Schutz von Daten durch Kodierung.
+
+Firewall → Firewall — Filtert Netzwerkverkehr.
+
+Intrusion Detection System → IDS — Erkennung von Angriffen.
+
+Patch Management → Patch Management — Verwaltung von Updates.
+
+
+
+Komplexere Begriffe (AE & FISI gemeinsam)
+
+Service Level Agreement → SLA — Vertraglich definierte Leistungsparameter (z. B. Verfügbarkeit).
+
+Business Continuity → Business Continuity — Sicherstellung des Betriebs im Notfall.
+
+Disaster Recovery → Disaster Recovery — Wiederherstellung nach schwerem Ausfall.
+
+Middleware → Middleware — Software zwischen Anwendungen und Systemen.
+
+Scalability → Skalierbarkeit — Fähigkeit eines Systems, Last zu bewältigen.
+
+Redundancy → Redundanz — Mehrfach vorhandene Komponenten zur Ausfallsicherheit.
+
+
+
+
+
+
+

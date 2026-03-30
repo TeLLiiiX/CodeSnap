@@ -1,0 +1,22 @@
+
+
+### Tabelle1
+
+Optimale Bestellmenge					
+					
+					
+Artikel-Nr.:		3002	Artikelbezeichnung:		Rauchmelder HX 200
+Einstandspreis:		 19.50 € 	Jahresbedarf in Stück:		600
+Kosten je Bestellung:		 25.00 € 	Lagerkostensatz:		20%
+					
+Bestell-menge in Stück	Anzahl der Bestellungen pro Jahr	Ø Lagerbe-stand in Stück	Jährliche Bestell-kosten in €	Jährliche Lager-kosten in €	Gesamt-kosten
+	30				
+	24				
+	15				
+	12				
+	10				
+	6				
+	5				
+	4				
+	3				
+	2				

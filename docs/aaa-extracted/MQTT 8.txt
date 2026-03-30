@@ -1,0 +1,310 @@
+Was ist MQTT? 
+
+Geschichtliches: Das MQTT-Protokoll wurde 1999 für den Einsatz in der Öl- und Gasindustrie erfunden. Die Ingenieure benötigten ein Protokoll für minimale Bandbreite und minimalen Batterieverlust, um Ölpipelines über Satelliten zu überwachen. 
+
+
+
+MQTT steht für Message Queuing Telemetry Transport. Es ist ein leichtgewichtiges, offenes Nachrichtenprotokoll, das speziell für die Kommunikation zwischen Maschinen (M2M) und für das Internet der Dinge (IoT) entwickelt wurde. MQTT ist besonders geeignet für Geräte mit wenig Rechenleistung und für Netzwerke mit geringer Bandbreite oder hoher Latenz. (Netzwerke mit einer längeren Verzögerung)
+
+
+
+Wichtige Begriffe
+
+Begriff
+
+Erklärung
+
+Broker
+
+(Postverteiler)
+
+Vermittlungsstelle, die Nachrichten zwischen Publisher und Subscriber weiterleitet.
+
+Publisher
+
+(Veröffentlicher)
+
+Gerät/Anwendung, das Nachrichten an den Broker sendet. Was veröffentlicht wird, wohin die Nachricht geschickt wird.
+
+Subscriber
+
+(Abonnent)
+
+Gerät/Anwendung, das Nachrichten zu bestimmten Themen (Topics) vom Broker empfängt.
+
+Topic
+
+(Thema oder Kanal)
+
+Hierarchisch strukturierter Kanal oder eine Adresse, über den Nachrichten veröffentlicht werden (z. B. sensor/temp/room1).
+
+Payload
+
+(Daten)
+
+Der Inhalt oder die Daten der Nachricht, die zu einem Topic gesendet werden (z. B. Temperaturwert).
+
+QoS
+
+(wie zuverlässig)
+
+Quality of Service – legt fest, wie zuverlässig Nachrichten übertragen werden (Stufen 0, 1, 2).
+
+Retained Message
+
+(letzte gesendete Nachricht)
+
+Die letzte Nachricht eines Topics wird auf dem Broker gespeichert, damit neue Abonnenten sofort aktuelle Daten erhalten.
+
+
+
+
+
+Wie funktioniert MQTT?
+
+Broker als Vermittler: Der Broker ist das zentrale Element und verwaltet die Kommunikation zwischen allen Teilnehmern.
+
+Publish-Subscribe-Modell:
+
+Der Publisher sendet Nachrichten zu einem bestimmten Topic.
+
+Der Subscriber abonniert ein oder mehrere Topics und erhält Nachrichten, wenn diese veröffentlicht werden.
+
+Der Broker sorgt dafür, dass Nachrichten nur an die relevanten Subscriber weitergeleitet werden.
+
+Topics und Payloads:
+
+Topics sind hierarchisch aufgebaut (z. B. home/kitchen/temperature).
+
+Nachrichten (Payloads) können Text, JSON, Binärdaten usw. sein.
+
+Beispiel für MQTT in Aktion
+
+Szenario: Ein Temperatursensor sendet regelmäßig Messwerte an einen MQTT-Broker. Ein Dashboard abonniert die entsprechenden Topics und zeigt die aktuellen Werte an.
+
+Broker: Läuft auf einem Server, z. B. mqtt://broker.example.com
+
+Publisher: Temperatursensor sendet Daten an das Topic sensors/temp/room1
+
+Subscriber: Dashboard abonniert sensors/temp/# und empfängt alle Temperaturdaten
+
+Payload-Beispiel:
+
+{"value": 22.5, "unit": "C"}
+
+QoS-Stufen:
+
+
+
+
+
+Vorteile von MQTT
+
+Sehr geringer Overhead, ideal für IoT-Geräte
+
+Effiziente und gezielte Nachrichtenübermittlung
+
+Flexibel durch hierarchische Topics
+
+Zuverlässig durch verschiedene QoS-Stufen
+
+Nachteile von MQTT
+
+Keine integrierte Sicherheit (Verschlüsselung und Authentifizierung müssen separat eingerichtet werden)
+
+Abhängigkeit vom Broker (Broker-Ausfall = Kommunikationsausfall)
+
+Typische Anwendungsfälle:
+
+IoT (Sensoren, Aktoren)
+
+Smart Home (z. B. Lichtsteuerung)
+
+Telemetrie (z. B. GPS-Tracking)
+
+Echtzeit-Benachrichtigungen (z. B. Alarmsysteme)
+
+
+
+Was ist IoT?
+
+IoT (Internet of Things) bezeichnet die Vernetzung von physischen Geräten mit dem Internet, sodass sie Daten senden, empfangen und verarbeiten können – oft automatisch und in Echtzeit.
+
+Grundprinzip
+
+Geräte (Sensoren, Aktoren, Maschinen) sind mit dem Internet verbunden.
+
+Sie kommunizieren miteinander oder mit zentralen Systemen (z. B. Cloud, Server).
+
+Ziel: Automatisierung, Effizienzsteigerung, Datenanalyse.
+
+Beispiele für IoT-Geräte
+
+Smart Home: Thermostate, Lampen, Türsensoren
+
+Industrie: Maschinen mit Wartungsüberwachung
+
+Gesundheit: Wearables wie Fitnessarmbänder
+
+Landwirtschaft: Bodenfeuchtesensoren, Wetterstationen
+
+
+
+
+
+Wichtige Komponenten von IoT-Geräten
+
+1. Sensoren
+
+Erfassen physikalische Werte wie Temperatur, Luftfeuchtigkeit, Bewegung, Licht usw.
+
+Beispiel: Temperatursensor im Smart Home
+
+2. Aktoren
+
+Führen Aktionen aus, z. B. Motoren, Relais, LED-Leuchten
+
+Beispiel: Türöffner oder Heizungsventil
+
+3. Mikrocontroller / Prozessor
+
+Steuert das Gerät und verarbeitet die Sensordaten
+
+Beispiel: ESP32, Raspberry Pi, Arduino
+
+4. Kommunikationsmodul
+
+Ermöglicht die Verbindung mit anderen Geräten oder dem Internet
+
+Technologien: WLAN, Bluetooth, Zigbee, LoRa, Mobilfunk (LTE/5G)
+
+5. Stromversorgung
+
+Batterie, Netzteil oder Solarzelle – je nach Einsatzgebiet
+
+Wichtig für mobile oder abgelegene Geräte
+
+6. Speicher
+
+Für Firmware, Konfigurationen oder temporäre Daten
+
+Flash-Speicher oder SD-Karten
+
+7. Software / Firmware
+
+Steuert die Logik des Geräts
+
+Enthält Protokolle wie MQTT, HTTP, CoAP
+
+8. Sicherheitsfunktionen
+
+Verschlüsselung, Authentifizierung, Firewalls
+
+Schutz vor Datenverlust und Angriffen
+
+9. Verbindung zur Cloud oder Plattform
+
+Viele IoT-Geräte senden Daten an eine zentrale Plattform (z. B. AWS> Amazon Web Service IoT, Azure IoT Hub), wo sie gespeichert, analysiert und visualisiert werden.
+
+Formate: CSV, JSON, XML
+
+CSV (Comma-Separated Values)
+
+Struktur: Textdatei, bei der Daten durch Kommas getrennt sind. 
+
+Verwendung: Einfacher Datenaustausch, z. B. zwischen Tabellenkalkulationen oder Datenbanken. 
+
+Vorteile: 
+
+Sehr leicht lesbar und erzeugbar.
+
+Kompatibel mit Excel und vielen Tools.
+
+Nachteile: 
+
+Keine Hierarchien oder verschachtelte Daten.
+
+Keine Metadaten oder Typinformationen.
+
+Beispiel:
+
+Name,Alter,Stadt,Max,24,Berlin
+
+
+
+JSON (JavaScript Object Notation)
+
+Struktur: Schlüssel-Wert-Paare, unterstützt verschachtelte Objekte und Arrays.
+
+Verwendung: Web-APIs, Konfigurationsdateien, Netzwerkkommunikation.
+
+Vorteile: 
+
+Leichtgewichtig und gut lesbar.
+
+Unterstützt komplexe Datenstrukturen.
+
+Nachteile: 
+
+Etwas größer als CSV.
+
+Keine Kommentare erlaubt.
+
+Bei umfangreichen Datenstrukturen wird es schnell unübersichtlich.
+
+Beispiel:
+
+
+
+
+
+XML (eXtensible Markup Language)
+
+Struktur: Hierarchisch mit Tags, ähnlich HTML.
+
+Verwendung: Konfigurationsdateien, Datenübertragung in älteren Systemen.
+
+Vorteile: 
+
+Sehr flexibel und erweiterbar.
+
+Unterstützt komplexe Strukturen und Metadaten.
+
+Plattformunabhängig
+
+Nachteile: 
+
+Größer und schwerer lesbar als JSON.
+
+Großer Overhead
+
+Komplexe Syntax, Jeder Fehler (z. B. fehlender Tag) macht die Datei ungültig.
+
+Beispiel:
+
+
+
+YAML (Yet Another Markup Language)
+
+Struktur: Menschlich lesbares Datenformat mit Einrückungen zur Darstellung von Hierarchien.
+
+Verwendung: Konfigurationsdateien (z. B. für Docker, Kubernetes, CI/CD), Infrastruktur als Code.
+
+Vorteile: 
+
+Sehr übersichtlich und leicht lesbar.
+
+Unterstützt komplexe, verschachtelte Datenstrukturen.
+
+Kommentare sind erlaubt (# Kommentar).
+
+Nachteile: 
+
+Einrückungen sind kritisch – Fehleranfällig bei falscher Formatierung.
+
+Unübersichtlich bei großen Datenmengen
+
+Beispiel:
+
+
+

@@ -1,0 +1,38 @@
+
+
+### Annuitätendarlehen
+
+Darlehensbetrag					
+Zinssatz	2.00%				
+Annuität	 160,700.00 € 				
+					
+					
+Jahr	Darlehensschuld	Tilgung	Zins	Annuität	
+	(Jahresanfang)				
+1					
+2					
+3					
+4					
+5					
+6					
+Summen:					
+					
+					
+					
+
+### Ratendarlehen
+
+Darlehensbetrag				
+Zinssatz	1.80%			
+				
+				
+				
+Jahr	Darlehensschuld	Tilgung	Zins	Gesamtbelastung
+	(Jahresanfang)			
+1				
+2				
+3				
+4				
+5				
+6				
+Summen:				

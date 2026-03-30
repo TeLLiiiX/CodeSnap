@@ -1,0 +1,28 @@
+
+
+### Sheet1
+
+Betriebsabrechnungsbogen					
+					
+Konto	Material	Laborfertigung	Verwaltung	Vertrieb	
+Miete	200.00 €	10,000.00 €	700.00 €	600.00 €	
+Strom,Gas,Wasser	240.00 €	1,820.00 €	360.00 €	180.00 €	
+Gehälter	2,990.00 €	21,130.00 €	15,580.00 €	11,100.00 €	
+Sozialkosten	650.00 €	10,550.00 €	5,940.00 €	2,360.00 €	
+Steuern					
+weitere Kosten	1,260.00 €	2,240.00 €	5,300.00 €	1,900.00 €	
+Abschreibungen					
+					
+Summe					
+Zuschlagsgrundlage					
+Zuschlagssatz					
+					
+Kalkulationschema					
+Material	250.00 €				
+Materialgemeinkosten					
+Fertigungslöhne	150.00 €				
+Fertigungsgemeinkosten					
+Herstellkosten					
++VwGk					
++VtGK					
+= Selbstkosten					

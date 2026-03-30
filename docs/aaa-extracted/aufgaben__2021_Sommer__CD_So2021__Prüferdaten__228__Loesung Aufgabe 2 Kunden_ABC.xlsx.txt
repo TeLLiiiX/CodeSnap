@@ -1,0 +1,40 @@
+
+
+### Tabelle1
+
+	Kundeneinteilung							
+	"Kunden-
+klasse"	"          kumulierter Umsatzanteil in % 
+               von                           bis"						
+	A	0%	75%					
+	B	>75%	90%					
+	C	>90%	100%					
+Aufgabe 2.1								
+Rang	Kunden-Nr.	Name	Umsatz 2020	Umsatzanteil in %	kumulierter Umsatzanteil in %	ABC-Klasse		
+1	8390	Barsch GmbH	822,555.00 €	26.66%	26.66%	A		
+2	8386	Dörr Systems AG	710,050.00 €	23.02%	49.68%	A		
+3	8383	Michalin OHG	470,000.00 €	15.24%	64.92%	A		
+4	8382	Zappelin GmbH	265,833.00 €	8.62%	73.53%	A		
+5	8394	Perscho KG	121,000.00 €	3.92%	77.46%	B		
+6	8393	Seemens AG	108,943.00 €	3.53%	80.99%	B		
+7	8391	Weiss Beteiligungs GmbH	78,932.00 €	2.56%	83.55%	B		
+8	8396	MEN SE	76,394.00 €	2.48%	86.02%	B		
+9	8399	TOI AG	65,871.00 €	2.14%	88.16%	B		
+10	8385	Stahl AG & Co. KG	56,376.00 €	1.83%	89.99%	B		
+11	8387	Hausbau AB	54,211.00 €	1.76%	91.74%	C		
+12	8398	Shall Deutschland GmbH	45,987.00 €	1.49%	93.23%	C		
+13	8388	Male GmbH	44,780.00 €	1.45%	94.69%	C		
+14	8381	Kercher SE & Co. KG	32,450.00 €	1.05%	95.74%	C		
+15	8389	Wirth AG	23,900.00 €	0.77%	96.51%	C		
+16	8379	Haidelberg DM AG	23,540.00 €	0.76%	97.27%	C		
+17	8397	BOSF SE	22,405.00 €	0.73%	98.00%	C		
+18	8380	Dachs GmbH & Co. KG	21,980.00 €	0.71%	98.71%	C		
+19	8384	Bächtle e.K.	16,200.00 €	0.53%	99.24%	C		
+20	8392	SEP SE	12,547.00 €	0.41%	99.65%	C		
+21	8395	Miller GmbH & Co. KG	10,940.00 €	0.35%	100.00%	C		
+		Gesamt	3,084,894.00 €	100.00%				
+								
+								
+Lösungsvorschläge 3.2								
+								
+								

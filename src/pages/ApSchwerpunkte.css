@@ -1,0 +1,170 @@
+/* AP-Schwerpunkte – klare IA, starke Karten, zuverlässige Lern-Links */
+
+.apguide {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md) var(--space-xl);
+}
+
+.apguide::before {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 75% 45% at 15% 0%, rgba(168, 85, 247, 0.14), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 92% 75%, rgba(52, 211, 153, 0.1), transparent 50%),
+    radial-gradient(ellipse 55% 35% at 50% 100%, rgba(228, 184, 122, 0.08), transparent 45%);
+  z-index: 0;
+}
+
+.apguide > * {
+  position: relative;
+  z-index: 1;
+}
+
+.apguide .page__eyebrow {
+  color: color-mix(in srgb, var(--color-accent) 88%, transparent);
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.apguide .page__h1 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #f8fafc 0%, #e4b87a 42%, #c4b5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  max-width: 42rem;
+}
+
+.apguide .page__lead {
+  max-width: 44rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+.apguide__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: var(--space-lg) 0 var(--space-xl);
+}
+
+.apguide__actions .btn {
+  border-radius: var(--radius-lg);
+  font-weight: 600;
+}
+
+.apguide__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1.15rem;
+  margin-bottom: var(--space-xl);
+}
+
+.apguide__card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(165deg, rgba(24, 30, 42, 0.94), rgba(10, 14, 22, 0.92));
+  padding: var(--space-md) var(--space-md) var(--space-sm);
+  box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.apguide__card:hover {
+  border-color: rgba(196, 181, 253, 0.28);
+  box-shadow:
+    var(--shadow-soft),
+    0 12px 40px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(168, 85, 247, 0.12);
+  transform: translateY(-2px);
+}
+
+.apguide__card-index {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: rgba(226, 232, 240, 0.35);
+}
+
+.apguide__card-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin: 0 1.75rem 0.65rem 0;
+  color: #e9e1ff;
+  line-height: 1.35;
+  padding-right: 0.25rem;
+}
+
+.apguide__bullets {
+  margin: 0 0 auto;
+  padding-left: 1.1rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: rgba(226, 232, 240, 0.82);
+  flex: 1;
+}
+
+.apguide__bullets li {
+  margin-bottom: 0.4rem;
+}
+
+.apguide__learn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: var(--space-md);
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #0f172a !important;
+  text-decoration: none !important;
+  background: linear-gradient(135deg, #fde68a 0%, #f59e0b 45%, #d97706 100%);
+  box-shadow: 0 2px 0 rgba(120, 53, 15, 0.45), 0 8px 24px rgba(245, 158, 11, 0.2);
+  transition:
+    filter 0.15s ease,
+    transform 0.15s ease;
+}
+
+.apguide__learn:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.apguide__learn:focus-visible {
+  outline: 2px solid rgba(196, 181, 253, 0.8);
+  outline-offset: 2px;
+}
+
+.apguide__footer {
+  margin-top: var(--space-md);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apguide__card:hover {
+    transform: none;
+  }
+
+  .apguide__learn:hover {
+    transform: none;
+  }
+}

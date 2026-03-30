@@ -1,0 +1,880 @@
+{
+  "version": 1,
+  "generatedAt": "2026-03-24T09:12:03.347Z",
+  "basePath": "assets/game/aufgaben",
+  "pdfCount": 201,
+  "bundles": [
+    {
+      "id": "_/Antworten_AP1_AP2_FISI_FIAE_1",
+      "sectionLabel": ".",
+      "folderLabel": ".",
+      "stemLabel": "Antworten_AP1_AP2_FISI_FIAE 1",
+      "taskRel": "Antworten_AP1_AP2_FISI_FIAE 1.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "_/FIAE_Pruefungsfragen_Antworten_1_1",
+      "sectionLabel": ".",
+      "folderLabel": ".",
+      "stemLabel": "FIAE_Pruefungsfragen_Antworten (1) 1",
+      "taskRel": "FIAE_Pruefungsfragen_Antworten (1) 1.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "_/FISI_Pruefungsfragen_Antworten_1_1",
+      "sectionLabel": ".",
+      "folderLabel": ".",
+      "stemLabel": "FISI_Pruefungsfragen_Antworten (1) 1",
+      "taskRel": "FISI_Pruefungsfragen_Antworten (1) 1.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2015_Sommer/So2015_GA1-AE",
+      "sectionLabel": "2015_Sommer",
+      "folderLabel": "2015_Sommer",
+      "stemLabel": "So2015_GA1-AE",
+      "taskRel": "2015_Sommer/So2015_GA1-AE.pdf",
+      "solutionRel": "2015_Sommer/So2015_GA1_AE_Loes.pdf"
+    },
+    {
+      "id": "2015_Sommer/So2015_GA1-SI",
+      "sectionLabel": "2015_Sommer",
+      "folderLabel": "2015_Sommer",
+      "stemLabel": "So2015_GA1-SI",
+      "taskRel": "2015_Sommer/So2015_GA1-SI.pdf",
+      "solutionRel": "2015_Sommer/So2015_GA1-SI_Loes.pdf"
+    },
+    {
+      "id": "2015_Sommer/So2015_GA2",
+      "sectionLabel": "2015_Sommer",
+      "folderLabel": "2015_Sommer",
+      "stemLabel": "So2015_GA2",
+      "taskRel": "2015_Sommer/So2015_GA2.pdf",
+      "solutionRel": "2015_Sommer/So2015_GA2_Loes.pdf"
+    },
+    {
+      "id": "2015_Winter/Wi2015_GA1-AE",
+      "sectionLabel": "2015_Winter",
+      "folderLabel": "2015_Winter",
+      "stemLabel": "Wi2015_GA1-AE",
+      "taskRel": "2015_Winter/Wi2015_GA1-AE.pdf",
+      "solutionRel": "2015_Winter/Wi2015_GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2015_Winter/Wi2015_GA1-SI",
+      "sectionLabel": "2015_Winter",
+      "folderLabel": "2015_Winter",
+      "stemLabel": "Wi2015_GA1-SI",
+      "taskRel": "2015_Winter/Wi2015_GA1-SI.pdf",
+      "solutionRel": "2015_Winter/Wi2015_GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2015_Winter/Wi2015_GA2",
+      "sectionLabel": "2015_Winter",
+      "folderLabel": "2015_Winter",
+      "stemLabel": "Wi2015_GA2",
+      "taskRel": "2015_Winter/Wi2015_GA2.pdf",
+      "solutionRel": "2015_Winter/Wi2015_GA2-Loes.pdf"
+    },
+    {
+      "id": "2016_Sommer/So2016_GA1-AE",
+      "sectionLabel": "2016_Sommer",
+      "folderLabel": "2016_Sommer",
+      "stemLabel": "So2016_GA1-AE",
+      "taskRel": "2016_Sommer/So2016_GA1-AE.pdf",
+      "solutionRel": "2016_Sommer/So2016-GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2016_Sommer/So2016_GA1-SI",
+      "sectionLabel": "2016_Sommer",
+      "folderLabel": "2016_Sommer",
+      "stemLabel": "So2016_GA1-SI",
+      "taskRel": "2016_Sommer/So2016_GA1-SI.pdf",
+      "solutionRel": "2016_Sommer/So2016_GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2016_Sommer/So2016-GA2",
+      "sectionLabel": "2016_Sommer",
+      "folderLabel": "2016_Sommer",
+      "stemLabel": "So2016-GA2",
+      "taskRel": "2016_Sommer/So2016-GA2.pdf",
+      "solutionRel": "2016_Sommer/So2016-GA2-Loes.pdf"
+    },
+    {
+      "id": "2016_Sommer/CDs/Sch_lerdaten/Ganzheitliche_Aufgabe_II_Querschnittaufgabe_/IWF300",
+      "sectionLabel": "2016_Sommer",
+      "folderLabel": "CDs/Schülerdaten/Ganzheitliche Aufgabe II (Querschnittaufgabe)",
+      "stemLabel": "IWF300",
+      "taskRel": "2016_Sommer/CDs/Schülerdaten/Ganzheitliche Aufgabe II (Querschnittaufgabe)/IWF300.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2016_Sommer/CDs/Sch_lerdaten/Ganzheitliche_Aufgabe_II_Querschnittaufgabe_/WLANAPOC",
+      "sectionLabel": "2016_Sommer",
+      "folderLabel": "CDs/Schülerdaten/Ganzheitliche Aufgabe II (Querschnittaufgabe)",
+      "stemLabel": "WLANAPOC",
+      "taskRel": "2016_Sommer/CDs/Schülerdaten/Ganzheitliche Aufgabe II (Querschnittaufgabe)/WLANAPOC.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2017_Sommer/So2017-GA1-AE",
+      "sectionLabel": "2017_Sommer",
+      "folderLabel": "2017_Sommer",
+      "stemLabel": "So2017-GA1-AE",
+      "taskRel": "2017_Sommer/So2017-GA1-AE.pdf",
+      "solutionRel": "2017_Sommer/So2017-GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2017_Sommer/So2017-GA1-SI",
+      "sectionLabel": "2017_Sommer",
+      "folderLabel": "2017_Sommer",
+      "stemLabel": "So2017-GA1-SI",
+      "taskRel": "2017_Sommer/So2017-GA1-SI.pdf",
+      "solutionRel": "2017_Sommer/So2017-GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2017_Sommer/So2017-GA2",
+      "sectionLabel": "2017_Sommer",
+      "folderLabel": "2017_Sommer",
+      "stemLabel": "So2017-GA2",
+      "taskRel": "2017_Sommer/So2017-GA2.pdf",
+      "solutionRel": "2017_Sommer/So2017-GA2-Loes.pdf"
+    },
+    {
+      "id": "2017_Winter/Aufgaben_und_L_ser/GA1-AE-Wi2017",
+      "sectionLabel": "2017_Winter",
+      "folderLabel": "Aufgaben und Löser",
+      "stemLabel": "GA1-AE-Wi2017",
+      "taskRel": "2017_Winter/Aufgaben und Löser/GA1-AE-Wi2017.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2017_Winter/Aufgaben_und_L_ser/GA1-AE2017-nur-loesung",
+      "sectionLabel": "2017_Winter",
+      "folderLabel": "Aufgaben und Löser",
+      "stemLabel": "GA1-AE2017",
+      "taskRel": null,
+      "solutionRel": "2017_Winter/Aufgaben und Löser/GA1-AE2017-Loes.pdf"
+    },
+    {
+      "id": "2017_Winter/Aufgaben_und_L_ser/GA1-SI-Wi2017",
+      "sectionLabel": "2017_Winter",
+      "folderLabel": "Aufgaben und Löser",
+      "stemLabel": "GA1-SI-Wi2017",
+      "taskRel": "2017_Winter/Aufgaben und Löser/GA1-SI-Wi2017.pdf",
+      "solutionRel": "2017_Winter/Aufgaben und Löser/GA1-SI-Wi2017-Loes.pdf"
+    },
+    {
+      "id": "2017_Winter/Aufgaben_und_L_ser/GA2-Wi2017",
+      "sectionLabel": "2017_Winter",
+      "folderLabel": "Aufgaben und Löser",
+      "stemLabel": "GA2-Wi2017",
+      "taskRel": "2017_Winter/Aufgaben und Löser/GA2-Wi2017.pdf",
+      "solutionRel": "2017_Winter/Aufgaben und Löser/GA2-Wi2017-Loes.pdf"
+    },
+    {
+      "id": "2018_Sommer/So2018-GA1-AE",
+      "sectionLabel": "2018_Sommer",
+      "folderLabel": "2018_Sommer",
+      "stemLabel": "So2018-GA1-AE",
+      "taskRel": "2018_Sommer/So2018-GA1-AE.pdf",
+      "solutionRel": "2018_Sommer/So2018-GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2018_Sommer/So2018-GA1-SI",
+      "sectionLabel": "2018_Sommer",
+      "folderLabel": "2018_Sommer",
+      "stemLabel": "So2018-GA1-SI",
+      "taskRel": "2018_Sommer/So2018-GA1-SI.pdf",
+      "solutionRel": "2018_Sommer/So2018-GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2018_Sommer/So2018-GA2",
+      "sectionLabel": "2018_Sommer",
+      "folderLabel": "2018_Sommer",
+      "stemLabel": "So2018-GA2",
+      "taskRel": "2018_Sommer/So2018-GA2.pdf",
+      "solutionRel": "2018_Sommer/So2018-GA2-Loes.pdf"
+    },
+    {
+      "id": "2018_Winter/Wi2018-GA1-AE",
+      "sectionLabel": "2018_Winter",
+      "folderLabel": "2018_Winter",
+      "stemLabel": "Wi2018-GA1-AE",
+      "taskRel": "2018_Winter/Wi2018-GA1-AE.pdf",
+      "solutionRel": "2018_Winter/Wi2018-GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2018_Winter/Wi2018-GA1-SI",
+      "sectionLabel": "2018_Winter",
+      "folderLabel": "2018_Winter",
+      "stemLabel": "Wi2018-GA1-SI",
+      "taskRel": "2018_Winter/Wi2018-GA1-SI.pdf",
+      "solutionRel": "2018_Winter/Wi2018-GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2018_Winter/Wi2018-GA2",
+      "sectionLabel": "2018_Winter",
+      "folderLabel": "2018_Winter",
+      "stemLabel": "Wi2018-GA2",
+      "taskRel": "2018_Winter/Wi2018-GA2.pdf",
+      "solutionRel": "2018_Winter/Wi2018-GA2-Loes.pdf"
+    },
+    {
+      "id": "2019_Sommer/So2019_GA1-AE",
+      "sectionLabel": "2019_Sommer",
+      "folderLabel": "2019_Sommer",
+      "stemLabel": "So2019_GA1-AE",
+      "taskRel": "2019_Sommer/So2019_GA1-AE.pdf",
+      "solutionRel": "2019_Sommer/So2019_GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2019_Sommer/So2019_GA1-SI",
+      "sectionLabel": "2019_Sommer",
+      "folderLabel": "2019_Sommer",
+      "stemLabel": "So2019_GA1-SI",
+      "taskRel": "2019_Sommer/So2019_GA1-SI.pdf",
+      "solutionRel": "2019_Sommer/So2019_GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2019_Sommer/So2019_GA2",
+      "sectionLabel": "2019_Sommer",
+      "folderLabel": "2019_Sommer",
+      "stemLabel": "So2019_GA2",
+      "taskRel": "2019_Sommer/So2019_GA2.pdf",
+      "solutionRel": "2019_Sommer/So2019_GA2-Loes.pdf"
+    },
+    {
+      "id": "2019_Winter/Wi2019-GA1-AE",
+      "sectionLabel": "2019_Winter",
+      "folderLabel": "2019_Winter",
+      "stemLabel": "Wi2019-GA1-AE",
+      "taskRel": "2019_Winter/Wi2019-GA1-AE.pdf",
+      "solutionRel": "2019_Winter/Wi2019-GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2019_Winter/Wi2019-GA1-SI",
+      "sectionLabel": "2019_Winter",
+      "folderLabel": "2019_Winter",
+      "stemLabel": "Wi2019-GA1-SI",
+      "taskRel": "2019_Winter/Wi2019-GA1-SI.pdf",
+      "solutionRel": "2019_Winter/Wi2019-GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2019_Winter/Wi2019-GA2",
+      "sectionLabel": "2019_Winter",
+      "folderLabel": "2019_Winter",
+      "stemLabel": "Wi2019-GA2",
+      "taskRel": "2019_Winter/Wi2019-GA2.pdf",
+      "solutionRel": "2019_Winter/Wi2019-GA2-Loes.pdf"
+    },
+    {
+      "id": "2020_Sommer/2020_Sommer_GA1-AE",
+      "sectionLabel": "2020_Sommer",
+      "folderLabel": "2020_Sommer",
+      "stemLabel": "2020_Sommer_GA1-AE",
+      "taskRel": "2020_Sommer/2020_Sommer_GA1-AE.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2020_Sommer/2020_Sommer_GA1-AE_L_s",
+      "sectionLabel": "2020_Sommer",
+      "folderLabel": "2020_Sommer",
+      "stemLabel": "2020_Sommer_GA1-AE_Lös",
+      "taskRel": "2020_Sommer/2020_Sommer_GA1-AE_Lös.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2020_Sommer/2020_Sommer_GA1-SI",
+      "sectionLabel": "2020_Sommer",
+      "folderLabel": "2020_Sommer",
+      "stemLabel": "2020_Sommer_GA1-SI",
+      "taskRel": "2020_Sommer/2020_Sommer_GA1-SI.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2020_Sommer/2020_Sommer_GA1-SI_L_s",
+      "sectionLabel": "2020_Sommer",
+      "folderLabel": "2020_Sommer",
+      "stemLabel": "2020_Sommer_GA1-SI_Lös",
+      "taskRel": "2020_Sommer/2020_Sommer_GA1-SI_Lös.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2020_Sommer/2020_Sommer_GA2",
+      "sectionLabel": "2020_Sommer",
+      "folderLabel": "2020_Sommer",
+      "stemLabel": "2020_Sommer_GA2",
+      "taskRel": "2020_Sommer/2020_Sommer_GA2.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2020_Sommer/2020_Sommer_GA2_L_s",
+      "sectionLabel": "2020_Sommer",
+      "folderLabel": "2020_Sommer",
+      "stemLabel": "2020_Sommer_GA2_Lös",
+      "taskRel": "2020_Sommer/2020_Sommer_GA2_Lös.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2020_Winter/Wi2020-GA1-AE",
+      "sectionLabel": "2020_Winter",
+      "folderLabel": "2020_Winter",
+      "stemLabel": "Wi2020-GA1-AE",
+      "taskRel": "2020_Winter/Wi2020-GA1-AE.pdf",
+      "solutionRel": "2020_Winter/Wi2020-GA1-AE-Loes.pdf"
+    },
+    {
+      "id": "2020_Winter/Wi2020-GA1-SI",
+      "sectionLabel": "2020_Winter",
+      "folderLabel": "2020_Winter",
+      "stemLabel": "Wi2020-GA1-SI",
+      "taskRel": "2020_Winter/Wi2020-GA1-SI.pdf",
+      "solutionRel": "2020_Winter/Wi2020-GA1-SI-Loes.pdf"
+    },
+    {
+      "id": "2020_Winter/Wi2020-GA2",
+      "sectionLabel": "2020_Winter",
+      "folderLabel": "2020_Winter",
+      "stemLabel": "Wi2020-GA2",
+      "taskRel": "2020_Winter/Wi2020-GA2.pdf",
+      "solutionRel": "2020_Winter/Wi2020-GA2-Loes.pdf"
+    },
+    {
+      "id": "2020_Winter/CD-Wi2020/IT_Schueler/Schuelerdaten/229/datenblatt",
+      "sectionLabel": "2020_Winter",
+      "folderLabel": "CD-Wi2020/IT Schueler/Schuelerdaten/229",
+      "stemLabel": "datenblatt",
+      "taskRel": "2020_Winter/CD-Wi2020/IT Schueler/Schuelerdaten/229/datenblatt.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2021_Sommer/So2021-GA1-AE",
+      "sectionLabel": "2021_Sommer",
+      "folderLabel": "2021_Sommer",
+      "stemLabel": "So2021-GA1-AE",
+      "taskRel": "2021_Sommer/So2021-GA1-AE.pdf",
+      "solutionRel": "2021_Sommer/So2021-GA1-AE-Lös.pdf"
+    },
+    {
+      "id": "2021_Sommer/So2021-GA1-SI",
+      "sectionLabel": "2021_Sommer",
+      "folderLabel": "2021_Sommer",
+      "stemLabel": "So2021-GA1-SI",
+      "taskRel": "2021_Sommer/So2021-GA1-SI.pdf",
+      "solutionRel": "2021_Sommer/So2021-GA1-SI-Lös.pdf"
+    },
+    {
+      "id": "2021_Sommer/So2021-GA2",
+      "sectionLabel": "2021_Sommer",
+      "folderLabel": "2021_Sommer",
+      "stemLabel": "So2021-GA2",
+      "taskRel": "2021_Sommer/So2021-GA2.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2021_Sommer/So2021-GA2_L_s",
+      "sectionLabel": "2021_Sommer",
+      "folderLabel": "2021_Sommer",
+      "stemLabel": "So2021-GA2_Lös",
+      "taskRel": "2021_Sommer/So2021-GA2_Lös.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2021_Winter/Wi2021_GA1-AE",
+      "sectionLabel": "2021_Winter",
+      "folderLabel": "2021_Winter",
+      "stemLabel": "Wi2021_GA1-AE",
+      "taskRel": "2021_Winter/Wi2021_GA1-AE.pdf",
+      "solutionRel": "2021_Winter/Wi2021_GA1-AE-Lös.pdf"
+    },
+    {
+      "id": "2021_Winter/Wi2021_GA1-SI",
+      "sectionLabel": "2021_Winter",
+      "folderLabel": "2021_Winter",
+      "stemLabel": "Wi2021_GA1-SI",
+      "taskRel": "2021_Winter/Wi2021_GA1-SI.pdf",
+      "solutionRel": "2021_Winter/Wi2021_GA1-SI-Lös.pdf"
+    },
+    {
+      "id": "2021_Winter/Wi2021_GA2",
+      "sectionLabel": "2021_Winter",
+      "folderLabel": "2021_Winter",
+      "stemLabel": "Wi2021_GA2",
+      "taskRel": "2021_Winter/Wi2021_GA2.pdf",
+      "solutionRel": "2021_Winter/Wi2021_GA2-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer/So2022-GA1-AE",
+      "sectionLabel": "2022_Sommer",
+      "folderLabel": "2022_Sommer",
+      "stemLabel": "So2022-GA1-AE",
+      "taskRel": "2022_Sommer/So2022-GA1-AE.pdf",
+      "solutionRel": "2022_Sommer/So2022-GA1-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer/So2022-GA1-SI",
+      "sectionLabel": "2022_Sommer",
+      "folderLabel": "2022_Sommer",
+      "stemLabel": "So2022-GA1-SI",
+      "taskRel": "2022_Sommer/So2022-GA1-SI.pdf",
+      "solutionRel": "2022_Sommer/So2022-GA1-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer/So2022-GA2",
+      "sectionLabel": "2022_Sommer",
+      "folderLabel": "2022_Sommer",
+      "stemLabel": "So2022-GA2",
+      "taskRel": "2022_Sommer/So2022-GA2.pdf",
+      "solutionRel": "2022_Sommer/So2022-GA2-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer/Sommer_2022_CD/Sch_ler/GA_II/FortiGate_600E",
+      "sectionLabel": "2022_Sommer",
+      "folderLabel": "Sommer 2022 CD/Schüler/GA II",
+      "stemLabel": "FortiGate_600E",
+      "taskRel": "2022_Sommer/Sommer 2022 CD/Schüler/GA II/FortiGate_600E.pdf",
+      "solutionRel": null
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-FT1-AE",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "2022_Sommer-Teil2",
+      "stemLabel": "So2022-FT1-AE",
+      "taskRel": "2022_Sommer-Teil2/So2022-FT1-AE.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-FT1-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-FT1-SI",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "2022_Sommer-Teil2",
+      "stemLabel": "So2022-FT1-SI",
+      "taskRel": "2022_Sommer-Teil2/So2022-FT1-SI.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-FT1-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-FT2-AE",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "2022_Sommer-Teil2",
+      "stemLabel": "So2022-FT2-AE",
+      "taskRel": "2022_Sommer-Teil2/So2022-FT2-AE.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-FT2-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-FT2-SI",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "2022_Sommer-Teil2",
+      "stemLabel": "So2022-FT2-SI",
+      "taskRel": "2022_Sommer-Teil2/So2022-FT2-SI.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-FT2-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-Anwendungsentwickler/So2022-FT1-AE",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "So2022-Anwendungsentwickler",
+      "stemLabel": "So2022-FT1-AE",
+      "taskRel": "2022_Sommer-Teil2/So2022-Anwendungsentwickler/So2022-FT1-AE.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-Anwendungsentwickler/So2022-FT1-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-Anwendungsentwickler/So2022-FT2-AE",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "So2022-Anwendungsentwickler",
+      "stemLabel": "So2022-FT2-AE",
+      "taskRel": "2022_Sommer-Teil2/So2022-Anwendungsentwickler/So2022-FT2-AE.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-Anwendungsentwickler/So2022-FT2-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-Digitale_Vernetzer/So2022-FT1-DV",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "So2022-Digitale Vernetzer",
+      "stemLabel": "So2022-FT1-DV",
+      "taskRel": "2022_Sommer-Teil2/So2022-Digitale Vernetzer/So2022-FT1-DV.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-Digitale Vernetzer/So2022-FT1-DV-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-Digitale_Vernetzer/So2022-FT2-DV",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "So2022-Digitale Vernetzer",
+      "stemLabel": "So2022-FT2-DV",
+      "taskRel": "2022_Sommer-Teil2/So2022-Digitale Vernetzer/So2022-FT2-DV.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-Digitale Vernetzer/So2022-FT2-DV-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-Systemintegration/So2022-FT1-SI",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "So2022-Systemintegration",
+      "stemLabel": "So2022-FT1-SI",
+      "taskRel": "2022_Sommer-Teil2/So2022-Systemintegration/So2022-FT1-SI.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-Systemintegration/So2022-FT1-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Sommer-Teil2/So2022-Systemintegration/So2022-FT2-SI",
+      "sectionLabel": "2022_Sommer-Teil2",
+      "folderLabel": "So2022-Systemintegration",
+      "stemLabel": "So2022-FT2-SI",
+      "taskRel": "2022_Sommer-Teil2/So2022-Systemintegration/So2022-FT2-SI.pdf",
+      "solutionRel": "2022_Sommer-Teil2/So2022-Systemintegration/So2022-FT2-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter/Wi2022-GA1-AE",
+      "sectionLabel": "2022_Winter",
+      "folderLabel": "2022_Winter",
+      "stemLabel": "Wi2022-GA1-AE",
+      "taskRel": "2022_Winter/Wi2022-GA1-AE.pdf",
+      "solutionRel": "2022_Winter/Wi2022-GA1-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter/Wi2022-GA1-SI",
+      "sectionLabel": "2022_Winter",
+      "folderLabel": "2022_Winter",
+      "stemLabel": "Wi2022-GA1-SI",
+      "taskRel": "2022_Winter/Wi2022-GA1-SI.pdf",
+      "solutionRel": "2022_Winter/Wi2022-GA1-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter/Wi2022-GA2",
+      "sectionLabel": "2022_Winter",
+      "folderLabel": "2022_Winter",
+      "stemLabel": "Wi2022-GA2",
+      "taskRel": "2022_Winter/Wi2022-GA2.pdf",
+      "solutionRel": "2022_Winter/Wi2022-GA2-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Anwendungsentwicklung/Wi2022-FT1-AE",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Anwendungsentwicklung",
+      "stemLabel": "Wi2022-FT1-AE",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Anwendungsentwicklung/Wi2022-FT1-AE.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Anwendungsentwicklung/Wi2022-FT1-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Anwendungsentwicklung/Wi2022-FT2-AE",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Anwendungsentwicklung",
+      "stemLabel": "Wi2022-FT2-AE",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Anwendungsentwicklung/Wi2022-FT2-AE.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Anwendungsentwicklung/Wi2022-FT2-AE-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Daten_und_Prozessanalyse/Wi2022-FT1-DP",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Daten und Prozessanalyse",
+      "stemLabel": "Wi2022-FT1-DP",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Daten und Prozessanalyse/Wi2022-FT1-DP.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Daten und Prozessanalyse/Wi2022-FT1-DP-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Daten_und_Prozessanalyse/Wi2022-FT2-DP",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Daten und Prozessanalyse",
+      "stemLabel": "Wi2022-FT2-DP",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Daten und Prozessanalyse/Wi2022-FT2-DP.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Daten und Prozessanalyse/Wi2022-FT2-DP-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Digitale_Vernetzung/Wi2022-FT1-DV",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Digitale Vernetzung",
+      "stemLabel": "Wi2022-FT1-DV",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Digitale Vernetzung/Wi2022-FT1-DV.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Digitale Vernetzung/Wi2022-FT1-DV-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Digitale_Vernetzung/Wi2022-FT2-DV",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Digitale Vernetzung",
+      "stemLabel": "Wi2022-FT2-DV",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Digitale Vernetzung/Wi2022-FT2-DV.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Digitale Vernetzung/Wi2022-FT2-DV-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Systemintegration/Wi2022-FT1-SI",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Systemintegration",
+      "stemLabel": "Wi2022-FT1-SI",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Systemintegration/Wi2022-FT1-SI.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Systemintegration/Wi2022-FT1-SI-Lös.pdf"
+    },
+    {
+      "id": "2022_Winter-Teil2/Wi2022-Systemintegration/Wi2022-FT2-SI",
+      "sectionLabel": "2022_Winter-Teil2",
+      "folderLabel": "Wi2022-Systemintegration",
+      "stemLabel": "Wi2022-FT2-SI",
+      "taskRel": "2022_Winter-Teil2/Wi2022-Systemintegration/Wi2022-FT2-SI.pdf",
+      "solutionRel": "2022_Winter-Teil2/Wi2022-Systemintegration/Wi2022-FT2-SI-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Anwendungsentwicklung/So2023-BT1-AE",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Anwendungsentwicklung",
+      "stemLabel": "So2023-BT1-AE",
+      "taskRel": "2023_Sommer-Teil2/So2023-Anwendungsentwicklung/So2023-BT1-AE.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Anwendungsentwicklung/So2023-BT1-AE-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Anwendungsentwicklung/So2023-BT2-AE",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Anwendungsentwicklung",
+      "stemLabel": "So2023-BT2-AE",
+      "taskRel": "2023_Sommer-Teil2/So2023-Anwendungsentwicklung/So2023-BT2-AE.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Anwendungsentwicklung/So2023-BT2-AE-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Daten-_und_Prozessanalyse/So2023-BT1-PA",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Daten- und Prozessanalyse",
+      "stemLabel": "So2023-BT1-PA",
+      "taskRel": "2023_Sommer-Teil2/So2023-Daten- und Prozessanalyse/So2023-BT1-PA.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Daten- und Prozessanalyse/So2023-BT1-PA-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Daten-_und_Prozessanalyse/So2023-BT2-PA",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Daten- und Prozessanalyse",
+      "stemLabel": "So2023-BT2-PA",
+      "taskRel": "2023_Sommer-Teil2/So2023-Daten- und Prozessanalyse/So2023-BT2-PA.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Daten- und Prozessanalyse/So2023-BT2-PA-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Digitale_Vernetzung/So2023-BT1-DV",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Digitale Vernetzung",
+      "stemLabel": "So2023-BT1-DV",
+      "taskRel": "2023_Sommer-Teil2/So2023-Digitale Vernetzung/So2023-BT1-DV.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Digitale Vernetzung/So2023-BT1-DV-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Digitale_Vernetzung/So2023-BT2-DV",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Digitale Vernetzung",
+      "stemLabel": "So2023-BT2-DV",
+      "taskRel": "2023_Sommer-Teil2/So2023-Digitale Vernetzung/So2023-BT2-DV.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Digitale Vernetzung/So2023-BT2-DV-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Systemintegration/So2023-BT1-SI",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Systemintegration",
+      "stemLabel": "So2023-BT1-SI",
+      "taskRel": "2023_Sommer-Teil2/So2023-Systemintegration/So2023-BT1-SI.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Systemintegration/So2023-BT1-SI-Lös.pdf"
+    },
+    {
+      "id": "2023_Sommer-Teil2/So2023-Systemintegration/So2023-BT2-SI",
+      "sectionLabel": "2023_Sommer-Teil2",
+      "folderLabel": "So2023-Systemintegration",
+      "stemLabel": "So2023-BT2-SI",
+      "taskRel": "2023_Sommer-Teil2/So2023-Systemintegration/So2023-BT2-SI.pdf",
+      "solutionRel": "2023_Sommer-Teil2/So2023-Systemintegration/So2023-BT2-SI-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Anwendungsentwicklung/Wi2023-BT1-AE",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Anwendungsentwicklung",
+      "stemLabel": "Wi2023-BT1-AE",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Anwendungsentwicklung/Wi2023-BT1-AE.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Anwendungsentwicklung/Wi2023-BT1-AE-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Anwendungsentwicklung/Wi2023-BT2-AE",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Anwendungsentwicklung",
+      "stemLabel": "Wi2023-BT2-AE",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Anwendungsentwicklung/Wi2023-BT2-AE.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Anwendungsentwicklung/Wi2023-BT2-AE-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Daten-_und_Prozessanalyse/Wi2023-BT1-PA",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Daten- und Prozessanalyse",
+      "stemLabel": "Wi2023-BT1-PA",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Daten- und Prozessanalyse/Wi2023-BT1-PA.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Daten- und Prozessanalyse/Wi2023-BT1-PA-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Daten-_und_Prozessanalyse/Wi2023-BT2-PA",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Daten- und Prozessanalyse",
+      "stemLabel": "Wi2023-BT2-PA",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Daten- und Prozessanalyse/Wi2023-BT2-PA.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Daten- und Prozessanalyse/Wi2023-BT2-PA-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Digitale_Vernetzung/Wi2023-BT1-DV",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Digitale Vernetzung",
+      "stemLabel": "Wi2023-BT1-DV",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Digitale Vernetzung/Wi2023-BT1-DV.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Digitale Vernetzung/Wi2023-BT1-DV-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Digitale_Vernetzung/Wi2023-BT2-DV",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Digitale Vernetzung",
+      "stemLabel": "Wi2023-BT2-DV",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Digitale Vernetzung/Wi2023-BT2-DV.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Digitale Vernetzung/Wi2023-BT2-DV-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Systemintegration/Wi2023-BT1-SI",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Systemintegration",
+      "stemLabel": "Wi2023-BT1-SI",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Systemintegration/Wi2023-BT1-SI.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Systemintegration/Wi2023-BT1-SI-Lös.pdf"
+    },
+    {
+      "id": "2023_Winter-Teil2/Wi2023-Systemintegration/Wi2023-BT2-SI",
+      "sectionLabel": "2023_Winter-Teil2",
+      "folderLabel": "Wi2023-Systemintegration",
+      "stemLabel": "Wi2023-BT2-SI",
+      "taskRel": "2023_Winter-Teil2/Wi2023-Systemintegration/Wi2023-BT2-SI.pdf",
+      "solutionRel": "2023_Winter-Teil2/Wi2023-Systemintegration/Wi2023-BT2-SI-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Anwendungsentwicklung/So2024-BT1-AE",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Anwendungsentwicklung",
+      "stemLabel": "So2024-BT1-AE",
+      "taskRel": "2024_Sommer-Teil2/So2024-Anwendungsentwicklung/So2024-BT1-AE.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Anwendungsentwicklung/So2024-BT1-AE-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Anwendungsentwicklung/So2024-BT2-AE",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Anwendungsentwicklung",
+      "stemLabel": "So2024-BT2-AE",
+      "taskRel": "2024_Sommer-Teil2/So2024-Anwendungsentwicklung/So2024-BT2-AE.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Anwendungsentwicklung/So2024-BT2-AE-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Daten-_und_Prozessanalyse/So2024-BT1-PA",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Daten- und Prozessanalyse",
+      "stemLabel": "So2024-BT1-PA",
+      "taskRel": "2024_Sommer-Teil2/So2024-Daten- und Prozessanalyse/So2024-BT1-PA.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Daten- und Prozessanalyse/So2024-BT1-PA-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Daten-_und_Prozessanalyse/So2024-BT2-PA",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Daten- und Prozessanalyse",
+      "stemLabel": "So2024-BT2-PA",
+      "taskRel": "2024_Sommer-Teil2/So2024-Daten- und Prozessanalyse/So2024-BT2-PA.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Daten- und Prozessanalyse/So2024-BT2-PA-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Digitale_Vernetzung/So2024-BT1-DV",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Digitale Vernetzung",
+      "stemLabel": "So2024-BT1-DV",
+      "taskRel": "2024_Sommer-Teil2/So2024-Digitale Vernetzung/So2024-BT1-DV.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Digitale Vernetzung/So2024-BT1-DV-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Digitale_Vernetzung/So2024-BT2-DV",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Digitale Vernetzung",
+      "stemLabel": "So2024-BT2-DV",
+      "taskRel": "2024_Sommer-Teil2/So2024-Digitale Vernetzung/So2024-BT2-DV.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Digitale Vernetzung/So2024-BT2-DV-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Systemintegration/So2024-BT1-SI",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Systemintegration",
+      "stemLabel": "So2024-BT1-SI",
+      "taskRel": "2024_Sommer-Teil2/So2024-Systemintegration/So2024-BT1-SI.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Systemintegration/So2024-BT1-SI-Lös.pdf"
+    },
+    {
+      "id": "2024_Sommer-Teil2/So2024-Systemintegration/So2024-BT2-SI",
+      "sectionLabel": "2024_Sommer-Teil2",
+      "folderLabel": "So2024-Systemintegration",
+      "stemLabel": "So2024-BT2-SI",
+      "taskRel": "2024_Sommer-Teil2/So2024-Systemintegration/So2024-BT2-SI.pdf",
+      "solutionRel": "2024_Sommer-Teil2/So2024-Systemintegration/So2024-BT2-SI-Lös.pdf"
+    },
+    {
+      "id": "2025_Sommer_Teil2/So2025-AP_Teil2-Anwendungsentwickler/So2025-AE-AP_Teil2-BT1",
+      "sectionLabel": "2025_Sommer_Teil2",
+      "folderLabel": "So2025-AP Teil2-Anwendungsentwickler",
+      "stemLabel": "So2025-AE-AP Teil2-BT1",
+      "taskRel": "2025_Sommer_Teil2/So2025-AP Teil2-Anwendungsentwickler/So2025-AE-AP Teil2-BT1.pdf",
+      "solutionRel": "2025_Sommer_Teil2/So2025-AP Teil2-Anwendungsentwickler/So2025-AE-AP Teil2-BT1-Lös.pdf"
+    },
+    {
+      "id": "2025_Sommer_Teil2/So2025-AP_Teil2-Anwendungsentwickler/So2025-AE-AP_Teil2-BT2",
+      "sectionLabel": "2025_Sommer_Teil2",
+      "folderLabel": "So2025-AP Teil2-Anwendungsentwickler",
+      "stemLabel": "So2025-AE-AP Teil2-BT2",
+      "taskRel": "2025_Sommer_Teil2/So2025-AP Teil2-Anwendungsentwickler/So2025-AE-AP Teil2-BT2.pdf",
+      "solutionRel": "2025_Sommer_Teil2/So2025-AP Teil2-Anwendungsentwickler/So2025-AE-AP Teil2-BT2-Lös.pdf"
+    },
+    {
+      "id": "2025_Sommer_Teil2/So2025-AP_Teil2-Digitale_Vernetzer/So2025-DV-AP_Teil2-BT1",
+      "sectionLabel": "2025_Sommer_Teil2",
+      "folderLabel": "So2025-AP Teil2-Digitale Vernetzer",
+      "stemLabel": "So2025-DV-AP Teil2-BT1",
+      "taskRel": "2025_Sommer_Teil2/So2025-AP Teil2-Digitale Vernetzer/So2025-DV-AP Teil2-BT1.pdf",
+      "solutionRel": "2025_Sommer_Teil2/So2025-AP Teil2-Digitale Vernetzer/So2025-DV-AP Teil2-BT1-Lös.pdf"
+    },
+    {
+      "id": "2025_Sommer_Teil2/So2025-AP_Teil2-Digitale_Vernetzer/So2025-DV-AP_Teil2-BT2",
+      "sectionLabel": "2025_Sommer_Teil2",
+      "folderLabel": "So2025-AP Teil2-Digitale Vernetzer",
+      "stemLabel": "So2025-DV-AP Teil2-BT2",
+      "taskRel": "2025_Sommer_Teil2/So2025-AP Teil2-Digitale Vernetzer/So2025-DV-AP Teil2-BT2.pdf",
+      "solutionRel": "2025_Sommer_Teil2/So2025-AP Teil2-Digitale Vernetzer/So2025-DV-AP Teil2-BT2-Lös.pdf"
+    },
+    {
+      "id": "2025_Sommer_Teil2/So2025-AP_Teil2-Systemintegration/So2025-SI-AP_Teil2-BT1",
+      "sectionLabel": "2025_Sommer_Teil2",
+      "folderLabel": "So2025-AP Teil2-Systemintegration",
+      "stemLabel": "So2025-SI-AP Teil2-BT1",
+      "taskRel": "2025_Sommer_Teil2/So2025-AP Teil2-Systemintegration/So2025-SI-AP Teil2-BT1.pdf",
+      "solutionRel": "2025_Sommer_Teil2/So2025-AP Teil2-Systemintegration/So2025-SI-AP Teil2-BT1-Lös.pdf"
+    },
+    {
+      "id": "2025_Sommer_Teil2/So2025-AP_Teil2-Systemintegration/So2025-SI-AP_Teil2-BT2",
+      "sectionLabel": "2025_Sommer_Teil2",
+      "folderLabel": "So2025-AP Teil2-Systemintegration",
+      "stemLabel": "So2025-SI-AP Teil2-BT2",
+      "taskRel": "2025_Sommer_Teil2/So2025-AP Teil2-Systemintegration/So2025-SI-AP Teil2-BT2.pdf",
+      "solutionRel": "2025_Sommer_Teil2/So2025-AP Teil2-Systemintegration/So2025-SI-AP Teil2-BT2-Lös.pdf"
+    },
+    {
+      "id": "2025_Winter_Teil2/2025_Winter-Teil2-Anwendungsentwicklung/Winter-AP-Teil2-1_AE_",
+      "sectionLabel": "2025_Winter_Teil2",
+      "folderLabel": "2025_Winter-Teil2-Anwendungsentwicklung",
+      "stemLabel": "Winter-AP-Teil2-1(AE)",
+      "taskRel": "2025_Winter_Teil2/2025_Winter-Teil2-Anwendungsentwicklung/Winter-AP-Teil2-1(AE).pdf",
+      "solutionRel": "2025_Winter_Teil2/2025_Winter-Teil2-Anwendungsentwicklung/Winter-AP-Teil2-1(AE)-Lös.pdf"
+    },
+    {
+      "id": "2025_Winter_Teil2/2025_Winter-Teil2-Anwendungsentwicklung/Winter-AP-Teil2-2_AE_",
+      "sectionLabel": "2025_Winter_Teil2",
+      "folderLabel": "2025_Winter-Teil2-Anwendungsentwicklung",
+      "stemLabel": "Winter-AP-Teil2-2(AE)",
+      "taskRel": "2025_Winter_Teil2/2025_Winter-Teil2-Anwendungsentwicklung/Winter-AP-Teil2-2(AE).pdf",
+      "solutionRel": "2025_Winter_Teil2/2025_Winter-Teil2-Anwendungsentwicklung/Winter-AP-Teil2-2(AE)-Lös.pdf"
+    },
+    {
+      "id": "2025_Winter_Teil2/2025_Winter-Teil2-Systemintegration/Winter-AP-Teil2-1_SI_",
+      "sectionLabel": "2025_Winter_Teil2",
+      "folderLabel": "2025_Winter-Teil2-Systemintegration",
+      "stemLabel": "Winter-AP-Teil2-1(SI)",
+      "taskRel": "2025_Winter_Teil2/2025_Winter-Teil2-Systemintegration/Winter-AP-Teil2-1(SI).pdf",
+      "solutionRel": "2025_Winter_Teil2/2025_Winter-Teil2-Systemintegration/Winter-AP-Teil2-1(SI)-Lös.pdf"
+    },
+    {
+      "id": "2025_Winter_Teil2/2025_Winter-Teil2-Systemintegration/Winter-AP-Teil2-2_SI_",
+      "sectionLabel": "2025_Winter_Teil2",
+      "folderLabel": "2025_Winter-Teil2-Systemintegration",
+      "stemLabel": "Winter-AP-Teil2-2(SI)",
+      "taskRel": "2025_Winter_Teil2/2025_Winter-Teil2-Systemintegration/Winter-AP-Teil2-2(SI).pdf",
+      "solutionRel": "2025_Winter_Teil2/2025_Winter-Teil2-Systemintegration/Winter-AP-Teil2-2(SI)-Lös.pdf"
+    }
+  ]
+}

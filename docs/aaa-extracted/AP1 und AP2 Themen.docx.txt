@@ -1,0 +1,236 @@
+AP1 und AP2– Wichtige Themen für BWL, BTI und BTS
+
+Inhalt
+
+AP1 und AP2– Wichtige	1
+
+1. BWL – Betriebswirtschaftslehre (für FIAE & FISI)	1
+
+2. BTI – Betriebliche IT-Prozesse (für FIAE & FISI)	2
+
+3. BTS – Technische Systeme (unterschiedliche Gewichtung für FISI & FIAE)	3
+
+3.2 Netzwerktechnik (besonders wichtig für FISI)	3
+
+3.3 Betriebssysteme (Linux & Windows)	4
+
+3.4 Programmierung & Entwicklung (FIAE stark; FISI leicht)	4
+
+
+
+1. BWL – Betriebswirtschaftslehre (für FIAE & FISI)
+
+1.1 Unternehmensformen
+
+Einzelunternehmen
+
+Personengesellschaften (GbR, OHG, KG)
+
+Kapitalgesellschaften (GmbH, AG)
+
+Haftung, Geschäftsführung, Gewinnverteilung
+
+1.2 Wirtschaftliches Handeln
+
+Wirtschaftlichkeitsprinzip (Minimalprinzip, Maximalprinzip)
+
+Produktivität, Wirtschaftlichkeit, Rentabilität
+
+1.3 Kosten- und Leistungsrechnung
+
+Kostenarten, Kostenstellen, Kostenträger
+
+Fixe/variable Kosten
+
+Deckungsbeitrag & Break-Even-Point
+
+Kalkulationen (Zuschlagskalkulation, Divisionskalkulation)
+
+1.4 Finanzierung & Investition
+
+Kreditarten
+
+Investitionsrechnung (Amortisation, Kapitalwert – einfache Form)
+
+1.5 Marketing
+
+Marktanalyse, Zielgruppen
+
+Preisstrategien
+
+
+
+1.6 Recht & Datenschutz
+
+BDSG & DSGVO – Grundprinzipien
+
+Rechte betroffener Personen
+
+Impressumspflicht, Auftragsverarbeitung
+
+Grundzüge Vertragsrecht: Kauf-, Dienst-, Werkvertrag
+
+
+
+2. BTI – Betriebliche IT-Prozesse (für FIAE & FISI)
+
+2.1 Projektmanagement
+
+Projektphasen (Initiierung → Planung → Durchführung → Abschluss)
+
+Lasten-/Pflichtenheft
+
+Gantt-Diagramm, Netzplantechnik (kritischer Pfad)
+
+SMART-Ziele
+
+Risikoanalyse
+
+2.2 ITIL / Service Management
+
+ITIL Grundbegriffe 
+
+Incident Management
+
+Problem Management
+
+Change Management
+
+SLA / OLA / KPI
+
+Service Lifecycle
+
+2.3 Softwarebereitstellung & Betrieb
+
+Client- und Serverbereitstellung
+
+Rolloutkonzepte
+
+Deployment-Arten
+
+Lizenzmodelle (User/Device CAL, Open License etc.)
+
+2.4 Qualitätsmanagement
+
+Qualitätssicherung
+
+Testarten (Unit, Integration, System, Abnahme)
+
+Dokumentation
+
+
+
+
+
+2.5 IT-Sicherheit & Organisation
+
+Zugriffskontrollen (RBAC, ACL)
+
+Sicherheitsrichtlinien (Password Policy)
+
+Backup-Konzepte (Voll, Inkrementell, Differenziell)
+
+Notfallkonzepte 
+
+
+
+3. BTS – Technische Systeme (unterschiedliche Gewichtung für FISI & FIAE)
+
+3.1 Hardware (FISI stark; FIAE mittel)
+
+Aufbau eines Computers (CPU, RAM, NVMe, Mainboard…)
+
+RAID-Typen (0, 1, 5, 10)
+
+Netzteile, Stromverbrauch, USV
+
+Peripherie & Schnittstellen (USB, SATA, PCIe, HDMI…)
+
+3.2 Netzwerktechnik (besonders wichtig für FISI)
+
+Grundlagen
+
+OSI-Modell
+
+TCP/IP-Modell
+
+IPv4/IPv6
+
+Subnetting (CIDR, Subnetzmasken, Berechnungen)
+
+Geräte
+
+Router, Switch, Access Point
+
+Managed/Unmanaged Switches
+
+Firewall-Typen
+
+Protokolle
+
+DHCP
+
+DNS
+
+HTTP/HTTPS
+
+SMTP/IMAP/POP3
+
+FTP/SFTP
+
+VLAN, VPN
+
+
+
+3.3 Betriebssysteme (Linux & Windows)
+
+Windows:
+
+Benutzer- & Rechteverwaltung
+
+Domäne vs. Arbeitsgruppe
+
+Rollen & Features
+
+PowerShell Basics
+
+Linux:
+
+Dateisystemstruktur
+
+Standardbefehle (ls, cd, grep, chmod, chown…)
+
+Paketmanager (apt, yum)
+
+Dienste (systemctl)
+
+
+
+3.4 Programmierung & Entwicklung (FIAE stark; FISI leicht)
+
+Datentypen
+
+Kontrollstrukturen (If, Schleifen)
+
+Objektorientierung (Klasse, Objekt, Vererbung)
+
+Algorithmen & Pseudocode
+
+Datenbanken 
+
+SQL-Basics (SELECT, JOIN, WHERE, GROUP BY)
+
+Normalisierung (1NF, 2NF, 3NF)
+
+Für FIAE zusätzlich:
+
+Entwicklungsprozesse (Agile, Scrum, V-Modell XT)
+
+Versionsverwaltung (Git)
+
+
+
+
+
+
+

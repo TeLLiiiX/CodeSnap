@@ -1,0 +1,10 @@
+202601_PPT Master_LX_kl 2.potx
+
+Error: Could not find the body element: are you sure this is a docx file?
+    at Object.convertXmlToDocument (C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\docx\document-xml-reader.js:14:19)
+    at C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\docx\docx-reader.js:84:35
+    at Result.flatMap (C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\results.js:20:22)
+    at C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\docx\docx-reader.js:78:40
+    at Result.flatMap (C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\results.js:20:22)
+    at C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\docx\docx-reader.js:77:33
+    at C:\Users\merkeln\OneDrive - Läpple Ausbildungs GmbH\Desktop\Karteilern\node_modules\mammoth\lib\docx\docx-reader.js:188:24

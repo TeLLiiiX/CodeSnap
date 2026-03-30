@@ -1,0 +1,32 @@
+
+
+### Aufgabe
+
+						
+Anlage 3 - BWL						
+						
+						
+zu Aufgabe 3.2						
+Schuhverkäufe des letzten Jahres vom Standort Indien:						
+						
+Schuhmodell-Bezeichnung	verkaufte Stückzahl	Einzelpreis in Euro				
+TopSport black	73,917	229.00 €				
+TopSport white	54,235	229.00 €				
+TopSport blue	28,111	229.00 €				
+AllDay black	9,512	129.00 €				
+AllDay white	6,795	129.00 €				
+WinterGrip black	8,144	442.00 €				
+WinterGrip brown	8,256	442.00 €				
+SummerWalk green	1,912	89.00 €				
+SummerWalk white	4,178	89.00 €				
+SummerWalk blue	2,977	89.00 €				
+SummerWalk yellow	1,344	89.00 €				
+Flipflop colored	89,124	49.90 €				
+Summe						
+						
+						
+						
+						
+						
+						
+						

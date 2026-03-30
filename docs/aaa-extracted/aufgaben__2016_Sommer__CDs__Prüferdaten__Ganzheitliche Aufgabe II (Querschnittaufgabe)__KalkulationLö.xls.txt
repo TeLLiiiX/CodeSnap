@@ -1,0 +1,28 @@
+
+
+### ABC_Analyse
+
+						
+						
+Rang	Nummer	Bezeichnung	Stück	Einzelpreis	Gesamt-wert €	Wertanteil in %
+						
+4	200114	Federgabel	1	 61.20 € 	 61.20 € 	11%
+7	210421	Speichen	60	 0.10 € 	 6.00 € 	1%
+5	220321	Reifen	2	 29.25 € 	 58.50 € 	10%
+3	200532	Scheibenbremsen	2	 38.33 € 	 76.66 € 	13%
+2	200692	Schaltung	1	 120.00 € 	 120.00 € 	21%
+8	220452	Zug	2	 0.80 € 	 1.60 € 	0%
+1	200634	Rahmen	1	 242.21 € 	 242.21 € 	42%
+6	210123	Griffe	2	 3.80 € 	 7.60 € 	1%
+		Summe:			 573.77 € 	100%
+						
+		Rang	Bezeichnung	Wertanteil		Einordnung
+				%	kumuliert	A,B,C-Gut
+		1	Rahmen	42%	42%	A
+		2	Schaltung	21%	63%	A
+		3	Scheibenbremsen	13%	76%	B
+		4	Federgabel	11%	87%	B
+		5	Reifen	10%	97%	C
+		6	Griffe	1%	99%	C
+		7	Speichen	1%	100%	C
+		8	Zug	0%	100%	C

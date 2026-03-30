@@ -1,0 +1,1537 @@
+[
+  {
+    "rel": "202601_PPT Master_LX_kl 2.potx",
+    "note": "potx — siehe HINWEIS",
+    "out": "docs\\aaa-extracted\\202601_PPT Master_LX_kl 2.potx__HINWEIS.txt"
+  },
+  {
+    "rel": "Angriffsmuster.docx",
+    "out": "docs\\aaa-extracted\\Angriffsmuster.docx.txt",
+    "chars": 8688
+  },
+  {
+    "rel": "Anleitung Maßnahmenbewertung 4.docx",
+    "out": "docs\\aaa-extracted\\Anleitung Maßnahmenbewertung 4.docx.txt",
+    "chars": 5169
+  },
+  {
+    "rel": "AP1 und AP2 Themen.docx",
+    "out": "docs\\aaa-extracted\\AP1 und AP2 Themen.docx.txt",
+    "chars": 3403
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\CD\\Prüferdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\Break_Even_Point_Lösungen.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__CD__Prüferdaten__Ganzheitliche Aufgabe II (Querschnittaufgabe)__Break_Even_Point_Lösungen.xls.txt",
+    "chars": 4581
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\CD\\Schülerdaten\\FA 228\\Kalkulation.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__CD__Schülerdaten__FA 228__Kalkulation.xls.txt",
+    "chars": 277
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\CD\\Schülerdaten\\FA 229\\Deckungsbeitrag.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__CD__Schülerdaten__FA 229__Deckungsbeitrag.xls.txt",
+    "chars": 359
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\CD\\Schülerdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\Break_Even_Point.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__CD__Schülerdaten__Ganzheitliche Aufgabe II (Querschnittaufgabe)__Break_Even_Point.xls.txt",
+    "chars": 272
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\So2015_GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__So2015_GA1-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\So2015_GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__So2015_GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\So2015_GA1-SI_Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__So2015_GA1-SI_Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\So2015_GA1_AE_Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__So2015_GA1_AE_Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\So2015_GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__So2015_GA2.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2015_Sommer\\So2015_GA2_Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2015_Sommer__So2015_GA2_Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2015_Winter",
+    "skipped": "no-ext"
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Prüferdaten\\FA 228\\Aufgabe_1 Lösung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Prüferdaten__FA 228__Aufgabe_1 Lösung.xlsx.txt",
+    "chars": 477
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Prüferdaten\\FA 229\\Skifahrenlö.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Prüferdaten__FA 229__Skifahrenlö.xls.txt",
+    "chars": 1733
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Prüferdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\KalkulationLö.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Prüferdaten__Ganzheitliche Aufgabe II (Querschnittaufgabe)__KalkulationLö.xls.txt",
+    "chars": 742
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Prüferdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\GA1-AE-FA 228\\Aufgabe_1.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Schülerdaten__GA1-AE-FA 228__Aufgabe_1.xlsx.txt",
+    "chars": 429
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\GA1-SI-FA 229\\LogSkipass.txt",
+    "skipped": ".txt"
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\GA1-SI-FA 229\\Skifahren.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Schülerdaten__GA1-SI-FA 229__Skifahren.xls.txt",
+    "chars": 803
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\IWF300.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Schülerdaten__Ganzheitliche Aufgabe II (Querschnittaufgabe)__IWF300.pdf.txt",
+    "chars": 4234
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\Kalkulation.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Schülerdaten__Ganzheitliche Aufgabe II (Querschnittaufgabe)__Kalkulation.xls.txt",
+    "chars": 530
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\CDs\\Schülerdaten\\Ganzheitliche Aufgabe II (Querschnittaufgabe)\\WLANAPOC.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__CDs__Schülerdaten__Ganzheitliche Aufgabe II (Querschnittaufgabe)__WLANAPOC.pdf.txt",
+    "chars": 3468
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\So2016-GA1-AE-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__So2016-GA1-AE-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\So2016-GA2-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__So2016-GA2-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\So2016-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__So2016-GA2.pdf.txt",
+    "chars": 24
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\So2016_GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__So2016_GA1-AE.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\So2016_GA1-SI-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__So2016_GA1-SI-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2016_Sommer\\So2016_GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2016_Sommer__So2016_GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\FA 228\\Aufgabe3_Lehrer.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__pruefer__FA 228__Aufgabe3_Lehrer.xls.txt",
+    "chars": 2293
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\FA 229\\Bilanz_Lösung.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__pruefer__FA 229__Bilanz_Lösung.xls.txt",
+    "chars": 491
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\Ganzheitliche Aufgabe 2 (Querschnittaufgabe)\\IBANPruefziffer_Lsg.class",
+    "skipped": ".class"
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\Ganzheitliche Aufgabe 2 (Querschnittaufgabe)\\IBANPruefziffer_Lsg.java",
+    "skipped": ".java"
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\Ganzheitliche Aufgabe 2 (Querschnittaufgabe)\\lager_Lösg.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__pruefer__Ganzheitliche Aufgabe 2 (Querschnittaufgabe)__lager_Lösg.xls.txt",
+    "chars": 736
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\Ganzheitliche Aufgabe 2 (Querschnittaufgabe)\\lastschrift_loesung.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\pruefer\\Ganzheitliche Aufgabe 2 (Querschnittaufgabe)\\vertrieb_Lösg.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__pruefer__Ganzheitliche Aufgabe 2 (Querschnittaufgabe)__vertrieb_Lösg.xls.txt",
+    "chars": 770
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\schueler\\GA1-AE (FA 228)\\Aufgabe3.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__schueler__GA1-AE (FA 228)__Aufgabe3.xls.txt",
+    "chars": 1983
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\schueler\\GA1-SI (FA 229)\\Bilanz.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__schueler__GA1-SI (FA 229)__Bilanz.xls.txt",
+    "chars": 141
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\schueler\\GA2\\lager.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__schueler__GA2__lager.xls.txt",
+    "chars": 599
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\CDs-So2017\\schueler\\GA2\\vertrieb.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__CDs-So2017__schueler__GA2__vertrieb.xls.txt",
+    "chars": 596
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\So2017-GA1-AE-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__So2017-GA1-AE-Loes.pdf.txt",
+    "chars": 4
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\So2017-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__So2017-GA1-AE.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\So2017-GA1-SI-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__So2017-GA1-SI-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\So2017-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__So2017-GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\So2017-GA2-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__So2017-GA2-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2017_Sommer\\So2017-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Sommer__So2017-GA2.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\Aufgaben und Löser\\GA1-AE-Wi2017.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__Aufgaben und Löser__GA1-AE-Wi2017.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\Aufgaben und Löser\\GA1-AE2017-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__Aufgaben und Löser__GA1-AE2017-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\Aufgaben und Löser\\GA1-SI-Wi2017-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__Aufgaben und Löser__GA1-SI-Wi2017-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\Aufgaben und Löser\\GA1-SI-Wi2017.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__Aufgaben und Löser__GA1-SI-Wi2017.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\Aufgaben und Löser\\GA2-Wi2017-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__Aufgaben und Löser__GA2-Wi2017-Loes.pdf.txt",
+    "chars": 4
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\Aufgaben und Löser\\GA2-Wi2017.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__Aufgaben und Löser__GA2-Wi2017.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Prüferdaten\\FA 228\\Aufgabe1_Lösung.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__CDs__Prüferdaten__FA 228__Aufgabe1_Lösung.xls.txt",
+    "chars": 3039
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Prüferdaten\\GA II (Querschnittaufgabe)\\BAB Lösung.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__CDs__Prüferdaten__GA II (Querschnittaufgabe)__BAB Lösung.xls.txt",
+    "chars": 1021
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Prüferdaten\\GA II (Querschnittaufgabe)\\format.css",
+    "skipped": ".css"
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Prüferdaten\\GA II (Querschnittaufgabe)\\formular.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Prüferdaten\\GA II (Querschnittaufgabe)\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Schülerdaten\\FA 228\\Aufgabe1.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__CDs__Schülerdaten__FA 228__Aufgabe1.xls.txt",
+    "chars": 453
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Schülerdaten\\GA II (Querschnittaufgabe)\\BAB.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__CDs__Schülerdaten__GA II (Querschnittaufgabe)__BAB.xls.txt",
+    "chars": 680
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Schülerdaten\\GA II (Querschnittaufgabe)\\BABkor.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2017_Winter__CDs__Schülerdaten__GA II (Querschnittaufgabe)__BABkor.xls.txt",
+    "chars": 665
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Schülerdaten\\GA II (Querschnittaufgabe)\\formular.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2017_Winter\\CDs\\Schülerdaten\\GA II (Querschnittaufgabe)\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\CD\\Prüferdaten\\FA 228\\loesung-aufgabe-2-lagerveraenderung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__CD__Prüferdaten__FA 228__loesung-aufgabe-2-lagerveraenderung.xlsx.txt",
+    "chars": 418
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\CD\\Prüferdaten\\GA II (Querschnittaufgabe)\\Netzplan.pptx",
+    "skipped": ".pptx"
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\CD\\Prüferdaten\\GA II (Querschnittaufgabe)\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\CD\\Schülerdaten\\GA II (Querschnittaufgabe) keine Daten erforderlich\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\So2018-GA1-AE-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__So2018-GA1-AE-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\So2018-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__So2018-GA1-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\So2018-GA1-SI-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__So2018-GA1-SI-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\So2018-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__So2018-GA1-SI.pdf.txt",
+    "chars": 16
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\So2018-GA2-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__So2018-GA2-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2018_Sommer\\So2018-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2018_Sommer__So2018-GA2.pdf.txt",
+    "chars": 16
+  },
+  {
+    "rel": "aufgaben\\2018_Winter",
+    "skipped": "no-ext"
+  },
+  {
+    "rel": "aufgaben\\2019_Sommer",
+    "skipped": "no-ext"
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Prüferdaten\\.DS_Store",
+    "skipped": "no-ext"
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Prüferdaten\\FA 228\\Lösungen Angebotsvergleich.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__CDs__Prüferdaten__FA 228__Lösungen Angebotsvergleich.xlsx.txt",
+    "chars": 1052
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Prüferdaten\\FA 229\\BWL_Aufgabe 3_1 mit Loesung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__CDs__Prüferdaten__FA 229__BWL_Aufgabe 3_1 mit Loesung.xlsx.txt",
+    "chars": 613
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Prüferdaten\\GA II (Querschnittaufgabe)\\Darlehensberechnung.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__CDs__Prüferdaten__GA II (Querschnittaufgabe)__Darlehensberechnung.xls.txt",
+    "chars": 1124
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Schülerdaten\\.DS_Store",
+    "skipped": "no-ext"
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Schülerdaten\\FA 228\\Angebotsvergleich Vorlage.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__CDs__Schülerdaten__FA 228__Angebotsvergleich Vorlage.xls.txt",
+    "chars": 715
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\CDs\\Schülerdaten\\FA 229\\BWL_Aufgabe 3_1.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__CDs__Schülerdaten__FA 229__BWL_Aufgabe 3_1.xlsx.txt",
+    "chars": 407
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\Wi2019-GA1-AE-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__Wi2019-GA1-AE-Loes.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\Wi2019-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__Wi2019-GA1-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\Wi2019-GA1-SI-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__Wi2019-GA1-SI-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\Wi2019-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__Wi2019-GA1-SI.pdf.txt",
+    "chars": 24
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\Wi2019-GA2-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__Wi2019-GA2-Loes.pdf.txt",
+    "chars": 4
+  },
+  {
+    "rel": "aufgaben\\2019_Winter\\Wi2019-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2019_Winter__Wi2019-GA2.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\2020_Sommer_GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__2020_Sommer_GA1-AE.pdf.txt",
+    "chars": 28
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\2020_Sommer_GA1-AE_Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__2020_Sommer_GA1-AE_Lös.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\2020_Sommer_GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__2020_Sommer_GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\2020_Sommer_GA1-SI_Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__2020_Sommer_GA1-SI_Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\2020_Sommer_GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__2020_Sommer_GA2.pdf.txt",
+    "chars": 24
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\2020_Sommer_GA2_Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__2020_Sommer_GA2_Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\CD-So2020\\Prüferdaten\\FA 229\\Lsg_Aufg2Kostenkalkulation.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__CD-So2020__Prüferdaten__FA 229__Lsg_Aufg2Kostenkalkulation.xlsx.txt",
+    "chars": 2444
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\CD-So2020\\Prüferdaten\\GA II (Querschnittaufgabe)\\Lsg_WLAN-Planung.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__CD-So2020__Prüferdaten__GA II (Querschnittaufgabe)__Lsg_WLAN-Planung.xls.txt",
+    "chars": 6598
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\CD-So2020\\Schülerdaten\\FA 229\\Aufg2Kostenkalkulation_Vorlage.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__CD-So2020__Schülerdaten__FA 229__Aufg2Kostenkalkulation_Vorlage.xlsx.txt",
+    "chars": 1954
+  },
+  {
+    "rel": "aufgaben\\2020_Sommer\\CD-So2020\\Schülerdaten\\GA II (Querschnittaufgabe)\\WLAN-Planung.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Sommer__CD-So2020__Schülerdaten__GA II (Querschnittaufgabe)__WLAN-Planung.xls.txt",
+    "chars": 2431
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\CD-Wi2020\\IT Schueler\\Schuelerdaten\\228\\Inventar_Bilanz.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__CD-Wi2020__IT Schueler__Schuelerdaten__228__Inventar_Bilanz.xlsx.txt",
+    "chars": 1736
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\CD-Wi2020\\IT Schueler\\Schuelerdaten\\229\\datenblatt.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__CD-Wi2020__IT Schueler__Schuelerdaten__229__datenblatt.pdf.txt",
+    "chars": 9261
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\CD-Wi2020\\IT Schueler\\Schuelerdaten\\GA II (Querschnittsaufgabe für alle IT-Berufe)\\Darlehen.xls",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__CD-Wi2020__IT Schueler__Schuelerdaten__GA II (Querschnittsaufgabe für alle IT-Berufe)__Darlehen.xls.txt",
+    "chars": 432
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\CD-Wi2020\\Prueferdaten\\228\\Inventar_Bilanz_Loesung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__CD-Wi2020__Prueferdaten__228__Inventar_Bilanz_Loesung.xlsx.txt",
+    "chars": 2535
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\CD-Wi2020\\Prueferdaten\\GA II (Querschnittsaufgabe für alle IT-Berufe)\\Darlehen_Lösung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__CD-Wi2020__Prueferdaten__GA II (Querschnittsaufgabe für alle IT-Berufe)__Darlehen_Lösung.xlsx.txt",
+    "chars": 1114
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\Wi2020-GA1-AE-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__Wi2020-GA1-AE-Loes.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\Wi2020-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__Wi2020-GA1-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\Wi2020-GA1-SI-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__Wi2020-GA1-SI-Loes.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\Wi2020-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__Wi2020-GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\Wi2020-GA2-Loes.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__Wi2020-GA2-Loes.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2020_Winter\\Wi2020-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2020_Winter__Wi2020-GA2.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\CD_So2021\\Prüferdaten\\228\\Loesung Aufgabe 2 Kunden_ABC.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__CD_So2021__Prüferdaten__228__Loesung Aufgabe 2 Kunden_ABC.xlsx.txt",
+    "chars": 1494
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\CD_So2021\\Schuelerdaten\\228\\Kunden_ABC.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__CD_So2021__Schuelerdaten__228__Kunden_ABC.xlsx.txt",
+    "chars": 1100
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\So2021-GA1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__So2021-GA1-AE-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\So2021-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__So2021-GA1-AE.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\So2021-GA1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__So2021-GA1-SI-Lös.pdf.txt",
+    "chars": 65
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\So2021-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__So2021-GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\So2021-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__So2021-GA2.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2021_Sommer\\So2021-GA2_Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Sommer__So2021-GA2_Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\CD-Wi2021\\Prueferdaten\\228\\Lösung ABC-BioPharm.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__CD-Wi2021__Prueferdaten__228__Lösung ABC-BioPharm.xlsx.txt",
+    "chars": 1348
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\CD-Wi2021\\Schuelerdaten\\228\\ABC-BioPharm.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__CD-Wi2021__Schuelerdaten__228__ABC-BioPharm.xlsx.txt",
+    "chars": 903
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\Wi2021_GA1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__Wi2021_GA1-AE-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\Wi2021_GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__Wi2021_GA1-AE.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\Wi2021_GA1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__Wi2021_GA1-SI-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\Wi2021_GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__Wi2021_GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\Wi2021_GA2-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__Wi2021_GA2-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2021_Winter\\Wi2021_GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2021_Winter__Wi2021_GA2.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\So2022-GA1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__So2022-GA1-AE-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\So2022-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__So2022-GA1-AE.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\So2022-GA1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__So2022-GA1-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\So2022-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__So2022-GA1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\So2022-GA2-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__So2022-GA2-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\So2022-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__So2022-GA2.pdf.txt",
+    "chars": 18
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\FA 228\\Optimale Bestellmenge Lösung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__Sommer 2022 CD__Prüfer__FA 228__Optimale Bestellmenge Lösung.xlsx.txt",
+    "chars": 740
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\FA 229\\Vorlage_Aufg1_Handelskalk_Loesung.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__Sommer 2022 CD__Prüfer__FA 229__Vorlage_Aufg1_Handelskalk_Loesung.xlsx.txt",
+    "chars": 1003
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\GA II\\agb.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\GA II\\index.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\GA II\\kontakt.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\GA II\\logo.gif",
+    "skipped": ".gif"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\GA II\\style.css",
+    "skipped": ".css"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Prüfer\\GA II\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\agb.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\FortiGate_600E.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__Sommer 2022 CD__Schüler__GA II__FortiGate_600E.pdf.txt",
+    "chars": 18776
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\index.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\kontakt.html",
+    "skipped": ".html"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\logo.gif",
+    "skipped": ".gif"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\style.css",
+    "skipped": ".css"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA II\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA1-AE\\Optimale Bestellmenge.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__Sommer 2022 CD__Schüler__GA1-AE__Optimale Bestellmenge.xlsx.txt",
+    "chars": 457
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer\\Sommer 2022 CD\\Schüler\\GA1-SI\\Vorlage_Aufg1_Handelskalk_Schueler.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer__Sommer 2022 CD__Schüler__GA1-SI__Vorlage_Aufg1_Handelskalk_Schueler.xlsx.txt",
+    "chars": 825
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Anwendungsentwickler\\So2022-FT1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Anwendungsentwickler__So2022-FT1-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Anwendungsentwickler\\So2022-FT1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Anwendungsentwickler__So2022-FT1-AE.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Anwendungsentwickler\\So2022-FT2-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Anwendungsentwickler__So2022-FT2-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Anwendungsentwickler\\So2022-FT2-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Anwendungsentwickler__So2022-FT2-AE.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Digitale Vernetzer\\So2022-FT1-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Digitale Vernetzer__So2022-FT1-DV-Lös.pdf.txt",
+    "chars": 8445
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Digitale Vernetzer\\So2022-FT1-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Digitale Vernetzer__So2022-FT1-DV.pdf.txt",
+    "chars": 7507
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Digitale Vernetzer\\So2022-FT2-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Digitale Vernetzer__So2022-FT2-DV-Lös.pdf.txt",
+    "chars": 3529
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Digitale Vernetzer\\So2022-FT2-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Digitale Vernetzer__So2022-FT2-DV.pdf.txt",
+    "chars": 11611
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT1-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT1-AE.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT1-SI-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT2-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT2-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT2-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT2-AE.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT2-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT2-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-FT2-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-FT2-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Systemintegration\\So2022-FT1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Systemintegration__So2022-FT1-SI-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Systemintegration\\So2022-FT1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Systemintegration__So2022-FT1-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Systemintegration\\So2022-FT2-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Systemintegration__So2022-FT2-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Systemintegration\\So2022-FT2-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Sommer-Teil2__So2022-Systemintegration__So2022-FT2-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Sommer-Teil2\\So2022-Systemintegration\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\CD-Winter 2022\\Prüferdaten\\GA1-SI (FA 229)\\Lösung 3 BWL - Schuhbestand.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__CD-Winter 2022__Prüferdaten__GA1-SI (FA 229)__Lösung 3 BWL - Schuhbestand.xlsx.txt",
+    "chars": 2042
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\CD-Winter 2022\\Schülerdaten\\GA1-SI (FA 229)\\Schuhbestand.xlsx",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__CD-Winter 2022__Schülerdaten__GA1-SI (FA 229)__Schuhbestand.xlsx.txt",
+    "chars": 689
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\Wi2022-GA1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__Wi2022-GA1-AE-Lös.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\Wi2022-GA1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__Wi2022-GA1-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\Wi2022-GA1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__Wi2022-GA1-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\Wi2022-GA1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__Wi2022-GA1-SI.pdf.txt",
+    "chars": 16
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\Wi2022-GA2-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__Wi2022-GA2-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Winter\\Wi2022-GA2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter__Wi2022-GA2.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Anwendungsentwicklung\\Wi2022-FT1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Anwendungsentwicklung__Wi2022-FT1-AE-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Anwendungsentwicklung\\Wi2022-FT1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Anwendungsentwicklung__Wi2022-FT1-AE.pdf.txt",
+    "chars": 22
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Anwendungsentwicklung\\Wi2022-FT2-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Anwendungsentwicklung__Wi2022-FT2-AE-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Anwendungsentwicklung\\Wi2022-FT2-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Anwendungsentwicklung__Wi2022-FT2-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Daten und Prozessanalyse\\Wi2022-FT1-DP-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Daten und Prozessanalyse__Wi2022-FT1-DP-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Daten und Prozessanalyse\\Wi2022-FT1-DP.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Daten und Prozessanalyse__Wi2022-FT1-DP.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Daten und Prozessanalyse\\Wi2022-FT2-DP-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Daten und Prozessanalyse__Wi2022-FT2-DP-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Daten und Prozessanalyse\\Wi2022-FT2-DP.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Daten und Prozessanalyse__Wi2022-FT2-DP.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Digitale Vernetzung\\Wi2022-FT1-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Digitale Vernetzung__Wi2022-FT1-DV-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Digitale Vernetzung\\Wi2022-FT1-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Digitale Vernetzung__Wi2022-FT1-DV.pdf.txt",
+    "chars": 24
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Digitale Vernetzung\\Wi2022-FT2-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Digitale Vernetzung__Wi2022-FT2-DV-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Digitale Vernetzung\\Wi2022-FT2-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Digitale Vernetzung__Wi2022-FT2-DV.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Systemintegration\\Wi2022-FT1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Systemintegration__Wi2022-FT1-SI-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Systemintegration\\Wi2022-FT1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Systemintegration__Wi2022-FT1-SI.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Systemintegration\\Wi2022-FT2-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Systemintegration__Wi2022-FT2-SI-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2022_Winter-Teil2\\Wi2022-Systemintegration\\Wi2022-FT2-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2022_Winter-Teil2__Wi2022-Systemintegration__Wi2022-FT2-SI.pdf.txt",
+    "chars": 18
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Anwendungsentwicklung\\So2023-BT1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Anwendungsentwicklung__So2023-BT1-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Anwendungsentwicklung\\So2023-BT1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Anwendungsentwicklung__So2023-BT1-AE.pdf.txt",
+    "chars": 16
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Anwendungsentwicklung\\So2023-BT2-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Anwendungsentwicklung__So2023-BT2-AE-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Anwendungsentwicklung\\So2023-BT2-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Anwendungsentwicklung__So2023-BT2-AE.pdf.txt",
+    "chars": 18
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Daten- und Prozessanalyse\\So2023-BT1-PA-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Daten- und Prozessanalyse__So2023-BT1-PA-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Daten- und Prozessanalyse\\So2023-BT1-PA.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Daten- und Prozessanalyse__So2023-BT1-PA.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Daten- und Prozessanalyse\\So2023-BT2-PA-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Daten- und Prozessanalyse__So2023-BT2-PA-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Daten- und Prozessanalyse\\So2023-BT2-PA.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Daten- und Prozessanalyse__So2023-BT2-PA.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Digitale Vernetzung\\So2023-BT1-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Digitale Vernetzung__So2023-BT1-DV-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Digitale Vernetzung\\So2023-BT1-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Digitale Vernetzung__So2023-BT1-DV.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Digitale Vernetzung\\So2023-BT2-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Digitale Vernetzung__So2023-BT2-DV-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Digitale Vernetzung\\So2023-BT2-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Digitale Vernetzung__So2023-BT2-DV.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Systemintegration\\So2023-BT1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Systemintegration__So2023-BT1-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Systemintegration\\So2023-BT1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Systemintegration__So2023-BT1-SI.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Systemintegration\\So2023-BT2-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Systemintegration__So2023-BT2-SI-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Systemintegration\\So2023-BT2-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Sommer-Teil2__So2023-Systemintegration__So2023-BT2-SI.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2023_Sommer-Teil2\\So2023-Systemintegration\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Anwendungsentwicklung\\Wi2023-BT1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Anwendungsentwicklung__Wi2023-BT1-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Anwendungsentwicklung\\Wi2023-BT1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Anwendungsentwicklung__Wi2023-BT1-AE.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Anwendungsentwicklung\\Wi2023-BT2-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Anwendungsentwicklung__Wi2023-BT2-AE-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Anwendungsentwicklung\\Wi2023-BT2-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Anwendungsentwicklung__Wi2023-BT2-AE.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Daten- und Prozessanalyse\\Wi2023-BT1-PA-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Daten- und Prozessanalyse__Wi2023-BT1-PA-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Daten- und Prozessanalyse\\Wi2023-BT1-PA.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Daten- und Prozessanalyse__Wi2023-BT1-PA.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Daten- und Prozessanalyse\\Wi2023-BT2-PA-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Daten- und Prozessanalyse__Wi2023-BT2-PA-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Daten- und Prozessanalyse\\Wi2023-BT2-PA.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Daten- und Prozessanalyse__Wi2023-BT2-PA.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Digitale Vernetzung\\Wi2023-BT1-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Digitale Vernetzung__Wi2023-BT1-DV-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Digitale Vernetzung\\Wi2023-BT1-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Digitale Vernetzung__Wi2023-BT1-DV.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Digitale Vernetzung\\Wi2023-BT2-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Digitale Vernetzung__Wi2023-BT2-DV-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Digitale Vernetzung\\Wi2023-BT2-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Digitale Vernetzung__Wi2023-BT2-DV.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Systemintegration\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Systemintegration\\Wi2023-BT1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Systemintegration__Wi2023-BT1-SI-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Systemintegration\\Wi2023-BT1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Systemintegration__Wi2023-BT1-SI.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Systemintegration\\Wi2023-BT2-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Systemintegration__Wi2023-BT2-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2023_Winter-Teil2\\Wi2023-Systemintegration\\Wi2023-BT2-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2023_Winter-Teil2__Wi2023-Systemintegration__Wi2023-BT2-SI.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Anwendungsentwicklung\\So2024-BT1-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Anwendungsentwicklung__So2024-BT1-AE-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Anwendungsentwicklung\\So2024-BT1-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Anwendungsentwicklung__So2024-BT1-AE.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Anwendungsentwicklung\\So2024-BT2-AE-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Anwendungsentwicklung__So2024-BT2-AE-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Anwendungsentwicklung\\So2024-BT2-AE.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Anwendungsentwicklung__So2024-BT2-AE.pdf.txt",
+    "chars": 16
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Daten- und Prozessanalyse\\So2024-BT1-PA-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Daten- und Prozessanalyse__So2024-BT1-PA-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Daten- und Prozessanalyse\\So2024-BT1-PA.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Daten- und Prozessanalyse__So2024-BT1-PA.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Daten- und Prozessanalyse\\So2024-BT2-PA-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Daten- und Prozessanalyse__So2024-BT2-PA-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Daten- und Prozessanalyse\\So2024-BT2-PA.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Daten- und Prozessanalyse__So2024-BT2-PA.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Digitale Vernetzung\\So2024-BT1-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Digitale Vernetzung__So2024-BT1-DV-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Digitale Vernetzung\\So2024-BT1-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Digitale Vernetzung__So2024-BT1-DV.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Digitale Vernetzung\\So2024-BT2-DV-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Digitale Vernetzung__So2024-BT2-DV-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Digitale Vernetzung\\So2024-BT2-DV.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Digitale Vernetzung__So2024-BT2-DV.pdf.txt",
+    "chars": 22
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Systemintegration\\So2024-BT1-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Systemintegration__So2024-BT1-SI-Lös.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Systemintegration\\So2024-BT1-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Systemintegration__So2024-BT1-SI.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Systemintegration\\So2024-BT2-SI-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Systemintegration__So2024-BT2-SI-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Systemintegration\\So2024-BT2-SI.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2024_Sommer-Teil2__So2024-Systemintegration__So2024-BT2-SI.pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2024_Sommer-Teil2\\So2024-Systemintegration\\Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Anwendungsentwickler\\So2025-AE-AP Teil2-BT1-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Anwendungsentwickler__So2025-AE-AP Teil2-BT1-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Anwendungsentwickler\\So2025-AE-AP Teil2-BT1.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Anwendungsentwickler__So2025-AE-AP Teil2-BT1.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Anwendungsentwickler\\So2025-AE-AP Teil2-BT2-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Anwendungsentwickler__So2025-AE-AP Teil2-BT2-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Anwendungsentwickler\\So2025-AE-AP Teil2-BT2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Anwendungsentwickler__So2025-AE-AP Teil2-BT2.pdf.txt",
+    "chars": 20
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Digitale Vernetzer\\So2025-DV-AP Teil2-BT1-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Digitale Vernetzer__So2025-DV-AP Teil2-BT1-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Digitale Vernetzer\\So2025-DV-AP Teil2-BT1.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Digitale Vernetzer__So2025-DV-AP Teil2-BT1.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Digitale Vernetzer\\So2025-DV-AP Teil2-BT2-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Digitale Vernetzer__So2025-DV-AP Teil2-BT2-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Digitale Vernetzer\\So2025-DV-AP Teil2-BT2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Digitale Vernetzer__So2025-DV-AP Teil2-BT2.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Systemintegration\\So2025-SI-AP Teil2-BT1-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Systemintegration__So2025-SI-AP Teil2-BT1-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Systemintegration\\So2025-SI-AP Teil2-BT1.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Systemintegration__So2025-SI-AP Teil2-BT1.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Systemintegration\\So2025-SI-AP Teil2-BT2-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Systemintegration__So2025-SI-AP Teil2-BT2-Lös.pdf.txt",
+    "chars": 10
+  },
+  {
+    "rel": "aufgaben\\2025_Sommer_Teil2\\So2025-AP Teil2-Systemintegration\\So2025-SI-AP Teil2-BT2.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Sommer_Teil2__So2025-AP Teil2-Systemintegration__So2025-SI-AP Teil2-BT2.pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Anwendungsentwicklung\\Winter-AP-Teil2-1(AE)-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Anwendungsentwicklung__Winter-AP-Teil2-1(AE)-Lös.pdf.txt",
+    "chars": 6
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Anwendungsentwicklung\\Winter-AP-Teil2-1(AE).pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Anwendungsentwicklung__Winter-AP-Teil2-1(AE).pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Anwendungsentwicklung\\Winter-AP-Teil2-2(AE)-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Anwendungsentwicklung__Winter-AP-Teil2-2(AE)-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Anwendungsentwicklung\\Winter-AP-Teil2-2(AE).pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Anwendungsentwicklung__Winter-AP-Teil2-2(AE).pdf.txt",
+    "chars": 12
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Systemintegration\\Winter-AP-Teil2-1(SI)-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Systemintegration__Winter-AP-Teil2-1(SI)-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Systemintegration\\Winter-AP-Teil2-1(SI).pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Systemintegration__Winter-AP-Teil2-1(SI).pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Systemintegration\\Winter-AP-Teil2-2(SI)-Lös.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Systemintegration__Winter-AP-Teil2-2(SI)-Lös.pdf.txt",
+    "chars": 8
+  },
+  {
+    "rel": "aufgaben\\2025_Winter_Teil2\\2025_Winter-Teil2-Systemintegration\\Winter-AP-Teil2-2(SI).pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__2025_Winter_Teil2__2025_Winter-Teil2-Systemintegration__Winter-AP-Teil2-2(SI).pdf.txt",
+    "chars": 14
+  },
+  {
+    "rel": "aufgaben\\Antworten_AP1_AP2_FISI_FIAE 1.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__Antworten_AP1_AP2_FISI_FIAE 1.pdf.txt",
+    "chars": 38322
+  },
+  {
+    "rel": "aufgaben\\FIAE_Pruefungsfragen_Antworten (1) 1.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__FIAE_Pruefungsfragen_Antworten (1) 1.pdf.txt",
+    "chars": 290992
+  },
+  {
+    "rel": "aufgaben\\FISI_Pruefungsfragen_Antworten (1) 1.pdf",
+    "out": "docs\\aaa-extracted\\aufgaben__FISI_Pruefungsfragen_Antworten (1) 1.pdf.txt",
+    "chars": 389536
+  },
+  {
+    "rel": "Backup 1.docx",
+    "out": "docs\\aaa-extracted\\Backup 1.docx.txt",
+    "chars": 1850
+  },
+  {
+    "rel": "BT-S Prüfungsthemen.docx",
+    "out": "docs\\aaa-extracted\\BT-S Prüfungsthemen.docx.txt",
+    "chars": 1268
+  },
+  {
+    "rel": "BTI Prüfungsthemen.docx",
+    "out": "docs\\aaa-extracted\\BTI Prüfungsthemen.docx.txt",
+    "chars": 5198
+  },
+  {
+    "rel": "BWL  Prüfungsthemen.docx",
+    "out": "docs\\aaa-extracted\\BWL  Prüfungsthemen.docx.txt",
+    "chars": 727
+  },
+  {
+    "rel": "BWL AP 1+2 Themen.docx",
+    "out": "docs\\aaa-extracted\\BWL AP 1+2 Themen.docx.txt",
+    "chars": 1704
+  },
+  {
+    "rel": "CMD Befehle.docx",
+    "out": "docs\\aaa-extracted\\CMD Befehle.docx.txt",
+    "chars": 5262
+  },
+  {
+    "rel": "Fachbegriffe mit Erklärung Englisch und Deutsch.docx",
+    "out": "docs\\aaa-extracted\\Fachbegriffe mit Erklärung Englisch und Deutsch.docx.txt",
+    "chars": 4963
+  },
+  {
+    "rel": "Fragekatalog Teil1 5.docx",
+    "out": "docs\\aaa-extracted\\Fragekatalog Teil1 5.docx.txt",
+    "chars": 58636
+  },
+  {
+    "rel": "HTML 5.docx",
+    "out": "docs\\aaa-extracted\\HTML 5.docx.txt",
+    "chars": 4098
+  },
+  {
+    "rel": "HTML 7.docx",
+    "out": "docs\\aaa-extracted\\HTML 7.docx.txt",
+    "chars": 7239
+  },
+  {
+    "rel": "HTML 8.docx",
+    "out": "docs\\aaa-extracted\\HTML 8.docx.txt",
+    "chars": 7374
+  },
+  {
+    "rel": "KI Grundlagen 3.docx",
+    "out": "docs\\aaa-extracted\\KI Grundlagen 3.docx.txt",
+    "chars": 13942
+  },
+  {
+    "rel": "Maßnahmenbewertung nach 6 MonatenBereich_ FISIKursstart_ 03_25MN_ 62792025(1-5) (1).xlsx",
+    "out": "docs\\aaa-extracted\\Maßnahmenbewertung nach 6 MonatenBereich_ FISIKursstart_ 03_25MN_ 62792025(1-5) (1).xlsx.txt",
+    "chars": 6172
+  },
+  {
+    "rel": "Maßnahmenbewertung nach 6 MonatenBereich_ FISIKursstart_ 03_25MN_ 62792025(1-5).xlsx",
+    "out": "docs\\aaa-extracted\\Maßnahmenbewertung nach 6 MonatenBereich_ FISIKursstart_ 03_25MN_ 62792025(1-5).xlsx.txt",
+    "chars": 6172
+  },
+  {
+    "rel": "MQTT 8.docx",
+    "out": "docs\\aaa-extracted\\MQTT 8.docx.txt",
+    "chars": 6910
+  },
+  {
+    "rel": "Projektmanagement 6.docx",
+    "out": "docs\\aaa-extracted\\Projektmanagement 6.docx.txt",
+    "chars": 6347
+  },
+  {
+    "rel": "QRCode für Maßnahmenbewertung nach 6 Monaten_Bereich_ FISI_Kursstart_ 03_25_MN_ 62792025 (1).png",
+    "skipped": ".png"
+  },
+  {
+    "rel": "Thumbs.db",
+    "skipped": ".db"
+  },
+  {
+    "rel": "WISO Wirtschaftskunde Prüfungsthemen.docx",
+    "out": "docs\\aaa-extracted\\WISO Wirtschaftskunde Prüfungsthemen.docx.txt",
+    "chars": 1056
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2020_Lernerfolgskontrolle LF1-LF5.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2020_Lernerfolgskontrolle LF1-LF5.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2020_Lernerfolgskontrolle LF1-LF5.zip__unpacked",
+    "inner_docx": 1,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 14289,
+    "chars_pdf": 39000,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2021_Musterprüfung-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2021_Musterprüfung-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2021_Musterprüfung-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 27199,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2022_Sommer-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2022_Sommer-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2022_Sommer-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 32,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2022_Winter-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2022_Winter-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2022_Winter-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 40,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2023_Sommer-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2023_Sommer-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2023_Sommer-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 42,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2023_Winter-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2023_Winter-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2023_Winter-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 32,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2024_Sommer-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2024_Sommer-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2024_Sommer-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 36,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2024_Winter-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2024_Winter-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2024_Winter-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 34,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2025_Sommer-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2025_Sommer-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2025_Sommer-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 28,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "aufgaben\\neue Prüfungsordnung ab So2022 (1)\\neue Prüfungsordnung ab So2022\\Teil 1 - Prüfungen\\2025_Winter-Teil1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2025_Winter-Teil1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\aufgaben__neue Prüfungsordnung ab So2022 (1)__neue Prüfungsordnung ab So2022__Teil 1 - Prüfungen__2025_Winter-Teil1.zip__unpacked",
+    "inner_docx": 0,
+    "inner_pdf": 2,
+    "inner_sheets": 0,
+    "chars_docx": 0,
+    "chars_pdf": 34,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  },
+  {
+    "rel": "Prüfungen 1.zip",
+    "zip_inventory": "docs\\aaa-extracted\\Prüfungen 1.zip__ZIP_INVENTORY.txt",
+    "unpacked": "docs\\aaa-extracted\\Prüfungen 1.zip__unpacked",
+    "inner_docx": 1,
+    "inner_pdf": 46,
+    "inner_sheets": 0,
+    "chars_docx": 14289,
+    "chars_pdf": 66799,
+    "chars_sheets": 0,
+    "pdf_errors": 0
+  }
+]

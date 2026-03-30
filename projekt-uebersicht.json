@@ -1,0 +1,205 @@
+{
+  "projekt": {
+    "name": "Karteilern / IHK LernApp – IT Adventure",
+    "typ": "Progressive Web App (PWA)",
+    "sprache": "de",
+    "zielgruppe": "Umschüler Anwendungsentwickler IHK Heilbronn-Franken (AP1 + AP2)",
+    "kurzbeschreibung": "Gamifizierte Lern-App für die IHK-Abschlussprüfung — RPG-Style XP, Level (1–50), Quests, Boss Fights, Statistik. Alles lokal im Browser (IndexedDB)."
+  },
+  "fragenbank": {
+    "datei": "src/data/cards/index.js (re-export: ihk-default-cards.js)",
+    "anzahl_gesamt": 565,
+    "pro_thema_min": 55,
+    "quest_id": "quest-ihk-master-bank",
+    "themen": [
+      "AP1 · Grundlagen (55+)",
+      "AP1 · Hardware (55+)",
+      "AP1 · Netzwerk inkl. Subnetting (55+)",
+      "AP1 · Sicherheit & Datenschutz (55+)",
+      "AP2 · UML & OOP (55+)",
+      "AP2 · SQL & Datenbanken (55+)",
+      "AP2 · API & HTTP (55+)",
+      "AP2 · Entwurfsmuster (55+)",
+      "WiSo (55+)",
+      "IHK · Prüfung & Ausbildung (55+)"
+    ]
+  },
+  "design_aaa": {
+    "theme_css": "src/styles/aaa-theme.css (Mesh, Tokens, Fokusringe, Selection, app-ready #root-Einstieg)",
+    "typografie": "Instrument Serif (Display), Outfit (UI), JetBrains Mono (Timer)",
+    "weltkarte": "src/components/WorldMap.jsx + ADVENTURE_ZONES; Lernen ?zone=pathLabel",
+    "polish": "Safe-Area, RouteFallback, 404, ErrorBoundary, MC-Motion, TutorialCoach Fokusfalle+Pfeiltasten+aria-live, Lernen Karten-Swap-Animation+Outcome-CTAs, Decks/Einstellungen/Prüfung/TrophyRoom Glas-Panels, page--wide :has",
+    "game_art": "public/assets/game/startscreen-bg.(webp|png|jpg) → HubBackdrop; optional public/assets/game/icons/hub-*.png → HubActionIcon (Fallback Emoji). Doku: PACK-ASSETS-AUSWAHL.md, public/assets/game/README.md"
+  },
+  "roadmap_spiel_abenteuer": [
+    "Story mit Verzweigung & gespeicherten Entscheidungen (meta.story)",
+    "Weltkarte: Freischalten pro XP/Quest, Insel-Layout statt Grid",
+    "Wöchentliche Story-Quest + NPC-Dialoge (Mentor, Quoten-Bot)",
+    "Sammelobjekte / Lore-Einträge pro richtiger Serie",
+    "Boss-Vorbot: Mini-Quiz vor Prüfung mit Narrativ",
+    "Soundtrack / Ambience (optional, stumm schaltbar)",
+    "Adaptive Schwierigkeit: mehr Subnetting wenn stark in Netzwerk",
+    "Koop-Modus: Streak-Vergleich mit Lernpartner (nur lokal/Zeit)",
+    "Season-Events: IHK-Countdown, Prüfungstag-Quest"
+  ],
+  "hauptfunktionen": [
+    {
+      "bereich": "Quests / Lernen",
+      "beschreibung": "Quests (ehem. Decks) mit Fokus-Shield, Pomodoro, Perfect-Focus-Bonus; Spaced Repetition + /lernen?mode=due",
+      "route": "/lernen"
+    },
+    {
+      "bereich": "Boss Fight",
+      "beschreibung": "Prüfungssimulation = Boss; ≥67% = Sieg + 500 XP + Abzeichen",
+      "route": "/pruefung"
+    },
+    {
+      "bereich": "Trophy Room",
+      "beschreibung": "Achievements, XP-Graph, 365-Tage-Heatmap, Badges",
+      "route": "/statistik"
+    },
+    {
+      "bereich": "Quest Builder",
+      "beschreibung": "CSV-Import als Quest, Daily-Quests, Welcome-to-the-Grid Intro",
+      "route": "/quests"
+    },
+    {
+      "bereich": "Einstellungen",
+      "beschreibung": "Sound, Pomodoro, ADHS-Modus, Backup",
+      "route": "/einstellungen"
+    }
+  ],
+  "kartenformate": [
+    {
+      "kind": "flash",
+      "beschreibung": "Klassische Karteikarte (Vorder-/Rückseite)"
+    },
+    {
+      "kind": "mc",
+      "beschreibung": "Multiple Choice (2–6 Optionen, eine richtig)"
+    },
+    {
+      "kind": "gap",
+      "beschreibung": "Lückentext (template mit ___, pipe-getrennte Antworten)"
+    },
+    {
+      "kind": "free",
+      "beschreibung": "Freitext (akzeptierte Antworten als Musterlösung)"
+    },
+    {
+      "kind": "match",
+      "beschreibung": "Zuordnung (Paare links|rechts zuordnen)"
+    },
+    {
+      "kind": "subnet",
+      "beschreibung": "IPv4-Subnetz (ip, prefix, task: network/broadcast/first_host/last_host/num_hosts)"
+    },
+    {
+      "kind": "radix",
+      "beschreibung": "Binär/Dezimal-Umrechnung (bin_to_dec oder dec_to_bin)"
+    },
+    {
+      "kind": "order",
+      "beschreibung": "Reihenfolge (Zeilen chronologisch oder logisch sortieren)"
+    }
+  ],
+  "technik": {
+    "frontend": "React (Vite, minifiziert)",
+    "daten": "Nur lokal im Browser (localStorage / IndexedDB)",
+    "offline": "PWA mit Service Worker (sw.js, Workbox)",
+    "fonts": "Fraunces (Display), Source Sans 3 (Body)",
+    "theme": "dark (#0c0e12)"
+  },
+  "datenschutz": {
+    "analytics": false,
+    "server": false,
+    "datenlage": "Alles clientseitig — Backup via JSON-Export möglich"
+  },
+  "wichtige_begriffe": {
+    "quest": "Kartensammlung (ehem. Deck)",
+    "domain": "IT-Domain (ehem. Area), z.B. Netzwerk-Citadelle, Datenbank-Dungeon",
+    "boss": "Prüfungssimulation; Besiegen bei ≥67%",
+    "pathLabel": "Fach/Unterthema einer Karte (optional)",
+    "progress": "Lernfortschritt pro Karte (u.a. lastRating, nextReview, ease, interval, reps für Rhythmus)",
+    "masterclass": "Optional card.masterclass (string oder { blocks }) für manuellen Tiefenblick; sonst auto buildMasterclass.js",
+    "gamification": "XP, Level, Streak, Badges, Boss-Defeats"
+  },
+  "gamification": {
+    "player_profile": {
+      "xp_system": "XP pro Karte je nach Typ (flash:5, mc:6, subnet:12, radix:10, …)",
+      "level_system": "Level 1 (IT-Novize) bis 50 (Senior Architect)",
+      "streak": "Tägliche Lernstreak multipliziert XP (max 2.5x)"
+    },
+    "quest_system": {
+      "decks_zu_quests": true,
+      "areas_zu_domains": true,
+      "unlock": "Domains werden durch Abschluss vorheriger Domains freigeschaltet",
+      "ihk_default_domains": [
+        "Basis-Citadelle",
+        "Hardware-Turm",
+        "Netzwerk-Citadelle",
+        "Sicherheits-Dungeon",
+        "UML-Akademie",
+        "Datenbank-Dungeon",
+        "API-Bastion",
+        "Design-Pattern-Festung",
+        "WiSo-Wacht",
+        "IHK Heilbronn Special"
+      ]
+    },
+    "boss_fights": {
+      "threshold": 0.67,
+      "xp_reward": 500,
+      "badge": "Permanentes Abzeichen (z.B. Master of TCP/IP)"
+    },
+    "ui": {
+      "status_bar": "[LEVEL X] [====XP====] [STREAK: X TAGE] auf allen Routen",
+      "domain_colors": {
+        "easy": "#22c55e",
+        "medium": "#3b82f6",
+        "hard": "#a855f7",
+        "expert": "#eab308"
+      },
+      "card_feedback": "Partikel, leichter Screen-Shake, Sound bei richtiger Antwort",
+      "focus_shield": "Pomodoro-Visualisierung (depleting ring)",
+      "perfect_focus_xp": 75
+    },
+    "dateien": {
+      "PlayerState": "src/lib/gamification/PlayerState.js",
+      "constants": "src/lib/gamification/constants.js",
+      "GamificationContext": "src/context/GamificationContext.jsx",
+      "QuestContext": "src/context/QuestContext.jsx",
+      "StatusBar": "src/components/StatusBar.jsx",
+      "FocusShield": "src/components/FocusShield.jsx",
+      "MilestonePopup": "src/components/MilestonePopup.jsx",
+      "CardFeedback": "src/components/CardFeedback.jsx",
+      "TrophyRoom": "src/components/TrophyRoom.jsx",
+      "useBossFight": "src/hooks/useBossFight.js",
+      "ihk_default_quests": "src/data/ihk-default-quests.js"
+    }
+  },
+  "csv_import": {
+    "formate": [
+      "flash",
+      "mc",
+      "gap",
+      "free",
+      "match",
+      "subnet",
+      "radix",
+      "order"
+    ],
+    "trennzeichen": "Komma oder Semikolon (auto-erkannt)",
+    "kopfzeile": "Erste Zeile definiert Spaltennamen (flexible deutsche/englische Synonyme)"
+  },
+  "spaced_repetition": {
+    "beschreibung": "SM-2-ähnlicher Rhythmus: jede Bewertung im Lernen schreibt progress + nextReview + lastOutcome/reviewCount; /lernen?mode=due (Hub: Heute fällig), /lernen?mode=weak (Schwächen bohren)",
+    "dateien": [
+      "src/lib/study/spacedRepetition.js",
+      "src/hooks/useStudyDue.js",
+      "src/hooks/useStudyWeak.js",
+      "src/lib/time/examCountdown.js"
+    ],
+    "settings": "srsMaxPerSession, srsMaxNewPerSession, srsWeakMaxPerSession; examDates[] für Hub-Countdown (Einstellungen)"
+  }
+}

@@ -1,0 +1,39 @@
+/**
+ * Geheim-Modus (Konami): ↑↑↓↓←→←→BA außerhalb von Eingabefeldern
+ */
+html[data-prism='true'] {
+  --color-accent: #c4b5fd;
+  --color-accent-dim: #7c3aed;
+  --color-accent-glow: rgba(196, 181, 253, 0.55);
+  --color-border-strong: rgba(196, 181, 253, 0.35);
+}
+
+html[data-prism='true'] body::before {
+  filter: saturate(1.25) hue-rotate(-12deg);
+}
+
+html[data-prism='true'] .app-nav {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, #4c1d95 25%, transparent),
+    color-mix(in srgb, var(--color-bg-elevated) 88%, transparent),
+    color-mix(in srgb, #0e7490 20%, transparent)
+  );
+  animation: prism-nav-shimmer 8s ease-in-out infinite;
+}
+
+@keyframes prism-nav-shimmer {
+  0%,
+  100% {
+    filter: hue-rotate(0deg);
+  }
+  50% {
+    filter: hue-rotate(25deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-prism='true'] .app-nav {
+    animation: none;
+  }
+}

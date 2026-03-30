@@ -1,0 +1,102 @@
+.blitz-wrong-review {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: var(--space-md);
+  padding-bottom: max(var(--space-lg), env(safe-area-inset-bottom, 0px));
+  background: color-mix(in srgb, var(--color-bg) 55%, transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: blitz-wrong-review-in 0.2s ease-out;
+}
+
+.blitz-wrong-review--still {
+  animation: none;
+}
+
+@keyframes blitz-wrong-review-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.blitz-wrong-review__panel {
+  width: 100%;
+  max-width: 32rem;
+  max-height: min(70vh, 28rem);
+  overflow: auto;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-bottom: none;
+  box-shadow: 0 -8px 40px rgba(0, 0, 0, 0.35);
+}
+
+.blitz-wrong-review__path {
+  margin: 0 0 var(--space-xs);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.blitz-wrong-review__title {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-heading);
+}
+
+.blitz-wrong-review__lead {
+  margin: 0 0 var(--space-md);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.blitz-wrong-review__answer {
+  margin: 0 0 var(--space-sm);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--color-text);
+  white-space: pre-wrap;
+}
+
+.blitz-wrong-review__hint {
+  margin: 0 0 var(--space-md);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.blitz-wrong-review__btn {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .blitz-wrong-review {
+    align-items: center;
+    padding-bottom: var(--space-md);
+  }
+
+  .blitz-wrong-review__panel {
+    border-radius: var(--radius-lg);
+    border-bottom: 1px solid var(--color-border);
+    max-height: min(80vh, 32rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blitz-wrong-review {
+    animation: none;
+  }
+}

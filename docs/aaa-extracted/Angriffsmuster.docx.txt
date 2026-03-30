@@ -1,0 +1,478 @@
+Angriffsmuster & Sofortmaßnahmen für Systemintegratoren
+
+Inhalt
+
+Netzwerk‑Scanning & Reconnaissance	2
+
+ARP‑Spoofing / Man‑in‑the‑Middle	2
+
+DNS‑Spoofing / DNS‑Hijacking	2
+
+Denial‑of‑Service (DoS/DDoS)	3
+
+Schwachstellen‑Exploitation	3
+
+WLAN‑Angriffe	4
+
+Passwort‑ und Authentifizierungsangriffe	4
+
+Social Engineering	4
+
+Malware & Ransomware	5
+
+Insider‑Threats	5
+
+Zusammenfassung	5
+
+Begriffserklärung	6
+
+Netzwerk‑Scanning & Reconnaissance	6
+
+ARP‑Spoofing / Man‑in‑the‑Middle	6
+
+DNS‑Spoofing / DNS‑Hijacking	6
+
+Denial‑of‑Service (DoS/DDoS)	6
+
+Schwachstellen‑Exploitation	7
+
+WLAN‑Angriffe	7
+
+Passwort‑ und Authentifizierungsangriffe	7
+
+Social Engineering	7
+
+Malware & Ransomware	7
+
+Insider‑Threats	7
+
+
+
+
+
+
+
+
+
+
+
+
+
+Netzwerk‑Scanning & Reconnaissance
+
+Angreifer versuchen, Geräte, Ports, Dienste und Betriebssysteme zu identifizieren.
+
+Typische Angriffsmuster
+
+Port‑Scanning (z. B. TCP SYN Scan)
+
+OS‑Fingerprinting
+
+Service‑Enumeration
+
+Netzwerk‑Mapping
+
+Sofortmaßnahmen & Behebung
+
+Firewall so konfigurieren, dass unnötige Ports blockiert sind.
+
+IDS/IPS aktivieren (z. B. Suricata, Snort).
+
+Logging aktivieren und ungewöhnliche Scan‑Muster melden.
+
+Dienste, die nicht benötigt werden, deaktivieren.
+
+Netzwerk segmentieren, um Angriffsfläche zu reduzieren.
+
+
+
+ARP‑Spoofing / Man‑in‑the‑Middle
+
+Angreifer manipulieren ARP‑Tabellen, um sich zwischen Client und Gateway zu setzen.
+
+Typische Angriffsmuster
+
+Gefälschte ARP‑Antworten
+
+Traffic‑Umleitung
+
+Session‑Hijacking
+
+Sofortmaßnahmen & Behebung
+
+DHCP‑Snooping auf Switches aktivieren.
+
+Dynamic ARP Inspection (DAI) aktivieren.
+
+Statische ARP‑Einträge für kritische Systeme setzen.
+
+VLAN‑Segmentierung nutzen.
+
+HTTPS erzwingen, um abgefangenen Traffic wertlos zu machen.
+
+
+
+DNS‑Spoofing / DNS‑Hijacking
+
+Angreifer manipulieren DNS‑Antworten oder leiten Anfragen um.
+
+Typische Angriffsmuster
+
+Gefälschte DNS‑Antworten
+
+Manipulierte Hosts‑Dateien
+
+DNS‑Cache‑Poisoning
+
+Sofortmaßnahmen & Behebung
+
+DNSSEC aktivieren.
+
+DNS‑Server absichern und nur autorisierte Updates zulassen.
+
+DNS‑Cache regelmäßig leeren.
+
+DNS‑Traffic überwachen (z. B. ungewöhnliche externe DNS‑Server).
+
+Firewall‑Regeln für DNS‑Anfragen einschränken.
+
+
+
+Denial‑of‑Service (DoS/DDoS)
+
+Angreifer überlasten Systeme oder Dienste.
+
+Typische Angriffsmuster
+
+SYN‑Flood
+
+UDP‑Flood
+
+HTTP‑Flood
+
+Ressourcenerschöpfung
+
+Sofortmaßnahmen & Behebung
+
+Rate‑Limiting aktivieren.
+
+Traffic‑Shaping konfigurieren.
+
+DDoS‑Schutz über Provider oder Cloud‑Dienste aktivieren.
+
+Load‑Balancing einsetzen.
+
+Logs prüfen, um Quelle und Muster zu erkennen.
+
+
+
+Schwachstellen‑Exploitation
+
+Angreifer nutzen Softwarefehler oder ungepatchte Systeme aus.
+
+Typische Angriffsmuster
+
+Remote Code Execution (RCE)
+
+Privilege Escalation
+
+Buffer Overflows
+
+Zero‑Day‑Exploits
+
+Sofortmaßnahmen & Behebung
+
+Patch‑Management automatisieren.
+
+Schwachstellenscanner einsetzen (OpenVAS, Nessus).
+
+Least‑Privilege‑Prinzip durchsetzen.
+
+Application Whitelisting aktivieren.
+
+Systeme nach CIS‑Benchmarks härten.
+
+
+
+WLAN‑Angriffe
+
+Angriffe auf drahtlose Netzwerke.
+
+Typische Angriffsmuster
+
+Rogue Access Points
+
+Evil Twin
+
+Deauthentication‑Attacks
+
+WPA/WPA2‑Cracking
+
+Sofortmaßnahmen & Behebung
+
+WPA3 aktivieren.
+
+802.1X / RADIUS einsetzen.
+
+WLAN‑Monitoring aktivieren (z. B. Kismet).
+
+AP‑Isolation aktivieren.
+
+MAC‑Randomisierung erkennen und prüfen.
+
+
+
+Passwort‑ und Authentifizierungsangriffe
+
+Angreifer versuchen, Zugangsdaten zu stehlen oder zu erraten.
+
+Typische Angriffsmuster
+
+Brute‑Force
+
+Credential Stuffing
+
+Passwort‑Spraying
+
+Keylogging
+
+Sofortmaßnahmen & Behebung
+
+Multi‑Faktor‑Authentifizierung (MFA) aktivieren.
+
+Account‑Lockout‑Policies setzen.
+
+Passwortmanager empfehlen.
+
+Verdächtige Login‑Versuche überwachen.
+
+Passwörter regelmäßig rotieren (für Admin‑Konten zwingend).
+
+
+
+Social Engineering
+
+Angriffe auf die menschliche Komponente.
+
+Typische Angriffsmuster
+
+Phishing
+
+Spear‑Phishing
+
+Pretexting
+
+Fake‑Support‑Anrufe
+
+Sofortmaßnahmen & Behebung
+
+Mitarbeiterschulungen durchführen.
+
+Phishing‑Simulationen einsetzen.
+
+Klare Prozesse für Passwort‑Reset etablieren.
+
+MFA nutzen, um gestohlene Passwörter wertlos zu machen.
+
+Malware & Ransomware
+
+Angreifer verschlüsseln Daten oder übernehmen Systeme.
+
+Typische Angriffsmuster
+
+Verschlüsselung von Dateien
+
+Datenexfiltration
+
+Command‑and‑Control‑Verbindungen
+
+Sofortmaßnahmen & Behebung
+
+Backups offline und unveränderbar speichern.
+
+EDR‑Lösungen einsetzen (Endpoint Detection & Response).
+
+Netzwerksegmentierung, um Ausbreitung zu verhindern.
+
+Infizierte Systeme sofort isolieren.
+
+Logs prüfen, um Ursprung zu identifizieren.
+
+Insider‑Threats
+
+Angriffe durch Mitarbeiter oder kompromittierte Konten.
+
+Typische Angriffsmuster
+
+Datenklau
+
+Sabotage
+
+Missbrauch von Admin‑Rechten
+
+Sofortmaßnahmen & Behebung
+
+Zero‑Trust‑Modell anwenden.
+
+Rechte strikt nach Bedarf vergeben.
+
+Monitoring für ungewöhnliche Aktivitäten.
+
+Sensible Daten verschlüsseln.
+
+Audit‑Logs regelmäßig prüfen.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Zusammenfassung 
+
+Angriffsmuster
+
+Ziel des Angriffs
+
+Sofortmaßnahmen
+
+
+
+
+
+
+
+Scanning
+
+Infos sammeln
+
+Firewall, IDS/IPS, Dienste deaktivieren
+
+ARP‑Spoofing
+
+MITM
+
+DAI, DHCP‑Snooping, VLANs
+
+DNS‑Spoofing
+
+Umleitung
+
+DNSSEC, Logging, Firewall
+
+DoS/DDoS
+
+Überlastung
+
+Rate‑Limit, Provider‑Schutz
+
+Exploits
+
+Kontrolle
+
+Patching, Scanner, Härtung
+
+WLAN‑Angriffe
+
+Zugriff
+
+WPA3, 802.1X, Monitoring
+
+Passwortangriffe
+
+Zugang
+
+MFA, Lockout, Monitoring
+
+Social Engineering
+
+Täuschung
+
+Schulung, MFA
+
+Malware
+
+Verschlüsselung
+
+EDR, Backups, Isolation
+
+Insider
+
+Missbrauch
+
+Zero‑Trust, Audits
+
+
+
+Begriffserklärung
+
+Netzwerk‑Scanning & Reconnaissance
+
+Angreifer versuchen, das Netzwerk auszukundschaften, bevor sie einen eigentlichen Angriff starten. Dabei werden Geräte, offene Ports, Dienste und Betriebssysteme identifiziert. Das Ziel ist, Schwachstellen zu finden, die später ausgenutzt werden können. Scanning ist fast immer der erste Schritt eines Angriffs.
+
+
+
+ARP‑Spoofing / Man‑in‑the‑Middle
+
+Bei ARP‑Spoofing täuscht ein Angreifer dem Netzwerk falsche MAC‑Adressen vor. Dadurch wird der Datenverkehr zwischen zwei Geräten über den Angreifer geleitet. Dieser kann dann Daten mitlesen, manipulieren oder Sitzungen übernehmen. Besonders gefährlich in ungesicherten LAN‑Umgebungen.
+
+
+
+DNS‑Spoofing / DNS‑Hijacking
+
+DNS‑Angriffe manipulieren die Namensauflösung. Nutzer glauben, eine echte Webseite aufzurufen, landen aber auf einer gefälschten Seite. Dadurch können Passwörter, Bankdaten oder interne Zugänge abgegriffen werden. DNS‑Manipulation ist schwer zu erkennen, weil der Angriff im Hintergrund passiert.
+
+
+
+Denial‑of‑Service (DoS/DDoS)
+
+Hier wird ein System mit Anfragen überflutet, bis es nicht mehr reagiert. Bei DDoS‑Angriffen kommen die Anfragen von vielen verteilten Geräten gleichzeitig. Ziel ist es, Dienste lahmzulegen, Webseiten offline zu bringen oder interne Systeme zu blockieren. Besonders kritisch für Unternehmen mit Online‑Diensten.
+
+
+
+Schwachstellen‑Exploitation
+
+Angreifer nutzen Fehler in Software, Betriebssystemen oder Diensten aus. Das kann zu vollständiger Systemübernahme führen. Häufig passiert das über ungepatchte Systeme oder veraltete Software. Exploits sind eine der gefährlichsten Angriffsmethoden, weil sie oft unbemerkt bleiben.
+
+
+
+WLAN‑Angriffe
+
+Drahtlose Netzwerke sind anfälliger, weil sie nicht physisch geschützt sind. Angreifer können gefälschte Access Points erstellen, Verbindungen trennen oder versuchen, WLAN‑Passwörter zu knacken. Besonders gefährlich sind „Evil Twin“-Angriffe, bei denen Nutzer sich mit einem falschen WLAN verbinden.
+
+
+
+Passwort‑ und Authentifizierungsangriffe
+
+Hier versuchen Angreifer, Zugangsdaten zu erraten, zu stehlen oder wiederzuverwenden. Häufige Methoden sind Brute‑Force, Passwort‑Spraying oder das Ausnutzen geleakter Passwörter. Sobald ein Konto kompromittiert ist, kann der Angreifer oft unbemerkt im Netzwerk agieren.
+
+
+
+Social Engineering
+
+Der Mensch wird zum Angriffspunkt. Angreifer täuschen, manipulieren oder setzen Mitarbeiter unter Druck, um Zugangsdaten oder vertrauliche Informationen zu erhalten. Phishing‑E‑Mails sind die häufigste Form. Social Engineering ist besonders effektiv, weil es technische Schutzmaßnahmen umgeht.
+
+
+
+Malware & Ransomware
+
+Schädliche Software wird eingeschleust, um Systeme zu übernehmen, Daten zu stehlen oder zu verschlüsseln. Ransomware legt ganze Unternehmen lahm und fordert Lösegeld. Moderne Malware kann sich selbstständig im Netzwerk verbreiten und Backups angreifen.
+
+
+
+Insider‑Threats
+
+Angriffe kommen von innen – durch Mitarbeiter, Dienstleister oder kompromittierte Konten. Insider haben oft legitimen Zugriff und können daher erheblichen Schaden anrichten. Diese Angriffe sind schwer zu erkennen, weil sie wie normale Aktivitäten aussehen.
+
+
+
+
+
+
+

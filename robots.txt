@@ -1,0 +1,3 @@
+# Öffentliche Lern-App; keine sensiblen Pfade (alles Client-seitig).
+User-agent: *
+Allow: /

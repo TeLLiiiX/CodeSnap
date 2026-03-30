@@ -1,0 +1,3 @@
+[PowerPoint-Vorlage .potx]
+
+Mammoth kann keine POTX-Inhalte lesen. Bitte in PowerPoint öffnen oder als PDF/DOCX exportieren.

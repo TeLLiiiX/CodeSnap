@@ -1,0 +1,310 @@
+Projektmanagement
+
+1. Definition
+
+Projektmanagement ist die Planung, Steuerung und Kontrolle von Projekten, um definierte Ziele innerhalb von Zeit, Kosten und Qualität zu erreichen.
+
+
+
+2. Merkmale eines Projekts
+
+Einmaligkeit (Projekte sind in ihrer Zielsetzung und ihren Bedingungen individuell und finden nicht routinemäßig statt.)
+
+Zeitliche Begrenzung (Ein Projekt hat einen klar definierten Anfang und ein klares Ende. Es ist also befristet).
+
+Klare Rahmenbedingungen und begrenzte Ressourcen (begrenzte Mittel für Personal, Budget, Sachmittel…)
+
+Komplexität (Projekte sind oft komplex, da sie viele unterschiedliche Aufgaben, Ziele oder Beteiligte umfassen und neue Lösungswege erfordern)
+
+
+
+3. Phasen des Projektmanagements
+
+Initiierung/ Projektdefinition: 
+
+In dieser Phase wird eine Projektidee geboren und auf Machbarkeit geprüft. Ziele, Risiken und erste Konzepte werden definiert. 
+
+Projektplanung
+
+Zeitplan, Kostenplan, Ressourcen, Risiken
+
+Projektdurchführung
+
+Umsetzung, Kommunikation, Qualitätssicherung
+
+Projektabschluss
+
+Abnahme, Dokumentation, Auswertung der Ergebnisse, Lessons Learned
+
+4. Methoden & Werkzeuge
+
+Wasserfall-Modell: Klassisch, für Projekte mit klar definierten Anforderungen. Die Phasen (Initiierung, Planung, Ausführung, Überwachung, Abschluss) laufen nacheinander ab.
+
+Agile Methoden (z. B. Scrum): Flexibel und adaptiv. Gut geeignet für komplexe Projekte, bei denen sich Anforderungen während der Entwicklung ändern können.
+
+
+
+PRINCE2: Eine standardisierte, rollenbasierte Methode, die oft bei großen, komplexen Projekten eingesetzt wird.
+
+Kanban: Fokussiert auf eine visuelle Darstellung des Arbeitsflusses, oft für Aufgabenmanagement und Teams mit hohem Support-Bedarf.
+
+
+
+5. Rollen im Projekt
+
+Projektleiter: Verantwortlich für Planung und Steuerung
+
+Projektteam: Umsetzung
+
+Stakeholder: Einflussnehmer, Kunden, Sponsoren
+
+
+
+6. Erfolgsfaktoren
+
+Klare Ziele
+
+Gute Kommunikation
+
+Realistische Planung
+
+Risikomanagement
+
+Unterstützung durch das Management
+
+
+
+7. Typische Probleme
+
+Unklare Anforderungen
+
+Ressourcenmangel
+
+Terminüberschreitungen
+
+Konflikte im Team
+
+
+
+8. Pflichtenheft und Lastenheft
+
+Lastenheft: Anforderungen des Auftraggebers, „Was soll erreicht werden?“
+
+Pflichtenheft: Umsetzung durch Auftragnehmer, „Wie wird es umgesetzt?“
+
+
+
+
+
+
+
+Lastenheft
+
+Definition:Das Lastenheft beschreibt, was der Auftraggeber möchte. Es enthält die Anforderungen, Ziele und Rahmenbedingungen des Projekts aus Sicht des Kunden.
+
+Zweck:
+
+Grundlage für die Ausschreibung und Angebotsphase.
+
+Dient als Kommunikationsmittel zwischen Auftraggeber und Auftragnehmer.
+
+Inhalte eines Lastenhefts:
+
+Projektziele (Was soll erreicht werden?)
+
+Funktionale Anforderungen (Welche Funktionen muss das Produkt haben?)
+
+Nicht-funktionale Anforderungen (Qualität, Sicherheit, Performance)
+
+Rahmenbedingungen (Budget, Termine, gesetzliche Vorgaben)
+
+Abnahmekriterien (Wann gilt das Projekt als erfolgreich abgeschlossen?)
+
+
+
+Pflichtenheft
+
+Definition:Das Pflichtenheft beschreibt, wie der Auftragnehmer die Anforderungen aus dem Lastenheft umsetzt. Es ist die technische und organisatorische Konkretisierung.
+
+Zweck:
+
+Detaillierte Planung der Umsetzung.
+
+Vertragsgrundlage für die Realisierung.
+
+Inhalte eines Pflichtenhefts:
+
+Umsetzungskonzept (Architektur, Technologien, Vorgehensweise)
+
+Detaillierte Spezifikationen (Funktionen, Schnittstellen, Datenmodelle)
+
+Zeit- und Ressourcenplanung
+
+Test- und Abnahmeverfahren
+
+Dokumentation der Abweichungen (falls Anforderungen angepasst werden)
+
+
+
+
+
+
+
+
+
+9.  SMART
+
+Spezifisch
+
+Das Ziel muss eindeutig und präzise formuliert sein.
+
+Frage: Was genau soll erreicht werden?
+
+Messbar
+
+Es muss überprüfbar sein, ob das Ziel erreicht wurde.
+
+Frage: Woran erkenne ich den Erfolg? (Kennzahlen, Indikatoren)
+
+Attraktiv (oder Akzeptiert)
+
+Das Ziel sollte motivierend und sinnvoll sein.
+
+Frage: Warum ist das Ziel wichtig? Wer steht dahinter?
+
+Realistisch
+
+Das Ziel muss erreichbar sein, unter Berücksichtigung der Ressourcen.
+
+Frage: Ist das Ziel machbar?
+
+Terminiert
+
+Es muss ein klarer Zeitrahmen definiert sein.
+
+Frage: Bis wann soll das Ziel erreicht werden?
+
+
+
+Beispiel: 
+
+Schlecht: „Wir wollen mehr Umsatz machen.“Gut: „Wir steigern den Umsatz im Online-Shop um 10 % bis zum 31.12.2025.“
+
+Vorteile von SMART-Zielen
+
+Klarheit und Fokus
+
+Einfachere Erfolgskontrolle
+
+Motivation für das Team
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Magisches Dreieck
+
+
+
+Definition:Das Magische Dreieck (auch „Projektmanagement-Dreieck“) beschreibt die drei zentralen Einflussgrößen eines Projekts:
+
+Zeit
+
+Kosten
+
+Qualität (bzw. Leistung/Umfang)
+
+Diese drei Faktoren stehen in direkter Wechselwirkung. Ändert sich einer, beeinflusst das die anderen.
+
+
+
+Die drei Dimensionen
+
+Zeit
+
+Projektlaufzeit, Termine, Deadlines
+
+Verkürzung der Zeit → meist höhere Kosten oder geringere Qualität
+
+Kosten
+
+Budget, Ressourcen, Personal
+
+Kostensenkung → oft längere Dauer oder reduzierte Qualität
+
+Qualität / Umfang
+
+Funktionalität, Leistungsumfang, Standards
+
+Höhere Qualität → mehr Zeit und/oder höhere Kosten
+
+
+
+Prinzip:
+
+Man kann nicht alle drei Dimensionen gleichzeitig maximieren.
+
+Beispiel: Wenn der Kunde schnellere Lieferung fordert (Zeit ↓), steigen Kosten ↑ oder Qualität ↓.
+
+
+
+Zeitplanung mit Netzplantechnik
+
+Definition:Die Netzplantechnik ist eine Methode zur Projektzeitplanung, bei der Vorgänge und deren Abhängigkeiten grafisch dargestellt werden. Ziel ist es, den kritischen Pfad zu identifizieren und die Projektlaufzeit zu optimieren.
+
+
+
+Grundprinzipien
+
+Vorgänge: Arbeitspakete oder Aktivitäten im Projekt.
+
+Anordnungsbeziehungen: Reihenfolge und Abhängigkeiten (z. B. „Ende-Anfang“).
+
+Knoten: Darstellung der Vorgänge in einem Netzplan.
+
+Pfeile: Verbindungen zwischen Vorgängen.
+
+
+
+Wichtige Begriffe
+
+Frühester Anfangszeit (FAZ) und früheste Endzeit (FEZ)→ Wann kann ein Vorgang frühestens starten/beendet werden?
+
+Späteste Anfangszeit (SAZ) und späteste Endzeit (SEZ)→ Wann darf ein Vorgang spätestens starten/beendet werden, ohne den Endtermin zu gefährden?
+
+Pufferzeiten= Freier Puffer (FP)→ Zeitreserve, die ein Vorgang haben kann, ohne den Projektendtermin zu beeinflussen.
+
+Kritischer Pfad→ Abfolge von Vorgängen ohne Pufferzeit. Verzögerungen hier verzögern das gesamte Projekt.
+
+Dauer (D)
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vorteile der Netzplantechnik
+
+Transparenz über Abhängigkeiten
+
+Erkennen von Engpässen
+
+Grundlage für Terminüberwachung
+
+
+

@@ -1,0 +1,44 @@
+
+
+### Angebotsvergleich (quantitativ)
+
+Angebotsvergleich (quantitativ)							
+							
+		PC Profis KG		DelLux-IT GmbH 		KrassIT e. K.	
+							
+	Listeneinkaufspreis						
+							
+	Zieleinkaufspreis						
+							
+	Bareinkaufspreis						
+							
+	Einstandspreis						
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+
+### Angebotsvergleich (qualitativ)
+
+Angebotsvergleich (qualitativ)								
+								
+	Kriterium	Gewichtung 	PC Profis KG		DelLux-IT GmbH 		KrassIT e. K.	
+			Punkte	Bewertung 	Punkte 	Bewertung 	Punkte 	Bewertung 
+	Preis	40						
+	Lieferzeit	20						
+	Qualität	20						
+	Service	10						
+	Garantie	10						
+	Summe	100						
+								

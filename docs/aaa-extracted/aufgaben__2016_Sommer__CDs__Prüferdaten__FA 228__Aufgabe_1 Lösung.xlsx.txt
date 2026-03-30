@@ -1,0 +1,20 @@
+
+
+### Tabelle1
+
+		Lieferant CompuTekk		Lieferant PC-Complete		Lieferant SolutionPerfect	
+Kriterien	Gewichtung	Bewertung	Punkte	Bewertung	Punkte	Bewertung	Punkte
+Preis	40%	2	80	3	120	4	160
+Lieferzeit	15%	3	45	4	60	1	15
+Beratung	30%	4	120	2	60	3	90
+Zahlungsbedingungen	15%	3	45	4	60	2	30
+Summe	100%		290		300		295
+Bewertungsskala: sehr gut = 4, gut = 3, mittelmäßig = 2, schlecht = 1							
+Punkteberechnung: Bewertungsergebnis x Gewichtung							
+
+### Tabelle2
+
+
+
+### Tabelle3
+

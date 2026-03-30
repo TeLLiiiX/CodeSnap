@@ -1,0 +1,333 @@
+
+
+DATA SHEET
+Ruckus ICX 7150 Switch
+HigHligHts  
+ •Offers enterprise-class stackable 
+switching at an entry-level price, 
+allowing organizations to buy what 
+they need now and easily scale as 
+demand grows and new technologies 
+emerge
+ •Enterprise-class performance and 
+scalability with up to 4×10 GbE SFP+ 
+ports for stacking
+1
+ or uplinks
+ •Delivers class-leading stacking
+1
+ 
+scalability with up to eight switches 
+per stack, 320 Gbps of aggregated 
+stacking bandwidth, and long-distance 
+stacking up to 10 km using standard 
+optics
+ •Features class-leading PoE+ budget 
+(up to 740 watts) to power wireless 
+access points and video surveillance 
+equipment
+ •Silent operation with fanless mode 
+supported on all models
+ •Simplifies network operations and 
+protects investments with the  
+Brocade Campus Fabric technology
+1
+ •Protected with Brocade Assurance 
+Limited Lifetime Warranty 
+Raising the Bar for Entry-level stackable switches
+The Brocade
+®
+ Ruckus
+®
+ ICX
+®
+ 7150 Switch not only delivers the 
+performance, flexibility, and scalability required for enterprise Gigabit 
+Ethernet (GbE) access deployment, it raises the bar with non-blocking 
+performance and up to 4×10 GbE ports for uplinks or stacking. It offers 
+class-leading stacking
+1
+ density with up to eight switches per stack 
+and seamless interoperability with Brocade Ruckus wireless products 
+to deliver unified wired and wireless network access. In addition, the 
+Ruckus ICX 7150 combines enterprise-class features, manageability, 
+performance, and reliability with the flexibility, cost-effectiveness, and 
+“pay as you grow” scalability of a stackable solution.
+The Ruckus ICX 7150 Switch provides 
+enterprise-class stackable LAN switching 
+solutions to meet the growing demands 
+of campus networks. Designed for small 
+to medium-size enterprises, branch 
+offices, and distributed campuses, these 
+intelligent, scalable edge switches deliver 
+enterprise-class functionality at an 
+affordable price without compromising 
+performance and reliability. The Ruckus 
+ICX 7150 is available in 12-, 24-, and 
+48-port 10/100/1000 Mbps models 
+with 1/10 GbE dual-purpose uplink/
+stacking ports with or without IEEE 
+802.3af Power over Ethernet (PoE) and 
+802.3at Power over Ethernet Plus (PoE+) 
+to support enterprise edge networking, 
+wireless mobility, and IP communications 
+without the need for additional power 
+outlets or power injectors.
+Brocade Campus Fabric technology
+1
+ 
+allows the Ruckus ICX 7150 Switch 
+to expand with Brocade ICX 7250 
+Switches, Brocade ICX 7450 Switches, 
+and Brocade ICX 7750 Switches for a 
+complete campus network solution with 
+consolidated management across core, 
+aggregation, and core layers; shared 
+network services —adding advanced  
+Layer 3 capabilities to all switches, and 
+scale-out flexibility to expand as needed. 
+The Ruckus ICX 7150 is an ideal solution 
+for unified wired and wireless network 
+access. 
+1  
+Support to be available in a future software release.
+
+4
+SDN-Enabled Programmatic 
+Control of the Network 
+Software-Defined Networking (SDN) 
+is a powerful new network paradigm 
+designed for the world’s most demanding 
+networking environments and promises 
+breakthrough levels of customization, 
+scale, and efficiency. The Ruckus  
+ICX 7150 enables SDN by supporting 
+the OpenFlow 1.3 protocol
+4
+, which 
+allows communication between an 
+OpenFlow controller and an OpenFlow-
+enabled switch. Using this approach, 
+organizations can control their networks 
+programmatically, transforming the 
+network into a platform for innovation 
+through new network applications and 
+services. 
+The Ruckus ICX 7150 delivers OpenFlow 
+in true hybrid port mode, which allows 
+organizations to simultaneously deploy 
+traditional Layer 2/3 forwarding with 
+OpenFlow on the same port. This unique 
+capability provides a pragmatic path to 
+SDN by enabling network administrators 
+to progressively integrate OpenFlow 
+into existing networks, giving them the 
+programmatic control offered by SDN for 
+specific flows while the remaining traffic 
+is forwarded as before. Ruckus ICX 7150 
+hardware support for OpenFlow enables 
+organizations to apply these capabilities at 
+line rate.
+Plug-and-Play Operations 
+for Powered Devices 
+Brocade ICX Switches support the 
+IEEE 802.1AB Link Layer Discovery 
+Protocol (LLDP) and ANSI TIA 1057 
+Link Layer Discovery Protocol-Media 
+Endpoint Discovery (LLDP-MED) 
+standards that enable organizations 
+to deploy interoperable multivendor 
+solutions for Unified Communications 
+(UC). Configuring IP endpoints such as 
+VoIP phones can be a complex task, 
+requiring manual and time-consuming 
+configuration. LLDP and LLDP-MED 
+provide a standard, open method for 
+configuring, discovering, and managing 
+network infrastructure.
+The LLDP protocols also reduce 
+operational costs by simplifying and 
+automating network operations. For 
+example, LLDP-MED provides an open 
+protocol for configuring Quality of Service 
+(QoS), security policies, Virtual LAN 
+(VLAN) assignments, PoE power levels, 
+and service priorities.
+Silent Operation 
+The Ruckus ICX 7150-24, the Ruckus 
+ICX 7150-48, and the Ruckus ICX 
+7150-C12P compact switch feature 
+a fanless design that enables them to 
+operate silently. The Ruckus ICX 7150-
+24P and the Ruckus ICX 7150-48P offer 
+a “fanless mode” configuration option, 
+enabling these switches to operate with 
+the fan disabled while providing a PoE 
+budget of 150 watts.
+This Brocade-exclusive feature enables 
+the Ruckus ICX 7150 Switches to be 
+deployed outside of the wiring closet 
+without disrupting the environment. This 
+capability is critical for organizations such 
+as hospitality, education, healthcare, and 
+retail where networking equipment needs 
+to be deployed into a work environment or 
+living space such a classroom, hotel room, 
+patient room, operating room, or retail 
+space with minimal disruption.
+Enterprise-Class Availability
+When every second matters, the 
+Ruckus ICX 7150 Switches help deliver 
+continuous availability to optimize the user 
+experience. Brocade stacking technology 
+delivers high availability, performing 
+real-time state synchronization across 
+the stack and enabling instantaneous 
+hitless failover to a standby controller 
+in the unlikely event of a failure of the 
+master stack controller. Organizations also 
+can use hot-insertion/removal of stack 
+members to avoid interrupting service 
+when adding a switch to increase the 
+capacity of a stack or replacing a switch 
+that needs servicing.
+In addition to stack-level high availability, 
+Ruckus ICX 7150 Switches also support 
+stack level ISSU
+3
+ (In Service Software 
+Upgrade), a unique capability that enables 
+a Ruckus ICX 7150 stack to go through 
+a software upgrade without service 
+interruption.
+Layer 3 Capabilities
+All Ruckus ICX 7150 Switches come with 
+basic Layer 3 support
+4
+ including static 
+routing and RIP. An upgrade license can 
+be acquired to bring premium Layer 3 
+capabilities to the network edge, reducing 
+complexity and enhancing the reliability of 
+enterprise networks.
+Figure 3. Up to eight Ruckus ICX 7150 switches can be stacked together into a single 
+logical switch using standard SFP+ 10 Gbps ports and copper cables or optics.
+4  
+Support to be available in a future software release.
+
+6
+Ruckus iCX 7150 switch Feature/Model Comparison
+24 or 48 RJ-45 Ports12 RJ45 PoE+ 
+Ports
+24 or 48 RJ45 PoE+ Ports
+Ruckus iCX  
+7150-24
+Ruckus iCX  
+7150-48
+Ruckus iCX  
+7150-C12P
+Ruckus iCX  
+7150-24P
+Ruckus iCX  
+7150-48P
+Ruckus iCX  
+7150-48PF
+switching capacity 
+(data rate, full duplex)
+132 Gbps180 Gbps68 Gbps132 Gbps180 Gbps180 Gbps
+Forwarding capacity 
+(data rate, full duplex)
+98 Mpps134 Mpps51 Mpps98 Mpps134 Mpps134 Mpps
+Fixed ports: 
+10/100/1000 Mbps 
+RJ45
+244812244848
+Fixed ports: 
+10/100/1000 Mbps 
+RJ45 uplinks
+(full duplex only, no PoE)
+222222
+Fixed ports: 1/10 gbps 
+sFP/sFP+ uplinks
+442444
+PoE/PoE+ ports12244848
+Maximum PoE  
+Class 3 ports
+(15.4 W per port)
+8242448
+Maximum PoE+  
+Class 4 ports  
+(30 W per port)
+4121224
+Base iPv4/v6  
+layer 3 routing
+5
+(static routing, RIP)
+YesYesYesYesYesYes
+Advanced iPv4/v6  
+layer 3 routing
+5
+(OSPF, VRRP, PIM, PBR 
+features)
+With licenseWith licenseWith licenseWith licenseWith licenseWith license
+Aggregated stacking 
+bandwidth
+5
+(data rate, full duplex)
+320 Gbps320 Gbps160 Gbps320 Gbps320 Gbps320 Gbps
+stacking density
+5
+(maximum switches in a 
+stack)
+888888
+stacking ports
+5
+(maximum ports
+6
+ usable 
+for stacking)
+Up to 4×10 GbE SFP+
+Up to 2×10 GbE 
+SFP+
+Up to 4×10 GbE SFP+
+Maximum stacking 
+distance
+6
+(distance between 
+stacked switches)
+10 km10 km10 km10 km10 km10 km
+5  
+Feature to be supported in a future release.
+6  
+10 Gbps SFP+ ports are required for stacking.
+
+7
+Power
+Power inlet (AC)C14
+input voltage/frequency                                        AC: 100 to 240 VAC @ 50 to 60 Hz     
+Power supply rated 
+maximum (AC)
+36 W65 W150 W525 W525W880 W
+PoE power budget (AC)124 W370 W370 W740 W
+AirflowFanlessFanlessFanlessSide-to-backSide-to-backSide-to-back
+Environment
+Dimensions (mm)
+440 (W) 
+280 (D) 
+43.65 (H)
+440 (W) 
+370 (D) 
+43.65 (H)
+269 (W) 
+213 (D) 
+43.4 (H)
+440 (W) 
+280 (D) 
+43.65 (H)
+440 (W) 
+370 (D) 
+43.65 (H)
+440 (W) 
+370 (D) 
+43.65 (H)
+Ruckus iCX 7150 switch Feature/Model Comparison (Continued)

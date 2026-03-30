@@ -1,0 +1,340 @@
+Anleitung Maßnahmenbewertung
+
+
+
+
+
+Inhalt
+
+Installation von Microsoft Forms	1
+
+Umgang mit Microsoft Forms	3
+
+Anpassen des Bereichs, Maßnahmennummer sowie Kursstart	4
+
+Zusammenarbeiten oder duplizieren	6
+
+Abfrage starten	7
+
+Antworten anzeigen	7
+
+Auswertung als Excel Datei herunterladen	8
+
+Den Zusammenfassungslink kopieren und in die Exceldatei einfügen.	9
+
+Sammlung für jede Maßnahme erstellen	10
+
+Exceldatei ablegen	11
+
+
+
+Installation von Microsoft Forms
+
+Windows-Taste drücken.
+
+Microsoft Store eingeben und öffnen.
+
+
+
+
+
+In der Suchleiste Microsoft Forms eingeben und auf Herunterladen klicken.
+
+
+
+
+
+
+
+
+
+Microsoft Forms öffnen.
+
+
+
+
+
+
+
+Anschließend das Programm an die Taskleiste anheften.
+
+
+
+Windows-Taste drücken.
+
+Im Suchfeld Form eingeben.
+
+Die App wird angezeigt und ausgewählt.
+
+Anschließend „An Taskleiste anheften“ auswählen.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Umgang mit Microsoft Forms
+
+Forms über die Taskleiste öffnen oder über die Windows-Taste Form eingeben und die App auswählen.
+
+
+
+
+
+Kopien der Vorlage erstellen,
+
+da für jede Fachrichtung und jeden Kursstart eine eigene Vorlage benötigt wird. 
+
+
+
+Auf die drei Punkte (1) klicken.
+
+Anschließend „Kopieren“ (2) auswählen.
+
+
+
+Es gibt verschiedene Vorlagen:
+
+Maßnahmenbewertung nach 6 Monate 
+
+Maßnahmenbewertung nach IHK-Prüfung
+
+Maßnahmenbewertung der Kurzqualifizierung
+
+Maßnahmenbewertung TQ vor dem Praktikum
+
+
+
+Zur besseren Übersicht als Favorit setzen.
+
+
+
+Auf die drei Punkte (1) klicken.
+
+Anschließend „Zu Favoriten hinzufügen“ (2) auswählen.
+
+
+
+Die Forms-Vorlagen befinden sich nun bei den Favoriten.
+
+
+
+Anpassen des Bereichs, Maßnahmennummer sowie Kursstart 
+
+Gewünschte Vorlage öffnen.
+
+
+
+Vorlage anschließend anpassen:
+
+(1) Bereich steht für die Umschulungsbezeichnung in Kurzform, z. B. FISI für Fachinformatiker Systemintegration.
+
+(2) Kursstart für das Startdatum des Kurses.
+
+(3) MN steht für Maßnahmennummer. Hier die passende Nummer für die jeweilige Fachrichtung eintragen. 
+
+
+
+
+
+Das gleiche bei Frage 1 eingeben.
+
+Bereich:
+
+Kursstart:
+
+MN: 
+
+
+
+Einstellungen
+
+
+
+Einstellungen öffnen.
+
+Unter „Wer kann dieses Formular ausfüllen“ die Option „Jeder kann antworten“ auswählen.
+
+Antworten akzeptieren aktivieren.
+
+Optional können Start- und Enddatum sowie eine Zeitdauer für die Befragung festgelegt werden.
+
+Die Option „Weitere Antwort senden“ ausblenden.
+
+Dankeschön-Nachricht anpassen und einen kurzen Text formulieren, z. B.: „Vielen Dank für die Teilnahme.“
+
+Vorschaufunktionen
+
+
+
+Auf „Vorschau“ klicken, um die Computer- und Mobiltelefonansicht zu testen.
+
+Zusammenarbeiten oder duplizieren
+
+
+
+Auf die drei Punkte klicken.
+
+Anschließend „Zusammenarbeiten oder duplizieren“ auswählen.
+
+
+
+Der Reiter „Zusammenarbeit“ wird geöffnet.
+
+
+
+Hier besteht die Möglichkeit, die Vorlage gemeinsam mit Kollegen zu bearbeiten und die Auswertung der Teilnehmenden gemeinsam einzusehen.
+
+Alternativ kann die Vorlage auch ohne Zusammenarbeit nur geteilt werden.
+
+Abfrage starten
+
+
+
+Auf „Antworten sammeln“ klicken.
+
+Anschließend „Antworten senden und sammeln“ auswählen.
+
+
+
+„Jeder kann antworten“ auswählen.
+
+Bei Auswahl dieser Option besteht die Möglichkeit, die gewünschte Person per E-Mail oder Teams einzuladen.
+
+Es wird ein QR-Code angezeigt, der heruntergeladen und ausgedruckt werden kann. Diese Variante eignet sich besonders für Teilnehmende, da die Bewertung direkt über das Mobiltelefon durchgeführt werden kann.
+
+Alternativ kann eine Einladung per Outlook (E-Mail) versendet werden.
+
+Ebenso ist eine Einladung über Teams möglich.
+
+Sendet die Nachricht über Teams oder Outlook.
+
+Antworten anzeigen
+
+
+
+Hier werden die Antworten der Teilnehmenden angezeigt.
+
+Übersicht der Antworten.
+
+Auswertung als Excel Datei herunterladen
+
+
+
+Hier werden zu jeder Frage die Antworten der Teilnehmenden angezeigt.
+
+Die gesamte Auswertung als Excel-Datei herunterladen.
+
+
+
+Zusätzlich besteht die Möglichkeit, die Zusammenfassung zu drucken oder Antworten zu löschen.
+
+
+
+
+
+Auf die drei Punkte klicken.
+
+Hier besteht die Möglichkeit, empfangene Umfragen bei Bedarf zu löschen, aber Vorsicht, die ID- Nummer läuft weiter. Wenn man die Umfrage komplett neu erstellen möchte, die Vorlage kopieren, dadurch wird die ID-Nummer zurückgesetzt. 
+
+Alternativ kann die Zusammenfassung gedruckt werden.
+
+
+
+
+
+
+
+
+
+Den Zusammenfassungslink kopieren und in die Exceldatei einfügen.
+
+
+
+Freigeben eines Zusammenfassungslinks
+
+
+
+
+
+Den Link kopieren.
+
+Den Link in die Excel Datei einfügen.
+
+Mit STRG+V in die Exceltabelle einfügen
+
+
+
+Jetzt kann man den Link anklicken und eine Grafische Übersicht bekommen.
+
+
+
+Sammlung für jede Maßnahme erstellen
+
+z.B.: Maßnahmenbewertung 08/24
+
+
+
+Klicke auf Meine Formulare
+
+Erstelle „Neue Sammlung“ und lege für jeden Kursstart eine an.
+
+
+
+Ab jetzt findest du die Sammlungen unter „Meine Formulare“.
+
+
+
+
+
+
+
+
+
+
+
+Exceldatei ablegen
+
+Öffne über WIN+E Taste den Windows Explorer und gib in die 
+
+Suchleiste: F:\Maßnahmenberichte  ein.
+
+
+
+Öffne den gewünschten Fachbereich und erstelle einen Ordner für die jeweilige Maßnahme.
+
+
+
+
+
+Ordner für den Monat und Jahr erstellen.
+
+
+
+
+
+Die richtige Bezeichnung wählen, Berufsbezeichnung mit Maßnahmennummer
+
+
+
+
+
+
+
+
+
+Die Exceldatei mit dem Zusammenfassungslinks einfügen.
+
+
+
+
+
+
+

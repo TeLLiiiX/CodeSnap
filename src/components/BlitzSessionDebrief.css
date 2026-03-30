@@ -1,0 +1,151 @@
+.blitz-debrief {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.blitz-debrief__aurora {
+  position: absolute;
+  inset: -30%;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(34, 211, 238, 0.2), transparent 42%),
+    radial-gradient(circle at 78% 22%, rgba(168, 85, 247, 0.18), transparent 48%),
+    radial-gradient(circle at 50% 88%, rgba(56, 189, 248, 0.12), transparent 55%);
+  filter: blur(0px);
+  animation: blitz-debrief-aurora 10s ease-in-out infinite alternate;
+}
+
+.blitz-debrief--still .blitz-debrief__aurora {
+  animation: none;
+}
+
+.blitz-debrief__content {
+  position: relative;
+  z-index: 1;
+  max-width: 40rem;
+  padding: 2rem 1.25rem;
+  text-align: center;
+}
+
+.blitz-debrief__eyebrow {
+  font-family: var(--font-display, ui-sans-serif);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: rgba(34, 211, 238, 0.85);
+  margin: 0 0 0.75rem;
+}
+
+.blitz-debrief__h1 {
+  font-size: clamp(1.75rem, 4vw, 2.55rem);
+  line-height: 1.12;
+  margin: 0 0 0.75rem;
+  text-shadow: 0 0 40px rgba(34, 211, 238, 0.25);
+}
+
+.blitz-debrief--hot .blitz-debrief__h1 {
+  text-shadow: 0 0 48px rgba(251, 191, 36, 0.35);
+}
+
+.blitz-debrief--god .blitz-debrief__h1 {
+  text-shadow:
+    0 0 56px rgba(244, 114, 182, 0.35),
+    0 0 80px rgba(34, 211, 238, 0.25);
+}
+
+.blitz-debrief__lead {
+  margin: 0 auto 1.75rem;
+  max-width: 34em;
+  opacity: 0.92;
+}
+
+.blitz-debrief__stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 1rem;
+  margin: 0 auto 1.5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  backdrop-filter: blur(12px);
+  max-width: 26rem;
+}
+
+.blitz-debrief__stat {
+  text-align: center;
+}
+
+.blitz-debrief__stat dt {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-muted, #94a3b8);
+  margin: 0 0 0.25rem;
+}
+
+.blitz-debrief__stat dd {
+  margin: 0;
+  font-family: var(--font-mono, ui-monospace);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.blitz-debrief__stat--hero {
+  grid-column: 1 / -1;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.blitz-debrief__combo-val {
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  background: linear-gradient(120deg, #22d3ee, #a855f7, #f472b6);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: blitz-debrief-gradient 4s linear infinite;
+}
+
+.blitz-debrief--still .blitz-debrief__combo-val {
+  animation: none;
+  color: #22d3ee;
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+}
+
+.blitz-debrief__pb {
+  font-size: 0.9rem;
+  opacity: 0.88;
+  margin: 0 0 1.25rem;
+}
+
+.blitz-debrief__actions {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@keyframes blitz-debrief-aurora {
+  0% {
+    transform: translate(-3%, -2%) rotate(0deg);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(3%, 2%) rotate(3deg);
+    opacity: 1;
+  }
+}
+
+@keyframes blitz-debrief-gradient {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}

@@ -1,0 +1,159 @@
+.adventure-hud {
+  margin-bottom: var(--space-md);
+  padding: var(--space-md);
+  background: linear-gradient(
+    125deg,
+    rgba(228, 184, 122, 0.1) 0%,
+    color-mix(in srgb, var(--color-surface) 40%, transparent) 55%,
+    transparent 100%
+  );
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.adventure-hud__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.adventure-hud__emblem {
+  font-size: 1.5rem;
+  line-height: 1;
+  filter: drop-shadow(0 0 8px rgba(212, 165, 116, 0.35));
+}
+
+.adventure-hud__meta {
+  flex: 1;
+  min-width: 10rem;
+}
+
+.adventure-hud__region {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--color-heading);
+}
+
+.adventure-hud__path {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.adventure-hud__count {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+.adventure-hud__toast {
+  margin: var(--space-sm) 0 0;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--color-text);
+  line-height: 1.45;
+  animation: adventure-toast-in 0.4s ease-out;
+}
+
+@keyframes adventure-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.adventure-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+  background: rgba(8, 10, 14, 0.88);
+  backdrop-filter: blur(6px);
+  animation: adventure-intro-bg 0.5s ease-out;
+}
+
+@keyframes adventure-intro-bg {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.adventure-intro__panel {
+  max-width: 26rem;
+  padding: var(--space-xl);
+  background: var(--color-bg-elevated);
+  border: 1px solid rgba(212, 165, 116, 0.4);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  text-align: center;
+}
+
+.adventure-intro__emblem {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: var(--space-sm);
+}
+
+.adventure-intro__kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin: 0 0 var(--space-xs);
+}
+
+.adventure-intro__title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--color-heading);
+  margin: 0 0 var(--space-md);
+  line-height: 1.2;
+}
+
+.adventure-intro__text {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  margin: 0 0 var(--space-md);
+  text-align: left;
+}
+
+.adventure-intro__mentor {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-lg);
+  text-align: left;
+  border-left: 3px solid var(--color-accent);
+  padding-left: var(--space-md);
+}
+
+.adventure-intro__go {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adventure-hud__toast {
+    animation: none;
+  }
+  .adventure-intro {
+    animation: none;
+  }
+}

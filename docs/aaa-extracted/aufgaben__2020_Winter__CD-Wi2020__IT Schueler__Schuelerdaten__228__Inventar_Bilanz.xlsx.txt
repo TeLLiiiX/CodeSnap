@@ -1,0 +1,40 @@
+
+
+###  Aufgabe 2.1
+
+Inventar Elppa GmbH vom 31.12.2019											
+A. Vermögen 	Einzelwert in €	Gesamtwert in €									
+I. Anlagevermögen											
+Grundstück mit Verwaltungsgebäude Steinstraße 8	3,150,000 €										
+Grundstück mit Fabrikhalle Bayerlestraße 9	1,258,796 €										
+Maschinenpark (Fertigungslinie 1)	400,780 €										
+Lastkraftwagen KN-E-123	67,400 €										
+Geschäftswagen KN-E-124	36,800 €										
+Büromöbel lt. Inventurliste	158,300 €										
+EDV-Anlage (Verwaltung) 	58,000 €										
+II. Umlaufvermögen 											
+Kaffeemaschinengehäuse (Rohstoff) 	120,780 €										
+Hilfsstoffe 	2,589 €										
+Schmierstoffe und Öle 	1,478 €										
+unfertige Kaffeemaschinen 	64,800 €										
+versandfertige Kaffeemaschinen 	89,600 €										
+Forderungen gegenüber der Elektron GmbH 	145,000 €										
+Forderungen gegenüber der Versicherung AG 	8,700 €										
+Forderungen gegenüber Frau M. Schmidt 	45,300 €										
+Kassenbestand 	1,250 €										
+Guthaben bei der Sparkasse, Konto 45678   	79,655 €										
+Guthaben bei der Deutschen Bank, Konto 435 56 	58,120 €										
+Summe des Vermögens 											
+B Schulden 											
+I. Langfristige Schulden 											
+Hypothek auf bebautes Grundstück Steinstr. 8 	1,280,000 €										
+Hypothek auf bebautes Grundstück Bayerlestr 9 . 	1,589,000 €										
+Bankdarlehen, Laufzeit 10 Jahre 	125,400 €										
+II. Kurzfristige Schulden											
+Lieferverbindlichkeiten bei der Lars AG 	128,040 €										
+Lieferverbindlichkeiten gegenüber der Firma F e. K. 	257,890 €										
+Summe der Schulden											
+C Ermittlung des Reinvermögens 											
+Summe Vermögens											
+ - Summe Schulden 											
+Eigenkapital (Reinvermögen) 											

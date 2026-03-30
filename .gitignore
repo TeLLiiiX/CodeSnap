@@ -1,0 +1,36 @@
+node_modules
+dist
+
+# Lokale Secrets (Supabase Keys)
+.env
+.env.local
+
+.DS_Store
+*.local
+
+# Optional: riesiger Asset-Pack nicht ins Git (Deploy über CI ohne Pack oder separates Release-Asset)
+# public/assets/game/Starterd Pack*/
+
+# PDF-Text-Extrakte (npm run teil2:pdf-text)
+tools/pdf-text-dumps/
+
+# Bundle-Report (npm run build:analyze)
+tools/bundle-stats.html
+
+# Playwright
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# GitHub: einzelne Dateien max. 100 MB (dieses ZIP ist ~149 MB – lokal behalten, nicht pushen)
+docs/aaa/Prüfungen 1.zip
+
+# Windows: tiefe Entpack-Ordner aus docs erzeugen oft "Filename too long" für Git
+docs/aaa-extracted/**/*__unpacked*/
+
+# Versehentliche alte Build-Reste im Repo-Root (Vite schreibt nach dist/)
+/sw.js
+/workbox-*.js
+/manifest.webmanifest
+/assets/

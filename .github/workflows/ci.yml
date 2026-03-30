@@ -1,0 +1,37 @@
+# Validate + Lint + Vitest + Build + Playwright (siehe playwright.config.js, CI=true)
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium (OS deps)
+        run: npx playwright install --with-deps chromium
+
+      - name: Quality gate
+        run: npm run check
+
+      - name: E2E smoke
+        run: npm run test:e2e
+        env:
+          CI: true

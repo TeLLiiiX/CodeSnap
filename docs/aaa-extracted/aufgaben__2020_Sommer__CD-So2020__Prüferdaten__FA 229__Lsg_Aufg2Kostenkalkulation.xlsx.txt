@@ -1,0 +1,111 @@
+
+
+### Lösung
+
+Kostenkalkulation		Aufgabe 2.1				Aufg. 2.2				
+										
+ Listenverkaufspreis errechnen					       2. Gewinn errechnen					
+Handelskakulation  vorwärts					         Differenzkalkulation					
+	%	Euro				Euro				
+Listeneinkaufspreis LEP		 200.00 € 				 200.00 € 				
+  - Lieferer-Rabatt	10%	 20.00 € 	auf Hundert		v.H.	 20.00 € 				
+ = Zieleinkaufspreis		 180.00 € 				 180.00 € 				
+  - Lieferer-Skonto	3%	 5.40 € 			v.H.	 5.40 € 				
+ = Bareinkaufspreis		 174.60 € 				 174.60 € 				
+ + Bezugskosten		 25.40 € 				 25.40 € 				
+ = Bezugspreis		 200.00 € 				 200.00 € 				
+ + Handlungskosten	20%	 40.00 € 	auf Hundert		v.H.	 40.00 € 				
+ = Selbstkosten		 240.00 € 				 240.00 € 				
+ + Gewinn	20%	 48.00 € 	auf Hundert		-0.37	-0.90 € 				
+ = Barverkaufspreis		 288.00 € 				 239.10 € 				
+ + Kundenskonto	3%	 8.91 € 	im Hundert		v.H.	 7.39 € 				
+ = Zielverkaufspreis		 296.91 € 				 246.50 € 				
+ + Kundenrabatt	15%	 52.40 € 	im Hundert		v.H.	 43.50 € 				
+ = Listenverkaufspreis (netto)		 349.30 € 				 290.00 € 				
+										
+										
+										
+Aufgabe 2.3					Aufgabe 2.4					
+Kunden erhalten oder neu gewinnen					Skonto ist ein sofortiger Preisnachlass bei					
+Folgeaufträge möglich (Druckerpatronen etc.)					Bezahlung innerhalb von 10 Tagen					
+Wartungsvertrag möglich					Grund:					
+Handelsspanne ist immer noch positiv (31%)					Der Händler erhält schnell sein Geld und sichert somit seine Liquidität.					
+Betriebskosten sind immer noch abgedeckt.					Er kann neue Ware bestellen.					
+					Er kann seine Verbindlichkeiten begleichen. (Miete, Zinsen, etc.)					
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										
